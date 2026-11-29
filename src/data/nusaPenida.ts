@@ -115,7 +115,7 @@ export const NUSA_PENIDA_TOUR: Tour = {
   childPrice: Math.min(...NUSA_PENIDA_PACKAGES.map((p) => p.childIdr)),
   seoTitle: "Nusa Penida Tour from Sanur | From IDR 800K",
   seoDescription:
-    "Nusa Penida west, east, or snorkeling from Sanur. South-coast hotel pickup, fast-boat return, lunch on private trips. Sharing from IDR 800,000. WhatsApp.",
+    "Nusa Penida from Sanur: coral reef at Manta Bay, turtles at Crystal Bay. West, east, or snorkel. Sharing from IDR 800,000. WhatsApp.",
   heroImage: {
     url: "/images/adventures/nusa-penida-diamond-beach.jpg",
     alt: "Diamond Beach on Nusa Penida, a pale cove under white cliffs on the east-coast tour",
@@ -128,8 +128,16 @@ export const NUSA_PENIDA_TOUR: Tour = {
       alt: "Diamond Beach on Nusa Penida, a pale cove under white cliffs on the east-coast tour",
     },
     {
+      url: "/images/adventures/nusa-penida-sanur-harbour.jpg",
+      alt: "Pelabuhan Sanur, the fast-boat terminal where the Nusa Penida day starts",
+    },
+    {
       url: "/images/adventures/nusa-penida-kelingking.jpg",
       alt: "Kelingking Beach from above, the cliff headland and small cove on the west tour",
+    },
+    {
+      url: "/images/adventures/nusa-penida-kelingking-viewpoint.jpg",
+      alt: "Two guests on the path above Kelingking Beach, the cliff cove on the west tour",
     },
     {
       url: "/images/adventures/nusa-penida-broken-beach.jpg",
@@ -178,9 +186,15 @@ ${NUSA_PENIDA_PACKAGES.map(
 
 Private west visits Kelingking Beach, Broken Beach, Angel Billabong, and Crystal Bay. Private east visits Tree House Molenteng, Diamond Beach, Atuh Beach, and Teletubbies Hill. The combined west-and-east day swaps Crystal Bay for Diamond Beach. Each private day includes south-coast hotel pickup, the return fast boat, destination entrance tickets, lunch, mineral water, and insurance. A private car is for your group. It is not a shared van.
 
+## Can you see the coral reef at Manta Bay or turtles at Crystal Bay?
+
+Yes, on a snorkeling ticket. Manta Bay and Manta Point are the coral-reef stop, where you snorkel over the reef and look for manta rays. Crystal Bay is the turtle stop. A turtle or a manta is not guaranteed. The boat does not wait until an animal appears.
+
+The snorkeling day, ${idr(1_200_000)} per adult, stops at Manta Point, Wall Bay, and either Gamat Bay or Crystal Bay. Ask for Crystal Bay when turtles are the reason you are going. Private west plus snorkeling and sharing west plus snorkeling also include the Manta Bay reef. Sharing west plus snorkeling lists Crystal Bay on the stop list. Private west visits Crystal Bay from the cliff, not as a snorkel. This is mask and fins, not scuba.
+
 ## What does the Nusa Penida snorkeling day include?
 
-The snorkeling day makes three stops: Manta Point, Wall Bay, and either Gamat Bay or Crystal Bay. The ticket includes a mask and fins, lunch, mineral water, insurance, entrance tickets, the Sanur return boat, and hotel pickup in Sanur, Kuta, Nusa Dua, Jimbaran, Seminyak, or Denpasar. This is snorkeling from the boat, not a scuba course and not a stay on the island.
+The snorkeling day makes three stops: Manta Point for the coral reef, Wall Bay, and either Gamat Bay or Crystal Bay for the turtle stop. The ticket includes a mask and fins, lunch, mineral water, insurance, entrance tickets, the Sanur return boat, and hotel pickup in Sanur, Kuta, Nusa Dua, Jimbaran, Seminyak, or Denpasar. This is snorkeling from the boat, not a scuba course and not a stay on the island.
 
 ## Is hotel pickup included from Ubud?
 
@@ -196,6 +210,7 @@ Choose the package in the booking card, add the date and guest count, and send t
     "Sanur–Nusa Penida–Sanur fast boat included",
     "Hotel pickup on the south coast, not from Ubud",
     "Private west or east from IDR 1,100,000",
+    "Coral reef at Manta Bay, turtles at Crystal Bay on a snorkel ticket",
     "Snorkeling with gear, or a shared car from IDR 800,000",
   ],
   included: [
@@ -218,7 +233,7 @@ Choose the package in the booking card, add the date and guest count, and send t
       time: "Early morning",
       title: "Hotel pickup on the south coast",
       description:
-        "We collect you in Sanur, Kuta, Nusa Dua, Jimbaran, Seminyak, or Denpasar and drive to the Sanur fast boat.",
+        "We collect you in Sanur, Kuta, Nusa Dua, Jimbaran, Seminyak, or Denpasar and drive to Pelabuhan Sanur for the fast boat.",
     },
     {
       id: "iti-penida-2",
@@ -243,7 +258,13 @@ Choose the package in the booking card, add the date and guest count, and send t
   activityOptions: NUSA_PENIDA_PACKAGES.map((p) => ({
     name: p.name,
     priceDiff: p.adultIdr - FROM_ADULT,
-    description: `${p.stops}. ${p.includesLunch ? "Lunch included." : "Lunch is not included on this sharing car."} Minimum ${p.minPax}.`,
+    description: `${p.stops}. ${
+      p.key === "snorkel" || p.key === "west-snorkel"
+        ? "Coral reef at Manta Bay. Ask for Crystal Bay if you want the turtle stop. "
+        : p.key === "sharing-west-snorkel"
+          ? "Coral reef at Manta Bay and the turtle stop at Crystal Bay. "
+          : ""
+    }${p.includesLunch ? "Lunch included." : "Lunch is not included on this sharing car."} Minimum ${p.minPax}.`,
     childPrice: p.childIdr,
     minPax: p.minPax,
   })),
@@ -264,7 +285,13 @@ Choose the package in the booking card, add the date and guest count, and send t
       id: "faq-penida-snorkel",
       question: "What is included on the Nusa Penida snorkeling trip?",
       answer:
-        "Three snorkel stops — Manta Point, Wall Bay, and Gamat Bay or Crystal Bay — plus mask and fins, lunch, mineral water, insurance, entrance tickets, the Sanur return boat, and south-coast hotel pickup. It is not a scuba course.",
+        "Three snorkel stops — Manta Point for the coral reef, Wall Bay, and Gamat Bay or Crystal Bay — plus mask and fins, lunch, mineral water, insurance, entrance tickets, the Sanur return boat, and south-coast hotel pickup. Ask for Crystal Bay if you want the turtle stop. It is not a scuba course, and a turtle or a manta is not guaranteed.",
+    },
+    {
+      id: "faq-penida-reef",
+      question: "Can I see the coral reef at Manta Bay or turtles at Crystal Bay?",
+      answer:
+        "Yes, on a snorkeling ticket. Manta Bay and Manta Point are the coral-reef stop. Crystal Bay is the turtle stop. The snorkeling day can use Gamat Bay instead of Crystal Bay, so ask for Crystal Bay if turtles are the plan. Sharing west plus snorkeling already lists Crystal Bay. Private west sees Crystal Bay from the cliff, not in the water. Sightings are not guaranteed.",
     },
     {
       id: "faq-penida-child",

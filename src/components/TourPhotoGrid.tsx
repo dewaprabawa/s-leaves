@@ -57,9 +57,7 @@ export default function TourPhotoGrid({ photos, variant = "grid" }: TourPhotoGri
         className={
           variant === "strip"
             ? "flex gap-3 overflow-x-auto pb-1 snap-x snap-mandatory"
-            : count > 4
-              ? "flex gap-2 overflow-x-auto pb-1 sm:grid sm:grid-cols-4 sm:overflow-visible lg:grid-cols-7 sm:gap-2.5"
-              : "grid grid-cols-4 gap-2 sm:gap-3"
+            : "grid grid-cols-4 gap-2 sm:gap-2.5 lg:grid-cols-7"
         }
       >
         {photos.map((photo, idx) => (
@@ -70,9 +68,7 @@ export default function TourPhotoGrid({ photos, variant = "grid" }: TourPhotoGri
             className={
               variant === "strip"
                 ? "group relative aspect-[4/3] w-40 shrink-0 snap-start overflow-hidden rounded-2xl border border-brand-green/10 shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold sm:w-48"
-                : count > 4
-                  ? "group relative aspect-square w-[4.5rem] shrink-0 overflow-hidden rounded-xl border border-brand-green/10 shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold sm:w-full"
-                  : "group relative aspect-square w-full overflow-hidden rounded-xl border border-brand-green/10 shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold"
+                : "group relative aspect-square w-full overflow-hidden rounded-xl border border-brand-green/10 shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold"
             }
             aria-label={`View larger photo: ${photo.alt}`}
           >
@@ -83,9 +79,7 @@ export default function TourPhotoGrid({ photos, variant = "grid" }: TourPhotoGri
               sizes={
                 variant === "strip"
                   ? "192px"
-                  : count > 4
-                    ? "(max-width: 640px) 72px, (max-width: 1024px) 25vw, 120px"
-                    : "(max-width: 1024px) 25vw, 200px"
+                  : "(max-width: 1024px) 25vw, 140px"
               }
               className="object-cover transition-transform duration-300 group-hover:scale-105"
             />

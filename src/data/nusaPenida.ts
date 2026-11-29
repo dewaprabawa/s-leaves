@@ -132,6 +132,22 @@ export const NUSA_PENIDA_TOUR: Tour = {
       alt: "Kelingking Beach from above, the cliff headland and small cove on the west tour",
     },
     {
+      url: "/images/adventures/nusa-penida-broken-beach.jpg",
+      alt: "Broken Beach on Nusa Penida, the natural rock arch over turquoise water on the west tour",
+    },
+    {
+      url: "/images/adventures/nusa-penida-cliff-seat.jpg",
+      alt: "Guest sitting on a Nusa Penida cliff above a turquoise cove and sea stack",
+    },
+    {
+      url: "/images/adventures/nusa-penida-sunset-cliff.jpg",
+      alt: "Guest on a Nusa Penida cliff path at sunset, looking out at the sea stacks",
+    },
+    {
+      url: "/images/adventures/nusa-penida-couple-viewpoint.jpg",
+      alt: "Two guests at a Nusa Penida cliff viewpoint above the ocean",
+    },
+    {
       url: "/images/adventures/nusa-penida-manta-snorkel.jpg",
       alt: "A snorkeler beside a manta ray at a Nusa Penida snorkel stop",
     },

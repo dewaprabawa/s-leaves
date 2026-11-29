@@ -84,7 +84,7 @@ function ticketFaqs(
       id: `faq-${id}-3`,
       question: "Do you operate this park yourselves?",
       answer:
-        "No. We book the published park or workshop ticket and confirm it on WhatsApp — the same desk as Swing Heaven, cooking, and the Batur jeep. We do not sell visa extensions, Nusa Penida boats, or island fastboats.",
+        "No. We book the published park or workshop ticket and confirm it on WhatsApp — the same desk as Swing Heaven, cooking, and the Batur jeep. We do not sell visa extensions. A Nusa Penida fast boat is a separate Sanur day trip, not part of this ticket.",
     },
   ]
   if (extra) faqs.push({ id: `faq-${id}-4`, ...extra })
@@ -175,7 +175,7 @@ export const PARK_WORKSHOP_TOURS: Tour[] = [
       "A full bird-park day in Batubulan: macaw photos, lory feeding, free-flight and bird-of-prey shows. From IDR 585,000. Pickup quoted on WhatsApp.",
     fullDescription: `**Want a family day that is not ATV or a temple circuit?** We book **Bali Bird Park** in Batubulan — keepers run macaw photos, Papua rainforest feeding, lory feeding, a Bali rainforest free-flight show, pelican feeding, and a bird-of-prey show. A Komodo keeper talk runs on listed weekdays.
 
-This is a **park ticket we book**, not our own arena. Hotel pickup is quoted separately. We do not sell Nusa Penida boats or visa runs.
+This is a **park ticket we book**, not our own arena. Hotel pickup is quoted separately. We do not sell visa runs. A Nusa Penida fast boat is a separate Sanur day, not part of this ticket.
 
 ### How to book
 WhatsApp the date and guest count. No payment to inquire.`,
@@ -369,7 +369,7 @@ Bring a memory card or USB if the operator includes photos. We book the seat; En
     extraFaq: {
       question: "Is this scuba or a Penida boat?",
       answer:
-        "No. Canyoning is a land gorge with ropes and water. We do not sell scuba, snorkeling boats, or Nusa Penida fastboats.",
+        "No. Canyoning is a land gorge with ropes and water. It is not scuba and not the Nusa Penida fast boat.",
     },
   }),
   ticketTour({

@@ -1839,7 +1839,10 @@ export function BookingPopup({
                 className="w-full bg-white border border-brand-green/20 rounded-xl px-4 py-3 text-sm text-brand-green focus:outline-none focus:ring-2 focus:ring-brand-green shadow-sm"
               />
               <p className="mt-1.5 text-xs text-brand-green-light">
-                Then open <span className="font-semibold text-brand-green">Set your hotel pin</span> so the driver finds your hotel and the right shuttle price applies.
+                Then open <span className="font-semibold text-brand-green">Set your hotel pin</span>{' '}
+                {pickupIncluded
+                  ? 'so the driver finds your hotel. This pin does not add a pickup fee.'
+                  : 'so the driver finds your hotel and the right shuttle price applies.'}
               </p>
             </div>
 

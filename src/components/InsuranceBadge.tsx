@@ -10,6 +10,7 @@ const INSURED_TOURS: Record<string, string | null> = {
   "canyon-tubing": "6–65",
   "utv-buggy-bali-adventure": null,
   "dirt-bike-kintamani-black-lava": null,
+  "nusa-penida-day-trip": null,
 }
 
 export function isInsuredTour(slug: string) {

@@ -115,7 +115,7 @@ export const NUSA_PENIDA_TOUR: Tour = {
   childPrice: Math.min(...NUSA_PENIDA_PACKAGES.map((p) => p.childIdr)),
   seoTitle: "Nusa Penida Tour from Sanur | From IDR 800K",
   seoDescription:
-    "Nusa Penida from Sanur: coral reef at Manta Bay, turtles at Crystal Bay. West, east, or snorkel. Sharing from IDR 800,000. WhatsApp.",
+    "Nusa Penida day trip from Sanur. Snorkel days include GoPro photos after the trip. Unsafe seas postpone the boat. Sharing from IDR 800,000.",
   heroImage: {
     url: "/images/adventures/nusa-penida-diamond-beach.jpg",
     alt: "Diamond Beach on Nusa Penida, a pale cove under white cliffs on the east-coast tour",
@@ -196,6 +196,14 @@ The snorkeling day, ${idr(1_200_000)} per adult, stops at Manta Point, Wall Bay,
 
 The snorkeling day makes three stops: Manta Point for the coral reef, Wall Bay, and either Gamat Bay or Crystal Bay for the turtle stop. The ticket includes a mask and fins, lunch, mineral water, insurance, entrance tickets, the Sanur return boat, and hotel pickup in Sanur, Kuta, Nusa Dua, Jimbaran, Seminyak, or Denpasar. This is snorkeling from the boat, not a scuba course and not a stay on the island.
 
+## Are GoPro underwater photos included?
+
+Yes, on a snorkeling ticket. Underwater GoPro photos and videos are included and shared with you after the trip. That covers the snorkeling day, private west plus snorkeling, and sharing west plus snorkeling. Cliff-only west, east, and sharing-west days do not include underwater footage. A manta or a turtle in the photos is not guaranteed.
+
+## What if the sea is unsafe?
+
+If the sea is unsafe, the Nusa Penida day trip from Sanur is postponed. We message you on the day with the latest weather and sea conditions. A postponed day is a free new date or a full refund of what you paid, under the [cancellation policy](/cancellation-policy). Light rain by itself does not always stop the boat.
+
 ## Is hotel pickup included from Ubud?
 
 Hotel pickup is included only from Sanur, Kuta, Nusa Dua, Jimbaran, Seminyak, and Denpasar. Ubud, Canggu, and Uluwatu are outside that list. Do not assume the Ubud ATV shuttle covers this boat. If your hotel is outside the six areas, send the hotel name on WhatsApp before you book so we can say yes or no.
@@ -211,6 +219,8 @@ Choose the package in the booking card, add the date and guest count, and send t
     "Hotel pickup on the south coast, not from Ubud",
     "Private west or east from IDR 1,100,000",
     "Coral reef at Manta Bay, turtles at Crystal Bay on a snorkel ticket",
+    "GoPro underwater photos and videos on snorkeling tickets, shared after the trip",
+    "Unsafe seas postpone the boat; we update you on the day",
     "Snorkeling with gear, or a shared car from IDR 800,000",
   ],
   included: [
@@ -220,10 +230,12 @@ Choose the package in the booking card, add the date and guest count, and send t
     "Insurance",
     "Lunch and mineral water on private trips and on snorkeling trips",
     "Snorkel gear on snorkeling packages",
+    "GoPro underwater photos and videos on snorkeling packages, shared after the trip",
   ],
   notIncluded: [
     "Hotel pickup from Ubud, Canggu, or Uluwatu",
     "Lunch on the sharing-west car (cliffs only)",
+    "Underwater GoPro on cliff-only days with no snorkeling",
     "Scuba diving",
     "An overnight stay on Nusa Penida",
   ],
@@ -264,6 +276,10 @@ Choose the package in the booking card, add the date and guest count, and send t
         : p.key === "sharing-west-snorkel"
           ? "Coral reef at Manta Bay and the turtle stop at Crystal Bay. "
           : ""
+    }${
+      p.key === "snorkel" || p.key === "west-snorkel" || p.key === "sharing-west-snorkel"
+        ? "GoPro underwater photos and videos included, shared after the trip. "
+        : ""
     }${p.includesLunch ? "Lunch included." : "Lunch is not included on this sharing car."} Minimum ${p.minPax}.`,
     childPrice: p.childIdr,
     minPax: p.minPax,
@@ -285,13 +301,25 @@ Choose the package in the booking card, add the date and guest count, and send t
       id: "faq-penida-snorkel",
       question: "What is included on the Nusa Penida snorkeling trip?",
       answer:
-        "Three snorkel stops — Manta Point for the coral reef, Wall Bay, and Gamat Bay or Crystal Bay — plus mask and fins, lunch, mineral water, insurance, entrance tickets, the Sanur return boat, and south-coast hotel pickup. Ask for Crystal Bay if you want the turtle stop. It is not a scuba course, and a turtle or a manta is not guaranteed.",
+        "Three snorkel stops — Manta Point for the coral reef, Wall Bay, and Gamat Bay or Crystal Bay — plus mask and fins, lunch, mineral water, insurance, entrance tickets, the Sanur return boat, south-coast hotel pickup, and underwater GoPro photos and videos shared after the trip. Ask for Crystal Bay if you want the turtle stop. It is not a scuba course, and a turtle or a manta is not guaranteed.",
     },
     {
       id: "faq-penida-reef",
       question: "Can I see the coral reef at Manta Bay or turtles at Crystal Bay?",
       answer:
         "Yes, on a snorkeling ticket. Manta Bay and Manta Point are the coral-reef stop. Crystal Bay is the turtle stop. The snorkeling day can use Gamat Bay instead of Crystal Bay, so ask for Crystal Bay if turtles are the plan. Sharing west plus snorkeling already lists Crystal Bay. Private west sees Crystal Bay from the cliff, not in the water. Sightings are not guaranteed.",
+    },
+    {
+      id: "faq-penida-gopro",
+      question: "Are GoPro underwater photos included on the Nusa Penida trip?",
+      answer:
+        "Yes, on a snorkeling ticket. Underwater GoPro photos and videos are included and shared after the trip. That is the snorkeling day, private west plus snorkeling, and sharing west plus snorkeling. Cliff-only west, east, and sharing west do not include underwater footage. A manta or a turtle in the photos is not guaranteed.",
+    },
+    {
+      id: "faq-penida-weather",
+      question: "What if the sea is unsafe for the Nusa Penida day trip from Sanur?",
+      answer:
+        "The day is postponed. We message you on the day with the latest weather and sea conditions. You can take a free new date or a full refund of what you paid. Light rain by itself does not always stop the boat.",
     },
     {
       id: "faq-penida-child",

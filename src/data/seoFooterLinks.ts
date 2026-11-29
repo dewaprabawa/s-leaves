@@ -94,6 +94,7 @@ export const SEO_FOOTER_LINKS: SeoFooterLink[] = [
   { label: 'Full day Ubud tour', href: '/tours/full-day-ubud-tour' },
   { label: 'Full day Ubud tour guide', href: '/blog/full-day-ubud-tour-guide-2026' },
   { label: 'Tanah Lot sunset half day', href: '/tours/half-day-ubud-tanah-lot-tour' },
+  { label: 'Nusa Penida day trip from Sanur', href: '/tours/nusa-penida-day-trip' },
   { label: 'Tanah Lot sunset guide', href: '/blog/half-day-ubud-tanah-lot-sunset-tour-2026' },
   { label: 'Private Bali itinerary', href: '/tours/bali-private-itinerary' },
   { label: 'Long private driver day', href: '/blog/long-private-driver-day-ubud-2026' },

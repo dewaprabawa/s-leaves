@@ -258,7 +258,7 @@ Full menu: [things to do near Ubud 2026](/blog/things-to-do-near-ubud-2026).
 6. **[Scooter tour](/tours/bali-motorbike-traveling-trip)** — promo from **450K** / bike · tickets extra
 7. **[UTV](/tours/utv-buggy-bali-adventure)** — Pemogan sit-in hour · **1.2M** / **1.5M** tandem
 
-This is **not** a “best adventures in all of Bali” list. We do not run Nusa Penida boats, scuba, or FINNS. We do not claim cheapest vs 235K–350K shared SERP stickers.
+This is **not** a “best adventures in all of Bali” list. Nusa Penida is a separate Sanur fast-boat day, not one of these Ubud rides. We do not run scuba or FINNS. We do not claim cheapest vs 235K–350K shared SERP stickers. The Penida prices are on [Nusa Penida day trip from Sanur](/tours/nusa-penida-day-trip).
 
 ## What are some unique experiences I can have in Bali?
 

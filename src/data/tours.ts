@@ -59,6 +59,7 @@ import {
   KECAK_VENUE,
   ULUWATU_KECAK_ADULT_IDR,
 } from "@/data/kecakUbud"
+import { NUSA_PENIDA_TOUR } from "@/data/nusaPenida"
 import {
   PARK_WORKSHOP_TOURS,
   resolveBaliSafariSlug,
@@ -184,7 +185,15 @@ export interface Tour {
   included: string[]
   notIncluded: string[]
   itinerary: TourItineraryItem[]
-  activityOptions?: { name: string; priceDiff: number; description?: string }[]
+  activityOptions?: {
+    name: string
+    priceDiff: number
+    description?: string
+    /** Per-child price for this package. Falls back to `childPrice`. */
+    childPrice?: number
+    /** Minimum adults for this package. */
+    minPax?: number
+  }[]
   addons: TourAddon[]
   faqs: TourFaq[]
   reviews: TourReview[]
@@ -4261,6 +4270,7 @@ Cover shoulders and knees. Women who are menstruating are asked not to enter the
     reviews: [],
   },
   ...PARK_WORKSHOP_TOURS,
+  NUSA_PENIDA_TOUR,
 ]
 
 export function getTourBySlug(slug: string): Tour | undefined {

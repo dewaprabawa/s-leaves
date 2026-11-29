@@ -5,6 +5,7 @@ import Link from "next/link"
 import { ArrowRight, Car, Clock, ExternalLink, MapPin, MessageCircle } from "lucide-react"
 import { BookingPopup, type TourConfig } from "@/components/BookingPopup"
 import { ATV_FLEET_TOUR, BOOKABLE_TOURS } from "@/components/BookNowButton"
+import { NUSA_PENIDA_MEET, NUSA_PENIDA_SLUG } from "@/data/nusaPenida"
 import PromoPrice from "@/components/PromoPrice"
 import { CYCLING_LIST_IDR, CYCLING_PROMO_IDR, getCyclingPromoDisplay, getListPrice, getPromoListPrice } from "@/lib/pricing"
 import { formatIdr, buildWhatsAppConsultationUrl } from "@/lib/whatsapp"
@@ -88,7 +89,13 @@ export type TourBookingCardProps = {
   basePrice: number
   childPrice?: number
   getYourGuideUrl?: string
-  activityOptions?: { name: string; priceDiff: number; description?: string }[]
+  activityOptions?: {
+    name: string
+    priceDiff: number
+    description?: string
+    childPrice?: number
+    minPax?: number
+  }[]
 }
 
 const SLUG_TO_ACTIVITY_ID: Record<string, string> = {
@@ -352,7 +359,9 @@ function buildTourConfigs(props: TourBookingCardProps): TourConfig[] {
       return {
         id: `${props.tourId}-opt-${index}`,
         title: opt.name,
-        times: isMelukat
+        times: props.tourSlug === NUSA_PENIDA_SLUG
+          ? ["06:30", "07:00"]
+          : isMelukat
           ? ["08:00", "09:00"]
           : isNight
             ? ["17:00", "18:00"]
@@ -364,14 +373,17 @@ function buildTourConfigs(props: TourBookingCardProps): TourConfig[] {
                 ? ["08:30", "13:30"]
                 : ["13:30"],
         adultPrice: props.basePrice + opt.priceDiff,
-        kidPrice: props.childPrice ?? null,
-        minPax: /tandem|2 guests/i.test(opt.name) ? 2 : 1,
+        kidPrice: opt.childPrice ?? props.childPrice ?? null,
+        minPax: opt.minPax ?? (/tandem|2 guests/i.test(opt.name) ? 2 : 1),
         getYourGuideUrl: props.getYourGuideUrl,
         freeUbudPickup: props.tourSlug === "balinese-cooking-class",
-        pickupIncluded: isMotorbike,
+        pickupIncluded: props.tourSlug === NUSA_PENIDA_SLUG || isMotorbike,
         requiredShuttle: isSwingHeaven,
         pickupNotOffered: isLuwak,
         privateShuttle: getPrivateShuttleMode(props.tourSlug) === "optional",
+        ...(props.tourSlug === NUSA_PENIDA_SLUG
+          ? { includedMeetCopy: NUSA_PENIDA_MEET }
+          : {}),
         ...(isKintamaniDirtBike
           ? {
               pickupFlatFeeIdr: KINTAMANI_DIRT_BIKE_SHUTTLE_IDR,

@@ -284,6 +284,9 @@ export const ACTIVITY_ARTICLE_CLUSTERS = {
     PRICES,
     PICKUP,
     { title: 'How to book on WhatsApp', href: '/blog/how-to-book-bali-adventure-whatsapp' },
+    { title: 'Bali adventure insurance — why you need it', href: '/blog/bali-adventure-insurance-why-you-need-it-2026' },
+    { title: 'Choose a Bali adventure with insurance', href: '/blog/how-to-choose-bali-adventure-with-insurance-2026' },
+    { title: 'Trusted operator: NIB & insurance', href: '/blog/trusted-bali-tour-operator-nib-insurance-2026' },
     { title: 'Which Bali wheels 2026', href: '/blog/which-bali-wheels-2026' },
     { title: 'Private Mount Batur jeep', href: '/tours/batur-sunrise-jeep-tour' },
     { title: 'Tumang cooking class', href: '/tours/balinese-cooking-class' },
@@ -452,6 +455,9 @@ const SLUG_TO_CLUSTER: Record<string, ClusterId> = {
   'bali-adventure-packages-prices-2026': 'site',
   'ubud-hotel-pickup-bali-adventures-explained': 'site',
   'how-to-book-bali-adventure-whatsapp': 'site',
+  'bali-adventure-insurance-why-you-need-it-2026': 'site',
+  'how-to-choose-bali-adventure-with-insurance-2026': 'site',
+  'trusted-bali-tour-operator-nib-insurance-2026': 'site',
   'history-of-pejeng-bali-ancient-kingdom': 'site',
 }
 

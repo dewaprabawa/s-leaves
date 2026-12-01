@@ -21,6 +21,7 @@ import { KECAK_CLUSTER_POSTS } from './clusterPostsKecak'
 import { MARKET_VISIT_CLUSTER_POSTS } from './clusterPostsMarketVisit'
 import { ATV_BOOK_CLUSTER_POSTS } from './clusterPostsAtvBook'
 import { TIRTA_CLUSTER_POSTS } from './clusterPostsTirta'
+import { INSURANCE_TRUST_CLUSTER_POSTS } from './clusterPostsInsuranceTrust'
 
 export type BlogPost = {
   slug: string
@@ -35,6 +36,7 @@ export type BlogPost = {
 }
 
 export const BLOG_POSTS: BlogPost[] = [
+  ...INSURANCE_TRUST_CLUSTER_POSTS,
   ...TIRTA_CLUSTER_POSTS,
   ...ATV_BOOK_CLUSTER_POSTS,
   ...MARKET_VISIT_CLUSTER_POSTS,

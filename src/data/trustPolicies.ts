@@ -56,16 +56,20 @@ export const ANTI_SCAM_RULES = [
   'If someone asks you to pay a different bank, e-wallet, or “agent account,” stop and message us here first.',
 ] as const
 
-/** Trust & safety — registered tour/activity operator. Do not invent NIB/NPWP numbers here. */
+/**
+ * Trust & safety — registered tour/activity operator.
+ * Do not invent NIB/NPWP digits here. Guests who want the NIB for OSS
+ * verification ask on WhatsApp. Publish digits only when the owner supplies them.
+ */
 export const TRUST_AND_SAFETY = {
   eyebrow: 'Trust & safety',
   title: 'Officially registered tour and activity business',
   lead:
-    'Sekar Bali Activity is a legitimate Indonesian tour and activity operator — officially registered with the government as a travel and activities business. Our registered office matches the address on Google Business Profile.',
+    'Sekar Bali Activity is a legitimate Indonesian tour and activity operator. We hold a Nomor Induk Berusaha (NIB) — the government business identity issued through OSS — and our registered office matches Google Business Profile.',
   points: [
     {
-      title: 'Government-registered business',
-      text: 'We operate as an officially registered Indonesian tour and activity company. Guests book a real local operator, not an unregistered chat account.',
+      title: 'Government NIB registration',
+      text: 'We hold a Nomor Induk Berusaha (NIB) as a registered Indonesian tour and activity company. Guests book a real local operator, not an unregistered chat account. Ask on WhatsApp if you want to verify the NIB document.',
     },
     {
       title: 'Registered office you can verify',
@@ -76,8 +80,8 @@ export const TRUST_AND_SAFETY = {
       text: `Inquire free on WhatsApp ${OFFICIAL_PAYMENT.whatsappDisplay}. Payment instructions come on that official chat only. We do not publish a bank account on the website.`,
     },
     {
-      title: 'Activity safety',
-      text: 'Adventure days include a safety briefing, required gear, and insurance where published on the tour page (for example ATV ages 6–65). Free cancel up to 24 hours before start time.',
+      title: 'Activity insurance',
+      text: 'Adventure days include a safety briefing, required gear, and insurance for ages 6–65 where published on the tour page (ATV, rafting, tubing, cycling, Mount Batur jeep). Free cancel up to 24 hours before start time.',
     },
   ],
 } as const

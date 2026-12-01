@@ -1311,7 +1311,7 @@ After cooking, the group sits family-style and eats what everyone prepared — c
 | Private (1 guest) | **IDR 1,000,000** | Exclusive kitchen |
 | Private (2 guests) | **IDR 2,000,000** | Total for two |
 
-Price verdict: [Is a cooking class in Ubud worth it?](/blog/cooking-class-ubud-price-2026-worth-it). Pair with cycling the same day: [Cycling + Tumang cooking itinerary](/blog/cycling-cooking-class-ubud-full-day-itinerary). Operator site: [tumangbaliclass.com](https://tumangbaliclass.com/balinese-cooking-class-ubud).
+Price verdict: [Is a cooking class in Ubud worth it?](/blog/cooking-class-ubud-price-2026-worth-it). Pair with cycling the same day: [Cycling + Tumang cooking itinerary](/blog/cycling-cooking-class-ubud-full-day-itinerary). Kitchen: [cookbalinese.com](https://cookbalinese.com/) · food day: [ubudfoodguide.com](https://ubudfoodguide.com/).
 
 **Ready to cook?** [Book Tumang Bali Cooking Class](/tours/balinese-cooking-class) or message [WhatsApp](${buildWhatsAppContactUrl(`${SITE_URL}/blog/inside-balinese-cooking-class-pejeng`)}).
 `

@@ -290,7 +290,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                 <Link href="/payment-policy" className="hover:opacity-100 transition-opacity underline underline-offset-4">Payment Policy</Link>
                 <Link href="/cancellation-policy" className="hover:opacity-100 transition-opacity underline underline-offset-4">Booking Terms &amp; Cancellation</Link>
                 <Link href="/about" className="hover:opacity-100 transition-opacity underline underline-offset-4">Our Team</Link>
-                <span className="opacity-60">Partner: <a href="https://tumangbaliclass.com" target="_blank" rel="noopener noreferrer" className="hover:opacity-100 transition-opacity underline underline-offset-4">Tumang Bali Class</a></span>
+                <span className="opacity-60">Kitchen: <a href="https://cookbalinese.com/" target="_blank" rel="noopener noreferrer" className="hover:opacity-100 transition-opacity underline underline-offset-4">Cook Balinese</a> · <a href="https://ubudfoodguide.com/" target="_blank" rel="noopener noreferrer" className="hover:opacity-100 transition-opacity underline underline-offset-4">Ubud Food Guide</a></span>
               </nav>
             </div>
           </div>

@@ -79,7 +79,8 @@ export function buildOrganizationSchema() {
     sameAs: [
       'https://www.instagram.com/sekarbaliactivity',
       'https://www.facebook.com/sekarbaliactivity',
-      'https://tumangbaliclass.com/',
+      'https://cookbalinese.com/',
+      'https://ubudfoodguide.com/',
       'https://www.tripadvisor.com/Attraction_Review-g297701-d34754911-Reviews-Sekar_Bali_Activity-Ubud_Gianyar_Regency_Bali.html',
       'https://www.tripadvisor.com/Attraction_Review-g297701-d26364507-Reviews-Tumang_Bali_Cooking_Class-Ubud_Gianyar_Regency_Bali.html',
     ],

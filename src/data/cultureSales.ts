@@ -3,17 +3,23 @@ import { SWING_HEAVEN_PRICE_IDR, SWING_HEAVEN_LUNCH_PRICE_IDR } from '@/data/swi
 import { SITE_URL } from '@/lib/seo'
 import { buildWhatsAppBookingUrl, formatIdr } from '@/lib/whatsapp'
 
-/** Shared small-group list / compare-at rate (matches tumangbaliclass.com). */
-export const COOKING_CLASS_STANDARD_PRICE_IDR = 506_370
-
-/** Active shared-class promo rate — IDR 450k / person. */
+/** Shared class for 1–5 guests (Warung Tumang Bali / cookbalinese.com). */
 export const COOKING_CLASS_PRICE_IDR = 450_000
 
-/** Private kitchen — 1 guest (IDR 1,000,000 per person) */
-export const COOKING_CLASS_PRIVATE_SOLO_IDR = 1_000_000
+/** Shared class when the booking has 6–8 guests. */
+export const COOKING_CLASS_GROUP_PRICE_IDR = 350_000
 
-/** Private kitchen — 2 guests (total = 2 × private per-person rate) */
-export const COOKING_CLASS_PRIVATE_COUPLE_IDR = 2_000_000
+/** Inclusive: this many guests or more use the group shared rate. */
+export const COOKING_CLASS_GROUP_FROM = 6
+
+/** Compare-at / list line for shared 1–5 (same as active rate — no 506.370 poison). */
+export const COOKING_CLASS_STANDARD_PRICE_IDR = COOKING_CLASS_PRICE_IDR
+
+/** Private kitchen — once per booking (not per person). */
+export const COOKING_CLASS_PRIVATE_SOLO_IDR = 700_000
+
+/** Private kitchen for 2 guests — same once-per-booking private rate. */
+export const COOKING_CLASS_PRIVATE_COUPLE_IDR = 700_000
 
 /** Exclusive Tirta Empul spiritual melukat — per person; ticket, sarong, offering, licensed guide, locker. Shuttle optional. */
 export const MELUKAT_PRICE_IDR = 780_000
@@ -47,11 +53,11 @@ export const COOKING_CLASS_SALES = {
   shortName: 'Tumang Cooking Class',
   tagline: 'Market-to-table village kitchen',
   description:
-    'Family-run Tumang Bali cooking class near Ubud with Chef Wayan Suryana — morning market tour (AM session), rice-field walk, 10+ dishes, max 8 guests, English instruction, and complimentary Ubud-area pickup. Promo IDR 450,000 / person (was IDR 506,370). TripAdvisor Traveler’s Choice 2026.',
+    'Warung Tumang Bali cooking class in Banjar Laplapan, Petulu, Ubud with Chef Wayan Suryana — morning market tour (AM), rice-field walk, 10+ dishes, max 8 guests, English instruction, free Ubud pickup. Shared IDR 450,000 (1–5) / IDR 350,000 (6–8). Private IDR 700,000 once. TripAdvisor Traveler’s Choice 2026.',
   highlights: [
     '10+ dishes · Base Genep, sate lilit, sambal matah & more',
     'Morning market tour (AM class) + rice-field walk',
-    'Max 8 guests · fully hands-on · English',
+    'Max 8 guests · Petulu kitchen · English',
     'Complimentary hotel pickup in the Ubud area',
   ],
   duration: '3–4 hours',
@@ -60,8 +66,10 @@ export const COOKING_CLASS_SALES = {
     'Guests preparing sate skewers during Tumang Bali Cooking Class near Ubud',
   tourSlug: 'balinese-cooking-class',
   itineraryHref: '/tours/balinese-cooking-class',
-  externalUrl: 'https://tumangbaliclass.com/balinese-cooking-class-ubud',
+  externalUrl: 'https://cookbalinese.com/',
+  guideUrl: 'https://ubudfoodguide.com/',
   priceIdr: COOKING_CLASS_PRICE_IDR,
+  groupPriceIdr: COOKING_CLASS_GROUP_PRICE_IDR,
   standardPriceIdr: COOKING_CLASS_STANDARD_PRICE_IDR,
   privateSoloIdr: COOKING_CLASS_PRIVATE_SOLO_IDR,
   privateCoupleIdr: COOKING_CLASS_PRIVATE_COUPLE_IDR,
@@ -133,7 +141,7 @@ export function buildCookingClassWhatsAppUrl(guestName = 'Guest') {
     time: '08:30',
     price: COOKING_CLASS_SALES.priceIdr,
     notes:
-      'Please confirm Tumang Bali Cooking Class seats (shared promo IDR 450,000 / person, was IDR 506,370; or private IDR 1,000,000 per person). Morning includes market tour. Happy to pair with ricefield cycling the same day.',
+      'Please confirm Tumang Bali Cooking Class seats at Warung Tumang Bali in Petulu (shared IDR 450,000 for 1–5 / IDR 350,000 for 6–8; or private IDR 700,000 once). Morning includes market tour. Happy to pair with ricefield cycling the same day. Kitchen: cookbalinese.com · food day: ubudfoodguide.com',
     pageUrl: `${SITE_URL}/tours/balinese-cooking-class`,
   })
 }

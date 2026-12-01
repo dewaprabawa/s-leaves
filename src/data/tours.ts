@@ -2417,15 +2417,15 @@ If the day runs past the tour's normal length, extra guide time is IDR 150,000 p
     title: "Tumang Bali Cooking Class near Ubud",
     slug: "balinese-cooking-class",
     category: "food",
-    area: "Tumang village / Ubud",
-    venue: "Tumang village near Ubud",
+    area: "Petulu / Ubud",
+    venue: "Warung Tumang Bali, Banjar Laplapan, Petulu, Ubud",
     pickup: "Free Ubud-area hotel pickup",
     isTopPick: true,
     duration: "3–4 Hours",
     basePrice: COOKING_CLASS_PRICE_IDR,
-    seoTitle: "Cooking Class Ubud | Tumang · Free Pickup 450K",
+    seoTitle: "Cooking Class Ubud | Petulu · Free Pickup 450K",
     seoDescription:
-      "Local market visit with Tumang cooking near Ubud. Morning pasar, rice-field walk, 10+ dishes. Promo IDR 450,000 and free Ubud pickup.",
+      "Petulu cooking class at Warung Tumang Bali. Morning pasar, rice-field walk, 10+ dishes. Shared IDR 450,000 (1–5) / 350,000 (6–8). Free Ubud pickup.",
     heroImage: {
       url: "/images/cooking/local-market-visit.jpg",
       alt: "Local market visit before Tumang Bali Cooking Class, with chili, fruit, and spice stalls in a village pasar",
@@ -2471,10 +2471,10 @@ If the day runs past the tour's normal length, extra guide time is IDR 150,000 p
       },
     ],
     shortDescription:
-      "Morning local market visit, then a rice-field walk and 10+ dishes with Chef Wayan Suryana at Tumang. Max 8 guests. Promo IDR 450,000 / person (was IDR 506,370) with free Ubud pickup.",
+      "Morning local market visit, then a rice-field walk and 10+ dishes with Chef Wayan Suryana at Warung Tumang Bali in Petulu. Max 8 guests. Shared IDR 450,000 (1–5) / 350,000 (6–8). Private IDR 700,000 once. Free Ubud pickup.",
     fullDescription: `**The morning starts with a local market visit**
 
-On the **morning shared class**, the day opens at a traditional **pasar** near Ubud — chili, citrus, banana, ginger, and the spice stall — then a **rice-field walk**, then the Tumang kitchen. That market visit is included in the promo **IDR ${COOKING_CLASS_PRICE_IDR.toLocaleString("id-ID")}** (was ${COOKING_CLASS_STANDARD_PRICE_IDR.toLocaleString("id-ID")}). It is not a separate ticket. Afternoon classes skip the pasar and keep the rice-field walk and the kitchen. [How the visit works](/blog/ubud-local-market-visit-2026).
+On the **morning shared class**, the day opens at a traditional **pasar** near Ubud — chili, citrus, banana, ginger, and the spice stall — then a **rice-field walk**, then the Petulu kitchen. That market visit is included in the shared rate (**IDR ${COOKING_CLASS_PRICE_IDR.toLocaleString("id-ID")}** for 1–5 guests; **IDR 350.000** for 6–8). It is not a separate ticket. Afternoon classes skip the pasar and keep the rice-field walk and the kitchen. [How the visit works](/blog/ubud-local-market-visit-2026).
 
 ![Local market visit before the Tumang cooking class](/images/cooking/local-market-visit.jpg)
 
@@ -2482,12 +2482,12 @@ On the **morning shared class**, the day opens at a traditional **pasar** near U
 
 ![Dishes cooked after the market visit at Tumang Bali](/images/cooking/tumang-feast-table.jpg)
 
-**Tumang Bali Cooking Class — authentic village kitchen near Ubud**
+**Tumang Bali Cooking Class — Warung Tumang Bali in Petulu**
 
-[Tumang Bali](https://tumangbaliclass.com/) is a family-run cooking school in Tumang village near Ubud for travellers who want hands-on Balinese cuisine — not a hotel demo. Head Chef **Wayan Suryana** teaches Base Genep (bumbu), sate lilit, pepes ikan, sambal matah, lawar, and more. Classes are taught in English. Complimentary pickup in the Ubud area. Max **8 guests** per shared class.
+[Cook Balinese](https://cookbalinese.com/) is the kitchen site for **Warung Tumang Bali** in **Banjar Laplapan, Petulu, Ubud** — about 10 minutes from central Ubud. Head Chef **Wayan Suryana** teaches Base Genep (bumbu), sate lilit, pepes ikan, sambal matah, lawar, and more. Classes are taught in English. Complimentary pickup in the Ubud area. Max **8 guests** per shared class. Plan a food day with [Ubud Food Guide](https://ubudfoodguide.com/).
 
 ### Why book Tumang through Sekar Bali Activity
-The class is still at Tumang with Chef Wayan Suryana. **IDR ${COOKING_CLASS_PRICE_IDR.toLocaleString("id-ID")}** shared (was ${COOKING_CLASS_STANDARD_PRICE_IDR.toLocaleString("id-ID")}) and the private kitchen rates below are the **Sekar Bali Activity booking rate** — the price you pay when you reserve on this page. You can book this class with village cycling or another activity on one WhatsApp thread.
+Same Petulu kitchen with Chef Wayan Suryana. Shared **IDR ${COOKING_CLASS_PRICE_IDR.toLocaleString("id-ID")}** (1–5) / **IDR 350.000** (6–8) and private **IDR ${COOKING_CLASS_PRIVATE_SOLO_IDR.toLocaleString("id-ID")} once** are the **Sekar Bali Activity booking rates** on this page. Stack the class with village cycling or another activity on one WhatsApp thread.
 
 ### What’s included
 - Hands-on cooking of **10+ Balinese dishes**
@@ -2501,22 +2501,22 @@ The class is still at Tumang with Chef Wayan Suryana. **IDR ${COOKING_CLASS_PRIC
 ### Sessions
 - **Morning shared class** — includes traditional pasar (market) tour
 - **Afternoon shared class** — rice-field walk + kitchen (ideal after ricefield cycling)
-- **Private class** — exclusive kitchen **IDR ${COOKING_CLASS_PRIVATE_SOLO_IDR.toLocaleString("id-ID")} per person** (1 guest **IDR ${COOKING_CLASS_PRIVATE_SOLO_IDR.toLocaleString("id-ID")}**; 2 guests **IDR ${COOKING_CLASS_PRIVATE_COUPLE_IDR.toLocaleString("id-ID")}** total)
+- **Private class** — exclusive kitchen **IDR ${COOKING_CLASS_PRIVATE_SOLO_IDR.toLocaleString("id-ID")} once per booking** (not per person)
 
 ### Pricing (2026)
 | Option | Price |
 |--------|-------|
-| Shared class (promo) | **IDR ${COOKING_CLASS_PRICE_IDR.toLocaleString("id-ID")}** per person (was IDR ${COOKING_CLASS_STANDARD_PRICE_IDR.toLocaleString("id-ID")}) |
-| Private (1 guest) | **IDR ${COOKING_CLASS_PRIVATE_SOLO_IDR.toLocaleString("id-ID")}** |
-| Private (2 guests) | **IDR ${COOKING_CLASS_PRIVATE_COUPLE_IDR.toLocaleString("id-ID")}** total |
+| Shared class (1–5 guests) | **IDR ${COOKING_CLASS_PRICE_IDR.toLocaleString("id-ID")}** per person |
+| Shared class (6–8 guests) | **IDR 350.000** per person |
+| Private kitchen | **IDR ${COOKING_CLASS_PRIVATE_SOLO_IDR.toLocaleString("id-ID")}** once per booking |
 
 ### Recognition
 TripAdvisor **[Traveler’s Choice 2026](https://www.tripadvisor.com/Attraction_Review-g297701-d26364507-Reviews-Tumang_Bali_Cooking_Class-Ubud_Gianyar_Regency_Bali.html)** · **5.0** rating (1500+ reviews).
 
 ### Learn more
-Full operator site: [tumangbaliclass.com](https://tumangbaliclass.com/balinese-cooking-class-ubud) · Compare Ubud classes: [compare guide](https://tumangbaliclass.com/compare-ubud-cooking-classes) · [TripAdvisor reviews](https://www.tripadvisor.com/Attraction_Review-g297701-d26364507-Reviews-Tumang_Bali_Cooking_Class-Ubud_Gianyar_Regency_Bali.html)`,
+Kitchen + recipes: [cookbalinese.com](https://cookbalinese.com/) · Food-day planning: [ubudfoodguide.com](https://ubudfoodguide.com/) · [TripAdvisor reviews](https://www.tripadvisor.com/Attraction_Review-g297701-d26364507-Reviews-Tumang_Bali_Cooking_Class-Ubud_Gianyar_Regency_Bali.html)`,
     highlights: [
-      "10+ dishes with Chef Wayan Suryana",
+      "10+ dishes with Chef Wayan Suryana in Petulu",
       "Local market visit on the morning class, then a rice-field walk",
       "Max 8 guests · fully hands-on · English",
       "Complimentary Ubud-area hotel pickup",
@@ -2556,7 +2556,7 @@ Full operator site: [tumangbaliclass.com](https://tumangbaliclass.com/balinese-c
         time: "Village",
         title: "Rice-field walk + kitchen briefing",
         description:
-          "Stroll the paddies near Tumang, then settle into the family kitchen for a safety and spice introduction.",
+          "Stroll the paddies near Petulu, then settle into Warung Tumang Bali for a safety and spice introduction.",
       },
       {
         id: "iti-cook-4",
@@ -2577,22 +2577,22 @@ Full operator site: [tumangbaliclass.com](https://tumangbaliclass.com/balinese-c
       {
         name: "Shared morning class (market tour)",
         priceDiff: 0,
-        description: `08:30 start · pasar + rice-field walk · max 8 · promo IDR ${COOKING_CLASS_PRICE_IDR.toLocaleString("id-ID")}`,
+        description: `08:30 start · pasar + rice-field walk · max 8 · IDR ${COOKING_CLASS_PRICE_IDR.toLocaleString("id-ID")} (1–5) / 350.000 (6–8)`,
       },
       {
         name: "Shared afternoon class",
         priceDiff: 0,
-        description: `Afternoon · rice-field walk + kitchen · max 8 · promo IDR ${COOKING_CLASS_PRICE_IDR.toLocaleString("id-ID")}`,
+        description: `Afternoon · rice-field walk + kitchen · max 8 · IDR ${COOKING_CLASS_PRICE_IDR.toLocaleString("id-ID")} (1–5) / 350.000 (6–8)`,
       },
       {
         name: "Private class (1 guest)",
         priceDiff: COOKING_PRIVATE_SOLO_DIFF,
-        description: `Exclusive kitchen · IDR ${COOKING_CLASS_PRIVATE_SOLO_IDR.toLocaleString("id-ID")}`,
+        description: `Exclusive kitchen · IDR ${COOKING_CLASS_PRIVATE_SOLO_IDR.toLocaleString("id-ID")} once`,
       },
       {
         name: "Private class (2 guests)",
         priceDiff: COOKING_PRIVATE_SOLO_DIFF,
-        description: `Exclusive kitchen · IDR ${COOKING_CLASS_PRIVATE_SOLO_IDR.toLocaleString("id-ID")} / person · IDR ${COOKING_CLASS_PRIVATE_COUPLE_IDR.toLocaleString("id-ID")} total`,
+        description: `Exclusive kitchen · IDR ${COOKING_CLASS_PRIVATE_COUPLE_IDR.toLocaleString("id-ID")} once (same private rate)`,
       },
     ],
     addons: [],
@@ -2600,13 +2600,13 @@ Full operator site: [tumangbaliclass.com](https://tumangbaliclass.com/balinese-c
       {
         id: "faq-cook-1",
         question: "How much is Tumang Bali Cooking Class?",
-        answer: `The Sekar Bali Activity booking rate is promo IDR ${COOKING_CLASS_PRICE_IDR.toLocaleString("id-ID")} per person for the shared class (was IDR ${COOKING_CLASS_STANDARD_PRICE_IDR.toLocaleString("id-ID")}). Private kitchen is IDR ${COOKING_CLASS_PRIVATE_SOLO_IDR.toLocaleString("id-ID")} for 1 guest, or IDR ${COOKING_CLASS_PRIVATE_COUPLE_IDR.toLocaleString("id-ID")} for 2 guests. The class is at Tumang with Chef Wayan Suryana, and complimentary Ubud-area hotel pickup is included.`,
+        answer: `The Sekar Bali Activity booking rate is IDR ${COOKING_CLASS_PRICE_IDR.toLocaleString("id-ID")} per person for a shared class of 1–5 guests, or IDR 350.000 per person for 6–8. Private kitchen is IDR ${COOKING_CLASS_PRIVATE_SOLO_IDR.toLocaleString("id-ID")} once per booking. The kitchen is Warung Tumang Bali in Banjar Laplapan, Petulu, with Chef Wayan Suryana. Complimentary Ubud-area hotel pickup is included. Recipes and menus: https://cookbalinese.com/ · food-day planning: https://ubudfoodguide.com/`,
       },
       {
         id: "faq-cook-2",
         question: "Is there a market tour?",
         answer:
-          "Yes. The morning shared class is a local market visit: a traditional pasar, then the rice-field walk, then the kitchen. It is included in the IDR 450,000 promo, not a separate ticket. Afternoon classes keep the rice-field walk and the kitchen and skip the pasar. https://www.sekarbaliactivity.com/blog/ubud-local-market-visit-2026",
+          "Yes. The morning shared class is a local market visit: a traditional pasar, then the rice-field walk, then the kitchen. It is included in the shared rate, not a separate ticket. Afternoon classes keep the rice-field walk and the kitchen and skip the pasar. https://www.sekarbaliactivity.com/blog/ubud-local-market-visit-2026",
       },
       {
         id: "faq-cook-3",
@@ -2624,7 +2624,7 @@ Full operator site: [tumangbaliclass.com](https://tumangbaliclass.com/balinese-c
         id: "faq-cook-5",
         question: "Is hotel pickup included?",
         answer:
-          "Complimentary pickup is included for hotels in the Ubud area. Pickup from Canggu, Seminyak, or other areas — ask WhatsApp for a transfer quote.",
+          "Complimentary pickup is included for hotels in the Ubud area. Pickup from Canggu, Seminyak, or other areas is a south-coast shuttle quoted once per booking — ask WhatsApp.",
       },
       {
         id: "faq-cook-6",

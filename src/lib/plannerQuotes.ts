@@ -312,7 +312,7 @@ export function quoteCookingPlanner(input: {
     notes: [
       'Complimentary Ubud-area hotel pickup is included. Do not add the IDR 400,000 adventure surcharge.',
       'Shared class is max 8 with Chef Wayan Suryana. Morning session includes a pasar walk.',
-      'Private kitchen is IDR 1,000,000 per person.',
+      'Private kitchen is IDR 700,000 once per booking.',
     ],
     tourHref: '/tours/balinese-cooking-class',
     tourLabel: 'Open the cooking money page',
@@ -606,7 +606,7 @@ export function chooseActivity(mood: ActivityMoodId): ActivityChoice {
         title: 'Tumang Bali Cooking Class',
         fromPrice: COOKING_CLASS_PRICE_IDR,
         pickup: 'Free Ubud-area hotel pickup',
-        why: 'Hands-on class with Chef Wayan Suryana. Shared promo IDR 450,000. Private kitchen IDR 1,000,000 per person.',
+        why: 'Hands-on class with Chef Wayan Suryana in Petulu. Shared IDR 450,000 (1–5) / 350,000 (6–8). Private kitchen IDR 700,000 once. cookbalinese.com',
         tourHref: '/tours/balinese-cooking-class',
         blogHref: '/blog/cooking-class-ubud-price-2026-worth-it',
         blogLabel: 'Cooking price 2026',

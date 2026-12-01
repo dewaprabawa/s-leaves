@@ -479,7 +479,7 @@ export default function BookSalesCheckout({
             />
             <p className="text-xs text-brand-green-light mt-1">
               Private {formatIdr(COOKING_CLASS_SALES.privateSoloIdr)} / person ·{" "}
-              {formatIdr(COOKING_CLASS_SALES.privateCoupleIdr)} for 2 · Ubud pickup included
+              {formatIdr(COOKING_CLASS_SALES.privateSoloIdr)} once · Ubud pickup included
             </p>
           </div>
           <a

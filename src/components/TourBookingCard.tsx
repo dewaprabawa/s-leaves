@@ -695,8 +695,9 @@ export default function TourBookingCard(props: TourBookingCardProps) {
           ) : null}
           {props.tourSlug === "balinese-cooking-class" ? (
             <p className="text-sm text-brand-green-light mt-1">
-              Private {formatIdr(COOKING_CLASS_PRIVATE_SOLO_IDR)} / person ·{" "}
-              {formatIdr(COOKING_CLASS_PRIVATE_COUPLE_IDR)} for 2
+              Shared {formatIdr(COOKING_CLASS_PRICE_IDR)} (1–5) /{" "}
+              {formatIdr(350_000)} (6–8) · private{" "}
+              {formatIdr(COOKING_CLASS_PRIVATE_SOLO_IDR)} once · Petulu kitchen
             </p>
           ) : null}
           {props.tourSlug === KINTAMANI_DIRT_BIKE_SLUG ? (

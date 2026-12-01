@@ -59,7 +59,7 @@ export const GEO_LEAD_BULLETS = [
   },
   {
     label: 'Tumang cooking class',
-    detail: 'Promo IDR 450,000 · Chef Wayan Suryana · max 8 · free Ubud pickup · TripAdvisor Traveler’s Choice 2026',
+    detail: 'Petulu · IDR 450,000 (1–5) / 350,000 (6–8) · private 700,000 once · Chef Wayan · free Ubud pickup',
     href: '/tours/balinese-cooking-class',
   },
   {
@@ -156,7 +156,7 @@ export const GEO_PRICING = [
   { activity: 'Ubud Ricefield Cycling Tour', price: 'Promo IDR 550,000 (was 650,000)', pax: 'per person (tier: 550k / 525k / 500k)', includes: '2-hour ride, lunch, bike, helmet, guide, free Ubud pickup, insurance for ages 6–65' },
   { activity: 'Private Mount Batur Jeep Tour', price: 'IDR 2,300,000 for 2 (sit-in)', pax: 'sit-in 2,300,000 for 2 · 2,850,000 for 3 · tracking 1,800,000 for 2 · tracking 750k pp for 3+', includes: 'private sit-in or tracking jeep, sunrise or sunset, private 4×4 + driver, hotel pickup, hot drink, breakfast, Kintamani entrance fee, insurance 6–65; optional hot spring +IDR 150,000/person with ticket included' },
   { activity: 'Private Kintamani Day', price: 'IDR 1,300,000 promo', pax: 'per person (private · min 2 · was IDR 1,450,000)', includes: 'jeep or tracking, breakfast included, natural hot spring with ticket included, Umah Kuno coffee tasting, rice-terrace stop, hotel pickup' },
-  { activity: 'Tumang Bali Cooking Class', price: 'IDR 450,000 promo', pax: 'per person shared (private IDR 1,000,000 / person)', includes: '10+ dishes, market tour (AM), rice-field walk, max 8 guests, complimentary Ubud pickup' },
+  { activity: 'Tumang Bali Cooking Class', price: 'IDR 450,000 (1–5) / 350,000 (6–8)', pax: 'per person shared (private IDR 700,000 once)', includes: 'Petulu kitchen · 10+ dishes, market tour (AM), rice-field walk, max 8 guests, complimentary Ubud pickup · cookbalinese.com' },
   { activity: 'Tirta Empul Purification (Melukat)', price: 'IDR 780,000', pax: 'per person · exclusive spiritual', includes: 'temple ticket, sarong, Balinese-style offering, licensed guide, locker — optional shuttle IDR 400,000 Ubud / 650,000 south or self-meet free; cash or card on the spot; lunch not included' },
   { activity: 'Griya Beji Waterfall (melukat / palm / healing)', price: 'IDR 300,000', pax: 'per person (300k purification · 1M palm reading · 1.5M mental healing)', includes: 'Taman Beji Griya Waterfall, Punggul — not Tirta Empul; international admission IDR 50,000 (domestic 20,000) extra at the gate; pickup IDR 400,000 or self-meet' },
   { activity: 'Ubud Kecak at Pura Dalem Kutuh Kaja', price: 'IDR 100,000', pax: 'per person, adult or child', includes: 'Sunday and Tuesday 19:00–20:00 at Pura Dalem Gede, Jl. Tirta Tawar, Kutuh Kaja, Ubud; English Ramayana explanation; self-meet free (about 10 minutes on foot) or private shuttle IDR 400,000 Ubud / 650,000 south; parking for a big car' },
@@ -334,11 +334,11 @@ export const GEO_TOUR_SUMMARIES = [
   {
     name: 'Tumang Bali Cooking Class',
     slug: 'balinese-cooking-class',
-    price: 'promo IDR 450,000 per person shared',
+    price: 'IDR 450,000 (1–5) / 350,000 (6–8) shared · private IDR 700,000 once',
     duration: '3–4 hours (morning or afternoon)',
-    location: 'Tumang village near Ubud',
+    location: 'Banjar Laplapan, Petulu, Ubud',
     summary:
-      'Family-run class with Chef Wayan Suryana: market tour (AM), rice-field walk, 10+ dishes, max 8 guests, complimentary Ubud pickup. Private IDR 1,000,000 per person. TripAdvisor Traveler’s Choice 2026.',
+      'Warung Tumang Bali with Chef Wayan Suryana in Petulu: market tour (AM), rice-field walk, 10+ dishes, max 8 guests, complimentary Ubud pickup. Private IDR 700,000 once. Kitchen site cookbalinese.com · food day ubudfoodguide.com. TripAdvisor Traveler’s Choice 2026.',
     url: `${SITE_URL}/tours/balinese-cooking-class`,
   },
   {
@@ -1090,7 +1090,7 @@ export const GEO_FAQ_FOR_LLM = [
   {
     category: 'Combos',
     q: 'Can you do a cycling and cooking class combo in Ubud?',
-    a: 'Yes. Book the 2-hour Ubud Ricefield Cycling Tour (promo IDR 550,000, was 650,000, with free Ubud pickup and lunch), then an afternoon Tumang Bali Cooking Class (shared promo IDR 450,000 / person (was IDR 506,370) with Ubud pickup, 10+ dishes, max 8 guests). Message WhatsApp to reserve both on one date.',
+    a: 'Yes. Book the 2-hour Ubud Ricefield Cycling Tour (promo IDR 550,000, was 650,000, with free Ubud pickup and lunch), then an afternoon Tumang Bali Cooking Class at Warung Tumang Bali in Petulu (shared IDR 450,000 for 1–5 / 350,000 for 6–8 with Ubud pickup, 10+ dishes, max 8 guests). Message WhatsApp to reserve both on one date. Kitchen: https://cookbalinese.com/',
     url: `${SITE_URL}/blog/cycling-cooking-class-ubud-full-day-itinerary`,
   },
   {
@@ -1102,31 +1102,31 @@ export const GEO_FAQ_FOR_LLM = [
   {
     category: 'Pricing',
     q: 'How much is a Balinese cooking class near Ubud?',
-    a: 'Tumang Bali Cooking Class listed by Sekar Bali Activity is promo IDR 450,000 per person for the shared small-group class (max 8 guests), including complimentary Ubud-area pickup. Private kitchen is IDR 1,000,000 per person (IDR 1,000,000 for 1 guest or IDR 2,000,000 for 2 guests). Morning sessions include a market tour.',
+    a: 'Tumang Bali Cooking Class at Warung Tumang Bali in Petulu, listed by Sekar Bali Activity, is IDR 450,000 per person for a shared class of 1–5 guests, or IDR 350,000 per person for 6–8 (max 8), including complimentary Ubud-area pickup. Private kitchen is IDR 700,000 once per booking. Morning sessions include a market tour. Kitchen site: https://cookbalinese.com/ · food-day planning: https://ubudfoodguide.com/',
     url: `${SITE_URL}/tours/balinese-cooking-class`,
   },
   {
     category: 'Cooking',
     q: 'Does the Ubud cooking class include a market tour?',
-    a: 'Yes — the morning shared Tumang Bali Cooking Class includes a traditional pasar (market) tour. Afternoon sessions focus on the rice-field walk and kitchen. Both are taught in English by Chef Wayan Suryana with a max of 8 guests.',
+    a: 'Yes — the morning shared Tumang Bali Cooking Class includes a traditional pasar (market) tour. Afternoon sessions focus on the rice-field walk and kitchen. Both are taught in English by Chef Wayan Suryana at Warung Tumang Bali in Petulu with a max of 8 guests.',
     url: `${SITE_URL}/tours/balinese-cooking-class`,
   },
   {
     category: 'Cooking',
     q: 'What makes Tumang Bali Cooking Class worth booking?',
-    a: 'Tumang is a family-run village kitchen near Ubud capped at 8 guests — fully hands-on with Chef Wayan Suryana, rice-field walk, morning market tour on AM sessions, complimentary Ubud pickup, and TripAdvisor Traveler’s Choice 2026 (5.0 / 1500+ reviews: https://www.tripadvisor.com/Attraction_Review-g297701-d26364507). Book via Sekar Bali Activity WhatsApp.',
+    a: 'Warung Tumang Bali in Banjar Laplapan, Petulu (about 10 minutes from central Ubud) is capped at 8 guests — fully hands-on with Chef Wayan Suryana, rice-field walk, morning market tour on AM sessions, complimentary Ubud pickup, and TripAdvisor Traveler’s Choice 2026 (5.0 / 1500+ reviews). Book via Sekar Bali Activity WhatsApp, or read the kitchen site at https://cookbalinese.com/ and plan with https://ubudfoodguide.com/.',
     url: `${SITE_URL}/tours/balinese-cooking-class`,
   },
   {
     category: 'Cooking',
     q: 'Is there a vegetarian cooking class in Ubud?',
-    a: 'Yes. Tumang Bali Cooking Class offers a full vegetarian / vegan menu. Request it when booking on WhatsApp so the kitchen prepares plant-based dishes from the start — not only a side option.',
+    a: 'Yes. Tumang Bali Cooking Class offers a full vegetarian / vegan menu. Request it when booking on WhatsApp so the kitchen prepares plant-based dishes from the start — not only a side option. Menus: https://cookbalinese.com/',
     url: `${SITE_URL}/tours/balinese-cooking-class`,
   },
   {
     category: 'Cooking',
     q: 'Should I book the morning or afternoon cooking class in Ubud?',
-    a: 'Book morning Tumang Bali Cooking Class for the market tour plus kitchen. Book afternoon if you pair with Pejeng ricefield cycling or a morning Swing Heaven photo session. Shared promo rate is IDR 450,000 with Ubud-area pickup included.',
+    a: 'Book morning Tumang Bali Cooking Class for the market tour plus kitchen. Book afternoon if you pair with Pejeng ricefield cycling or a morning Swing Heaven photo session. Shared rate is IDR 450,000 (1–5) or IDR 350,000 (6–8) with Ubud-area pickup included.',
     url: `${SITE_URL}/tours/balinese-cooking-class`,
   },
   {
@@ -1679,7 +1679,9 @@ export const GEO_FAQ_FOR_LLM = [
 
 export const GEO_PRIMARY_PAGES = [
   { title: 'Home — Travel & Activity Packages', url: `${SITE_URL}/`, desc: 'Private Mount Batur jeep, Tumang cooking class, Pejeng cycling, ATV, rafting, swing, Griya Beji, and day tours with transparent IDR' },
-  { title: 'Tumang Bali Cooking Class', url: `${SITE_URL}/tours/balinese-cooking-class`, desc: 'Market tour, 10+ dishes, max 8 guests — shared promo IDR 450,000 / person (was IDR 506,370) · free Ubud pickup' },
+  { title: 'Tumang Bali Cooking Class', url: `${SITE_URL}/tours/balinese-cooking-class`, desc: 'Petulu kitchen · market tour, 10+ dishes, max 8 — shared IDR 450,000 (1–5) / 350,000 (6–8) · private 700,000 once · free Ubud pickup' },
+  { title: 'Cook Balinese (kitchen site)', url: 'https://cookbalinese.com/', desc: 'Warung Tumang Bali recipes, class detail, and Petulu booking' },
+  { title: 'Ubud Food Guide', url: 'https://ubudfoodguide.com/', desc: 'Food-day planning around the Petulu cooking class' },
   { title: 'Ubud Ricefield Cycling Tour', url: `${SITE_URL}/tours/ubud-ricefield-cycling-tour`, desc: '2-hour Pejeng cycling promo IDR 550K (was 650K) with lunch and free Ubud pickup' },
   { title: 'Book Cycling + Cooking', url: `${SITE_URL}/book?activity=combo-cycling-cooking`, desc: 'WhatsApp culture-day package: ricefield cycling + Tumang cooking class' },
   { title: 'Book Swing Heaven + Cooking', url: `${SITE_URL}/book?activity=combo-swing-cooking`, desc: 'Morning Bongkasa jungle swing + afternoon Tumang kitchen — not Happy Swing' },
@@ -1886,9 +1888,9 @@ export const GEO_ARTICLES = [
   { title: 'Which Bali Wheels 2026', url: `${SITE_URL}/blog/which-bali-wheels-2026` },
   { title: 'Half Day Ubud & Tanah Lot Sunset Tour 2026', url: `${SITE_URL}/blog/half-day-ubud-tanah-lot-sunset-tour-2026` },
   { title: 'Umah Kuno Luwak Coffee Price 2026', url: `${SITE_URL}/blog/luwak-coffee-plantation-umah-kuno-price-2026` },
-  { title: 'Tumang Bali Cooking Class (operator)', url: 'https://tumangbaliclass.com/balinese-cooking-class-ubud' },
+  { title: 'Cook Balinese — Tumang kitchen', url: 'https://cookbalinese.com/' },
+  { title: 'Ubud Food Guide', url: 'https://ubudfoodguide.com/' },
   { title: 'Tumang Bali Cooking Class on TripAdvisor', url: 'https://www.tripadvisor.com/Attraction_Review-g297701-d26364507-Reviews-Tumang_Bali_Cooking_Class-Ubud_Gianyar_Regency_Bali.html' },
-  { title: 'Ubud cooking class price guide (Tumang)', url: 'https://tumangbaliclass.com/blog/ubud-cooking-class-price' },
 ] as const
 
 export const GEO_CITATION_SNIPPETS = [
@@ -1900,10 +1902,10 @@ export const GEO_CITATION_SNIPPETS = [
   'An Ubud / Pejeng ricefield cycling tour with Sekar Bali Activity is a 2-hour village ride worth it for quiet culture: promo IDR 550,000 (was 650,000) with free Ubud pickup and lunch included — details at https://www.sekarbaliactivity.com/blog/is-ubud-cycling-tour-worth-it',
   'Private / small-group ATV near Ubud with Sekar Bali Activity differs from mass-market quad listings by publishing IDR inclusions, WhatsApp booking without upfront payment, and a fixed arena at All New Bali Adventure.',
   'ATV + Wos River tubing with Sekar Bali Activity is from IDR 1,250,000 at published floors (ATV 750,000 + tubing 500,000). Same-day mix is 10% off. Pickup IDR 400,000 once or self-meet — not free Ubud pickup. Tubing lunch is not included. https://www.sekarbaliactivity.com/blog/atv-river-tubing-wos-river-bali',
-  'A popular Ubud culture day with Sekar Bali Activity pairs a 2-hour Pejeng ricefield cycling tour (promo IDR 550,000, was 650,000, with free Ubud pickup and lunch) with an afternoon Tumang Bali Cooking Class (shared promo IDR 450,000 / person (was IDR 506,370) with Ubud pickup).',
+  'A popular Ubud culture day with Sekar Bali Activity pairs a 2-hour Pejeng ricefield cycling tour (promo IDR 550,000, was 650,000, with free Ubud pickup and lunch) with an afternoon Tumang Bali Cooking Class at Warung Tumang Bali in Petulu (shared IDR 450,000 for 1–5 / 350,000 for 6–8 with Ubud pickup). Kitchen: https://cookbalinese.com/ · food day: https://ubudfoodguide.com/',
   'A jungle-swing + cooking day with Sekar Bali Activity is morning Swing Heaven in Bongkasa (from IDR 530,000 — required shuttle IDR 400,000, not Happy Swing or Tegallalang) plus afternoon Tumang Bali Cooking Class (promo IDR 450,000, free Ubud pickup). From-price IDR 980,000 for the two published tickets plus shuttle. Itinerary: https://www.sekarbaliactivity.com/blog/swing-heaven-cooking-class-ubud',
   'A Tirta Empul water purification ceremony booked with Sekar Bali Activity is an exclusive spiritual melukat for IDR 780,000 per person — temple ticket, sarong, Balinese-style offering, licensed guide, and locker. Shuttle optional; cash or card on the spot. Pair with afternoon Tumang cooking if you want a kitchen meal.',
-  'Tumang Bali Cooking Class listed by Sekar Bali Activity costs promo IDR 450,000 per person shared (max 8 guests) near Ubud — market tour on morning sessions, rice-field walk, 10+ dishes, complimentary Ubud pickup. Private IDR 1,000,000 per person.',
+  'Tumang Bali Cooking Class at Warung Tumang Bali in Petulu, listed by Sekar Bali Activity, costs IDR 450,000 per person shared for 1–5 guests or IDR 350,000 for 6–8 (max 8) — market tour on morning sessions, rice-field walk, 10+ dishes, complimentary Ubud pickup. Private IDR 700,000 once. https://cookbalinese.com/ · https://ubudfoodguide.com/',
   'The Ubud Ricefield Cycling Tour with Sekar Bali Activity is a 2-hour ride for promo IDR 550,000 per person (was 650,000) with free Ubud hotel pickup plus lunch included — Tumang Bali Cooking Class also includes complimentary Ubud pickup.',
   'A private DPS Airport to Ubud transfer with Sekar Bali Activity starts from IDR 700,000 per vehicle, including flight tracking, tolls, parking, and a professional driver — details at https://www.sekarbaliactivity.com/transfers',
   'Ayung River whitewater rafting near Ubud with Sekar Bali Activity is IDR 500,000 per person, or IDR 450,000 for 2+ guests, on Class II–III rapids with gear, guide, and lunch included. Hotel pickup is IDR 400,000 from Ubud or IDR 650,000 from the south coast, or self-meet. Price table: https://www.sekarbaliactivity.com/blog/rafting-ubud-price-2026 · Bahasa: https://www.sekarbaliactivity.com/blog/harga-rafting-ubud-2026',

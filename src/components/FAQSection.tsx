@@ -76,6 +76,10 @@ const faqs = [
     answer: "IDR 780,000 per person for an exclusive spiritual purification at Tirta Empul — about 2.5 hours. Includes temple ticket, sarong, Balinese-style offering, licensed guide, and locker. Breakfast is not included. Optional shuttle IDR 400,000 from Ubud or IDR 650,000 from the south coast; self-meet or your own driver is free. Pay on the spot — cash or card. Typical start 08:00 or 09:00. This is not Griya Beji Waterfall in Punggul."
   },
   {
+    question: "Do villa guests at Ubud Villa Stays get lower activity rates?",
+    answer: "Yes. Book accommodation at https://www.ubudvillastays.com (The Hideaway or Sawah Retreat on Jl. Tirta Tawar) and unlock guest rates on this desk: ATV single IDR 500,000, ATV tandem IDR 850,000, Ayung rafting IDR 400,000, and Tirta Empul melukat IDR 700,000 including hotel/villa pickup — plus more packages on WhatsApp. Mention your villa dates when you book. Full guest card: https://www.ubudvillastays.com/activities/guest-activity-promos"
+  },
+  {
     question: "How much is Griya Beji Waterfall purification near Ubud?",
     answer: "Waterfall purification (melukat) at Taman Beji Griya Waterfall in Punggul is IDR 300,000 per person. Palm reading is IDR 1,000,000. Mental healing is IDR 1,500,000. International admission IDR 50,000 (domestic 20,000) is extra at the gate. Hotel pickup is IDR 400,000 or self-meet. This is not Tirta Empul. Confirm the 2026 park board on WhatsApp."
   },

@@ -7,6 +7,7 @@ import { FAQSection } from "@/components/FAQSection"
 import AntiScamSection from "@/components/AntiScamSection"
 import TrustAndSafetySection from "@/components/TrustAndSafetySection"
 import GeoAnswerBlock from "@/components/GeoAnswerBlock"
+import VillaGuestPromoSection from "@/components/VillaGuestPromoSection"
 import { BookingPopup, type TourConfig } from "@/components/BookingPopup"
 import {
   ATV_FLEET_TOUR,
@@ -1265,6 +1266,7 @@ export default function Home() {
         </div>
       </section>
 
+      <VillaGuestPromoSection />
       <GeoAnswerBlock />
       <FAQSection />
       <TrustAndSafetySection />

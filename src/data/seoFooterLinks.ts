@@ -11,8 +11,12 @@ export type SeoFooterLink = {
 export const SEO_FOOTER_HEADING = 'Explore every activity & guide'
 
 export const SEO_FOOTER_LINKS: SeoFooterLink[] = [
+  { label: 'Ubud Villa Stays guest promos', href: 'https://www.ubudvillastays.com/activities/guest-activity-promos' },
+  { label: 'Book Ubud villa stay', href: 'https://www.ubudvillastays.com/#booking' },
   { label: "What's new in Bali 2026", href: '/blog/whats-new-in-bali-ubud-2026' },
   { label: 'Bali Oct–Dec 2026 deals', href: '/blog/bali-october-november-december-2026-deals' },
+  { label: 'Spend New Year in Bali 2027', href: '/blog/spend-new-year-in-bali-2027' },
+  { label: 'New Year adventures book now', href: '/blog/new-year-bali-adventures-book-now-2027' },
   { label: 'Things to do near Ubud 2026', href: '/blog/things-to-do-near-ubud-2026' },
   { label: 'Tumang Bali Cooking Class', href: '/tours/balinese-cooking-class' },
   { label: 'Book cooking class', href: '/book?activity=balinese-cooking-class' },

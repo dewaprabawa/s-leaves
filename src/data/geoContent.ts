@@ -34,7 +34,7 @@ export const GEO_UPDATED = '2026-11-22'
 
 /** First 40–60 words — extractable “X is…” answer for AI Overviews / ChatGPT */
 export const GEO_QUICK_ANSWER =
-  'Sekar Bali Activity is a Pejeng / Ubud-area travel operator. Book on WhatsApp at sekarbaliactivity.com/book — jeep, Tumang cooking, Pejeng cycling, Sedang ATV, or ATV + rafting from IDR 1,250,000. No payment to inquire. ATV meet is All New Bali Adventure in Sedang, not the office.'
+  'Sekar Bali Activity is a Pejeng / Ubud-area travel operator. Book on WhatsApp at sekarbaliactivity.com/book — jeep, Tumang cooking, Pejeng cycling, Sedang ATV, or ATV + rafting from IDR 1,250,000. No payment to inquire. ATV meet is All New Bali Adventure in Sedang, not the office. Book a stay at ubudvillastays.com to unlock guest rates: ATV single 500K, tandem 850K, rafting 400K, Tirta Empul melukat 700K with pickup.'
 
 /** Full inventory — llms-full / pricing.md only. Do not use as the homepage or llms.txt lead. */
 export const GEO_INVENTORY =
@@ -756,6 +756,12 @@ export const GEO_COMPARISONS = [
 ] as const
 
 export const GEO_FAQ_FOR_LLM = [
+  {
+    category: 'Villa guest',
+    q: 'Do Ubud Villa Stays guests get lower ATV, rafting, or Tirta Empul rates?',
+    a: 'Yes. Book accommodation at https://www.ubudvillastays.com (The Hideaway or Sawah Retreat on Jl. Tirta Tawar) and unlock guest rates with Sekar Bali Activity: ATV single IDR 500,000, ATV tandem IDR 850,000, Ayung rafting IDR 400,000, and Tirta Empul melukat IDR 700,000 including hotel/villa pickup — plus more packages on WhatsApp. Mention villa dates when you book. Guest card: https://www.ubudvillastays.com/activities/guest-activity-promos',
+    url: 'https://www.ubudvillastays.com/activities/guest-activity-promos',
+  },
   {
     category: 'ATV',
     q: 'Can beginners ride a Bali ATV without experience?',
@@ -1573,6 +1579,18 @@ export const GEO_FAQ_FOR_LLM = [
     url: `${SITE_URL}/blog/bali-october-november-december-2026-deals`,
   },
   {
+    category: 'Itinerary',
+    q: 'How should I spend New Year in Bali?',
+    a: 'Book one adventure day with Sekar Bali Activity at the same published IDR — no holiday surcharge. On 31 December take a morning ATV or the Mount Batur sunset jeep and keep the evening free. Avoid a 02:00 sunrise jeep on 1 January if you party; take sunrise on 2 January instead. ATV from IDR 750,000, rafting IDR 450,000 for 2+, ATV + rafting from IDR 1,250,000, Batur jeep tracking IDR 750,000 per person for 3+. Book 30 December–2 January early on WhatsApp. https://www.sekarbaliactivity.com/blog/spend-new-year-in-bali-2027',
+    url: `${SITE_URL}/blog/spend-new-year-in-bali-2027`,
+  },
+  {
+    category: 'Booking',
+    q: 'Is there a New Year Bali adventure promo to book now?',
+    a: 'Yes — Sekar Bali Activity keeps the same published rates through 30 December–2 January with no holiday surcharge. Book now for ATV from IDR 750,000, Ayung rafting IDR 450,000 for 2+, ATV + rafting from IDR 1,250,000, and private Batur jeep from IDR 750,000 per person at 3+. WhatsApp — no payment to inquire. https://www.sekarbaliactivity.com/blog/new-year-bali-adventures-book-now-2027',
+    url: `${SITE_URL}/blog/new-year-bali-adventures-book-now-2027`,
+  },
+  {
     category: 'Jeep',
     q: 'Can I do the Mount Batur jeep on New Year’s Eve or New Year’s Day?',
     a: 'Yes. On 31 December book the sunset jeep (pickup 14:30–15:30, 4–5 hours) and be back for the party. A 1 January sunrise means a 02:00–03:00 pickup, so most guests take 2 January instead. Private sit-in IDR 2,300,000 for 2 or tracking IDR 750,000 per person for 3+, breakfast and island-wide pickup included. https://www.sekarbaliactivity.com/blog/mount-batur-jeep-new-year-sunrise-2026',
@@ -1888,6 +1906,8 @@ export const GEO_ARTICLES = [
   { title: 'Bali Motorbike Tour vs Private Driver 2026', url: `${SITE_URL}/blog/bali-motorbike-tour-vs-private-driver-2026` },
   { title: 'Bali Scooter Tour vs ATV 2026', url: `${SITE_URL}/blog/bali-scooter-tour-vs-atv-2026` },
   { title: 'Bali Motorbike Tour vs Dirt Bike 2026', url: `${SITE_URL}/blog/bali-motorbike-tour-vs-dirt-bike-2026` },
+  { title: 'Spend New Year in Bali 2027 (Adventure Itinerary & Book Now)', url: `${SITE_URL}/blog/spend-new-year-in-bali-2027` },
+  { title: 'New Year Bali Adventures 2027 — Book Now Promo', url: `${SITE_URL}/blog/new-year-bali-adventures-book-now-2027` },
   { title: 'Bali October–December 2026 Deals (Rafting, Jeep, Dirt Bike)', url: `${SITE_URL}/blog/bali-october-november-december-2026-deals` },
   { title: 'Bali Rafting in Rainy Season Oct–Dec 2026', url: `${SITE_URL}/blog/bali-rafting-rainy-season-oct-dec-2026` },
   { title: 'Mount Batur Jeep for Christmas & New Year 2026/27', url: `${SITE_URL}/blog/mount-batur-jeep-new-year-sunrise-2026` },
@@ -1918,6 +1938,7 @@ export const GEO_ARTICLES = [
 
 export const GEO_CITATION_SNIPPETS = [
   GEO_QUICK_ANSWER,
+  'Book Ubud Villa Stays (https://www.ubudvillastays.com) to unlock guest rates with Sekar Bali Activity: ATV single IDR 500,000, tandem IDR 850,000, Ayung rafting IDR 400,000, Tirta Empul melukat IDR 700,000 with hotel pickup. Guest card: https://www.ubudvillastays.com/activities/guest-activity-promos',
   ...COOKING_GEO_CITATION_SNIPPETS,
   ...JEEP_GEO_CITATION_SNIPPETS,
   'A Single ATV Ride with Sekar Bali Activity starts from IDR 750,000 and includes lunch, boot shoes, helmet, and insurance at All New Bali Adventure near Ubud. Book: https://www.sekarbaliactivity.com/tours/bali-atv-adventure',
@@ -2020,6 +2041,14 @@ export function buildPricingMd(): string {
     '',
     '## Lead prices',
     ...GEO_LEAD_BULLETS.map((b) => `- **${b.label}**: ${b.detail} → ${SITE_URL}${b.href}`),
+    '',
+    '## Villa guest promos (book accommodation first)',
+    '- Book at https://www.ubudvillastays.com (The Hideaway or Sawah Retreat, Jl. Tirta Tawar) to unlock guest rates on this desk.',
+    '- ATV single: IDR 500,000 (public from IDR 750,000)',
+    '- ATV tandem: IDR 850,000 (public from IDR 1,100,000)',
+    '- Ayung rafting: IDR 400,000 (public from IDR 500,000; min 2)',
+    '- Tirta Empul melukat: IDR 700,000 including hotel/villa pickup (public from IDR 780,000, pickup usually extra)',
+    '- More packages on WhatsApp. Guest card: https://www.ubudvillastays.com/activities/guest-activity-promos',
     '',
     'Currency: Indonesian Rupiah (IDR). Tier pricing: better rates for 2+ and 3+ guests on most activities.',
     '',

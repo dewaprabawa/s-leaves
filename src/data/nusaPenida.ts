@@ -75,24 +75,6 @@ export const NUSA_PENIDA_PACKAGES: PenidaPackage[] = [
     stops: "Manta Bay, Wall Bay, Gamat Bay or Crystal Bay, plus Kelingking, Broken Beach, and Angel Billabong",
     includesLunch: true,
   },
-  {
-    key: "sharing-west",
-    name: "Sharing west — one car, up to 6 guests",
-    adultIdr: 800_000,
-    childIdr: 700_000,
-    minPax: 1,
-    stops: "Kelingking Beach, Broken Beach, and Angel Billabong",
-    includesLunch: false,
-  },
-  {
-    key: "sharing-west-snorkel",
-    name: "Sharing west + snorkeling — one car, up to 6 guests",
-    adultIdr: 1_100_000,
-    childIdr: 800_000,
-    minPax: 1,
-    stops: "Manta Bay, Wall Bay, Crystal Bay, and GT Point, plus Kelingking, Broken Beach, and Angel Billabong",
-    includesLunch: true,
-  },
 ]
 
 const FROM_ADULT = Math.min(...NUSA_PENIDA_PACKAGES.map((p) => p.adultIdr))
@@ -115,7 +97,7 @@ export const NUSA_PENIDA_TOUR: Tour = {
   childPrice: Math.min(...NUSA_PENIDA_PACKAGES.map((p) => p.childIdr)),
   seoTitle: "Nusa Penida Snorkeling & Day Trip from Sanur",
   seoDescription:
-    "Nusa Penida day trip from Sanur. Snorkel Manta Point — mantas not guaranteed; the boat team hunts the best spot. GoPro on snorkel days. From IDR 800,000.",
+    "Nusa Penida day trip from Sanur. Snorkel Manta Point — mantas not guaranteed; the boat team hunts the best spot. GoPro on snorkel days. From IDR 1,100,000.",
   heroImage: {
     url: "/images/adventures/nusa-penida-diamond-beach.jpg",
     alt: "Diamond Beach on Nusa Penida, a pale cove under white cliffs on the east-coast tour",
@@ -173,8 +155,8 @@ export const NUSA_PENIDA_TOUR: Tour = {
     },
   ],
   shortDescription:
-    "A full-day Nusa Penida trip on the Sanur fast boat. Private west or east from IDR 1,100,000. Snorkeling from IDR 1,200,000 — mantas are wild and not guaranteed, but the boat team works the best safe spot that morning. Sharing west from IDR 800,000. Hotel pickup is included on the south coast, not from Ubud.",
-  fullDescription: `A Nusa Penida day trip with Sekar Bali Activity is a Sanur fast-boat day, not an Ubud activity. Private west or east is ${idr(1_100_000)} per adult. Snorkeling is ${idr(1_200_000)}. A shared west car starts at ${idr(800_000)}. Children ages 4–9 pay the child rate. Age 10 and older pay the adult rate. Minimum two guests on every private departure.
+    "A full-day Nusa Penida trip on the Sanur fast boat. Private west or east from IDR 1,100,000. Snorkeling from IDR 1,200,000 — mantas are wild and not guaranteed, but the boat team works the best safe spot that morning. Hotel pickup is included on the south coast, not from Ubud.",
+  fullDescription: `A Nusa Penida day trip with Sekar Bali Activity is a Sanur fast-boat day, not an Ubud activity. Private west or east is ${idr(1_100_000)} per adult. Snorkeling is ${idr(1_200_000)}. Children ages 4–9 pay the child rate. Age 10 and older pay the adult rate. Minimum two guests on every private departure.
 
 ## Why is a Nusa Penida snorkeling day unique?
 
@@ -188,7 +170,7 @@ No. Manta rays are wild animals. There are mornings when they are not showing at
 
 ## How much is a Nusa Penida tour from Sanur?
 
-A private Nusa Penida west or east tour is ${idr(1_100_000)} per adult and ${idr(900_000)} for a child ages 4–9, minimum two guests. West plus east is ${idr(1_300_000)} per adult. Snorkeling is ${idr(1_200_000)}. The west-and-snorkel private day is ${idr(1_500_000)}. Sharing west, one car for up to six people, is ${idr(800_000)} per adult. Those figures include the Sanur–Penida–Sanur fast boat and entrance tickets.
+A private Nusa Penida west or east tour is ${idr(1_100_000)} per adult and ${idr(900_000)} for a child ages 4–9, minimum two guests. West plus east is ${idr(1_300_000)} per adult. Snorkeling is ${idr(1_200_000)}. The west-and-snorkel private day is ${idr(1_500_000)}. Those figures include the Sanur–Penida–Sanur fast boat and entrance tickets.
 
 | Package | Adult | Child 4–9 | Minimum |
 | --- | --- | --- | --- |
@@ -204,7 +186,7 @@ Private west visits Kelingking Beach, Broken Beach, Angel Billabong, and Crystal
 
 Yes, on a snorkeling ticket. Manta Bay and Manta Point are the coral-reef stops where you look for manta rays. Crystal Bay is the turtle stop. A turtle or a manta is not guaranteed. When mantas are not showing, the crew still works the reef for fish and coral and will try a better nearby spot if the sea is safe.
 
-The snorkeling day, ${idr(1_200_000)} per adult, stops at Manta Point, Wall Bay, and either Gamat Bay or Crystal Bay. Ask for Crystal Bay when turtles are the reason you are going. Private west plus snorkeling and sharing west plus snorkeling also include the Manta Bay reef. Sharing west plus snorkeling lists Crystal Bay on the stop list. Private west visits Crystal Bay from the cliff, not as a snorkel. This is mask and fins, not scuba.
+The snorkeling day, ${idr(1_200_000)} per adult, stops at Manta Point, Wall Bay, and either Gamat Bay or Crystal Bay. Ask for Crystal Bay when turtles are the reason you are going. Private west plus snorkeling also includes the Manta Bay reef. Private west visits Crystal Bay from the cliff, not as a snorkel. This is mask and fins, not scuba.
 
 ## What does the Nusa Penida snorkeling day include?
 
@@ -212,7 +194,7 @@ The snorkeling day makes three stops: Manta Point for the coral reef and manta l
 
 ## Are GoPro underwater photos included?
 
-Yes, on a snorkeling ticket. Underwater GoPro photos and videos are included and shared with you after the trip. That covers the snorkeling day, private west plus snorkeling, and sharing west plus snorkeling. Cliff-only west, east, and sharing-west days do not include underwater footage. A manta or a turtle in the photos is not guaranteed — the reel still covers the reef and your time in the water.
+Yes, on a snorkeling ticket. Underwater GoPro photos and videos are included and shared with you after the trip. That covers the snorkeling day and private west plus snorkeling. Cliff-only west and east days do not include underwater footage. A manta or a turtle in the photos is not guaranteed — the reel still covers the reef and your time in the water.
 
 ## What if the sea is unsafe?
 
@@ -221,10 +203,6 @@ If the sea is unsafe, the Nusa Penida day trip from Sanur is postponed. We messa
 ## Is hotel pickup included from Ubud?
 
 Hotel pickup is included only from Sanur, Kuta, Nusa Dua, Jimbaran, Seminyak, and Denpasar. Ubud, Canggu, and Uluwatu are outside that list. Do not assume the Ubud ATV shuttle covers this boat. If your hotel is outside the six areas, send the hotel name on WhatsApp before you book so we can say yes or no.
-
-## What is the difference between private and sharing?
-
-A private departure is your own car on Nusa Penida, minimum two guests, with lunch. Sharing west puts you in one car with other guests, maximum six, at ${idr(800_000)} per adult, and that ticket does not include lunch. Sharing west plus snorkeling is ${idr(1_100_000)} per adult, adds three snorkel stops plus GT Point, and does include lunch and gear. Pick private when you want the car to yourselves.
 
 ### How to book
 Choose the package in the booking card, add the date and guest count, and send the invoice on WhatsApp. No payment to inquire. Say if anyone is ages 4–9 so the child rate applies.`,
@@ -236,7 +214,7 @@ Choose the package in the booking card, add the date and guest count, and send t
     "Coral gardens and turtles at Crystal Bay on snorkel tickets when that stop is listed",
     "GoPro underwater photos and videos on snorkeling tickets, shared after the trip",
     "Unsafe seas postpone the boat; we update you on the day",
-    "Snorkeling with gear, or a shared car from IDR 800,000",
+    "Snorkeling with gear, lunch, and GoPro footage on snorkel tickets",
   ],
   included: [
     "Return fast boat Sanur–Nusa Penida–Sanur",
@@ -249,7 +227,6 @@ Choose the package in the booking card, add the date and guest count, and send t
   ],
   notIncluded: [
     "Hotel pickup from Ubud, Canggu, or Uluwatu",
-    "Lunch on the sharing-west car (cliffs only)",
     "Underwater GoPro on cliff-only days with no snorkeling",
     "Scuba diving",
     "An overnight stay on Nusa Penida",
@@ -288,14 +265,12 @@ Choose the package in the booking card, add the date and guest count, and send t
     description: `${p.stops}. ${
       p.key === "snorkel" || p.key === "west-snorkel"
         ? "Coral reef at Manta Point / Manta Bay — mantas are wild and not guaranteed; the boat team tries for the best safe spot. Ask for Crystal Bay if you want the turtle stop. "
-        : p.key === "sharing-west-snorkel"
-          ? "Coral reef at Manta Bay and the turtle stop at Crystal Bay — mantas and turtles not guaranteed; crew works the best safe spot. "
-          : ""
+        : ""
     }${
-      p.key === "snorkel" || p.key === "west-snorkel" || p.key === "sharing-west-snorkel"
+      p.key === "snorkel" || p.key === "west-snorkel"
         ? "GoPro underwater photos and videos included, shared after the trip. "
         : ""
-    }${p.includesLunch ? "Lunch included." : "Lunch is not included on this sharing car."} Minimum ${p.minPax}.`,
+    }Lunch included. Minimum ${p.minPax}.`,
     childPrice: p.childIdr,
     minPax: p.minPax,
   })),
@@ -304,7 +279,7 @@ Choose the package in the booking card, add the date and guest count, and send t
     {
       id: "faq-penida-price",
       question: "How much is a Nusa Penida tour from Sanur?",
-      answer: `Private west or east is ${idr(1_100_000)} per adult and ${idr(900_000)} for ages 4–9, minimum two guests. West plus east is ${idr(1_300_000)}. Snorkeling is ${idr(1_200_000)}. Sharing west is ${idr(800_000)} per adult. The Sanur return boat and entrance tickets are included.`,
+      answer: `Private west or east is ${idr(1_100_000)} per adult and ${idr(900_000)} for ages 4–9, minimum two guests. West plus east is ${idr(1_300_000)}. Snorkeling is ${idr(1_200_000)}. The Sanur return boat and entrance tickets are included.`,
     },
     {
       id: "faq-penida-unique",
@@ -334,13 +309,13 @@ Choose the package in the booking card, add the date and guest count, and send t
       id: "faq-penida-reef",
       question: "Can I see the coral reef at Manta Bay or turtles at Crystal Bay?",
       answer:
-        "Yes, on a snorkeling ticket. Manta Bay and Manta Point are the coral-reef stop. Crystal Bay is the turtle stop. The snorkeling day can use Gamat Bay instead of Crystal Bay, so ask for Crystal Bay if turtles are the plan. Sharing west plus snorkeling already lists Crystal Bay. Private west sees Crystal Bay from the cliff, not in the water. Sightings are not guaranteed — when mantas are quiet, the crew still works the reef and will try a better nearby spot if the sea is safe.",
+        "Yes, on a snorkeling ticket. Manta Bay and Manta Point are the coral-reef stop. Crystal Bay is the turtle stop. The snorkeling day can use Gamat Bay instead of Crystal Bay, so ask for Crystal Bay if turtles are the plan. Private west sees Crystal Bay from the cliff, not in the water. Sightings are not guaranteed — when mantas are quiet, the crew still works the reef and will try a better nearby spot if the sea is safe.",
     },
     {
       id: "faq-penida-gopro",
       question: "Are GoPro underwater photos included on the Nusa Penida trip?",
       answer:
-        "Yes, on a snorkeling ticket. Underwater GoPro photos and videos are included and shared after the trip. That is the snorkeling day, private west plus snorkeling, and sharing west plus snorkeling. Cliff-only west, east, and sharing west do not include underwater footage. A manta or a turtle in the photos is not guaranteed.",
+        "Yes, on a snorkeling ticket. Underwater GoPro photos and videos are included and shared after the trip. That is the snorkeling day and private west plus snorkeling. Cliff-only west and east days do not include underwater footage. A manta or a turtle in the photos is not guaranteed.",
     },
     {
       id: "faq-penida-weather",
@@ -352,7 +327,7 @@ Choose the package in the booking card, add the date and guest count, and send t
       id: "faq-penida-child",
       question: "What is the child price for Nusa Penida?",
       answer:
-        "The child rate is for ages 4–9 and depends on the package, from IDR 700,000 on sharing west to IDR 1,350,000 on private west plus snorkeling. Age 10 and older pays the adult rate. Under 4, ask on WhatsApp.",
+        "The child rate is for ages 4–9 and depends on the package, from IDR 800,000 on snorkeling to IDR 1,350,000 on private west plus snorkeling. Age 10 and older pays the adult rate. Under 4, ask on WhatsApp.",
     },
     {
       id: "faq-penida-operator",

@@ -2,6 +2,130 @@
 
 export const YEAR_END_CLUSTER_POSTS = [
   {
+    slug: 'spend-new-year-in-bali-2027',
+    title: 'Spend New Year in Bali 2027: Adventure Itinerary & Book Now',
+    seoTitle: 'Spend New Year in Bali 2027 | Book Adventures',
+    excerpt:
+      'How to spend New Year in Bali 2027: ATV + rafting, Batur jeep, cooking, and Swing Heaven. Same published IDR — no holiday surcharge. Book now on WhatsApp for 30 Dec–2 Jan.',
+    publishedAt: '2026-12-01',
+    author: 'Sekar Bali Activity',
+    image: '/images/adventures/batur-jeep-sunrise-lake-batur-guests.jpg',
+    content: `
+**How should you spend New Year in Bali?** Skip stacking a 02:00 jeep after the party. Book **one adventure day** with Sekar Bali Activity — [ATV + Ayung rafting](/tours/atv-rafting-combo) from **IDR 1,250,000**, a morning [ATV](/tours/bali-atv-adventure) from **IDR 750,000**, or the [private Mount Batur jeep](/tours/batur-sunrise-jeep-tour) (**sunset on 31 Dec** or **sunrise on 2 Jan**). **Same published IDR** through Christmas and New Year — **no holiday surcharge**. Dates **30 December–2 January** fill first. **Book now** on WhatsApp — **no payment to inquire**.
+
+> **Key Takeaways**
+> - **Book now** for **30 Dec–2 Jan** — Australian and Indonesian holidays fill Ubud seats early
+> - **Promo promise:** published 2026 IDR · **no NYE surcharge** on ATV, rafting, jeep, cycling, cooking
+> - **31 Dec:** morning ATV or **sunset** Batur jeep — keep the evening free
+> - **1 Jan:** rest or a late-morning culture day — avoid a 02:00 jeep pickup unless you sleep early
+> - **2 Jan:** best **sunrise** jeep of the New Year week · rested guests
+> - Insurance ages **6–65** on adventure tickets · free cancel up to **24 hours**
+
+## New Year week at a glance (book these seats)
+
+| Day | Best adventure | Why | Book |
+| --- | --- | --- | --- |
+| **30 Dec** | [ATV + rafting](/tours/atv-rafting-combo) or [ATV](/tours/bali-atv-adventure) | Full energy before NYE | Morning start |
+| **31 Dec** | ATV by **10:00** or [Batur sunset jeep](/tours/batur-sunrise-jeep-tour) | Home for dinner / party | Avoid 02:00 pickup |
+| **1 Jan** | [Tumang cooking](/tours/balinese-cooking-class) or [Pejeng cycling](/tours/ubud-ricefield-cycling-tour) | Gentle after a late night | Free Ubud pickup on both |
+| **2 Jan** | [Batur sunrise jeep](/tours/batur-sunrise-jeep-tour) | First proper sunrise of 2027 | Pickup **02:00–03:00** |
+| **Any day** | [Swing Heaven](/tours/swing-heaven-bali) | Photo morning · required shuttle | Not on NYE night |
+
+Holiday ATV packages: [Christmas & New Year ATV promo](/blog/atv-christmas-new-year-promo-ubud-2026). Jeep timing detail: [Batur jeep New Year guide](/blog/mount-batur-jeep-new-year-sunrise-2026).
+
+## New Year adventure promo — same prices, book now
+
+**There is no fake “50% off NYE” sticker.** The promo is honesty: the rates on our tour pages hold on **24–26 December** and **30 December–2 January**. Message early, confirm the IDR on WhatsApp, pay after the date is locked.
+
+| Activity | New Year price (IDR) | Included highlight |
+| --- | --- | --- |
+| [Single ATV](/tours/bali-atv-adventure) | from **750,000** (725K ×2 · 700K ×3+) | Lunch, gear, insurance 6–65 |
+| [Tandem ATV](/tours/bali-atv-adventure) | **1,100,000** / bike | Two guests, one bike |
+| [ATV + rafting](/tours/atv-rafting-combo) | from **1,250,000** | 10% mix · land + water |
+| [Ayung rafting](/tours/whitewater-rafting) | **450,000** each for 2+ | Lunch · Class II–III |
+| [Batur jeep tracking](/tours/batur-sunrise-jeep-tour) | **750,000** pp for 3+ | Breakfast · island-wide pickup |
+| [Batur jeep sit-in](/tours/batur-sunrise-jeep-tour) | **2,300,000** for 2 | No hike · private 4×4 |
+| [Tumang cooking](/tours/balinese-cooking-class) | from **450,000** | Free Ubud pickup |
+| [Pejeng cycling](/tours/ubud-ricefield-cycling-tour) | promo from **550,000** | Free Ubud pickup · lunch |
+
+Pickup: ATV/rafting **IDR 400,000** Ubud / **650,000** south (or self-meet). Jeep pickup is **already included**. Full Oct–Dec card: [year-end deals](/blog/bali-october-november-december-2026-deals).
+
+## How to spend New Year’s Eve without wrecking New Year’s Day
+
+**Do not book a Mount Batur sunrise jeep for 1 January if you plan to stay out late on 31 December.** Pickup is **02:00–03:00**. Guests who party should take the **31 December sunset jeep** (pickup **14:30–15:30**, back for the evening) or move sunrise to **2 January**.
+
+Wet-season rule: **morning first**. Afternoon rain is common in late December. Rafting slots **08:30 / 11:00 / 12:00** — [rainy-season rafting](/blog/bali-rafting-rainy-season-oct-dec-2026).
+
+## 3-day New Year adventure sample (Ubud base)
+
+1. **Day A — land + water:** Sedang [ATV](/tours/bali-atv-adventure) then [Ayung rafting](/tours/whitewater-rafting) (or the [combo](/tours/atv-rafting-combo)). Lunch on the tickets.  
+2. **Day B — NYE:** Short morning ATV **or** Batur **sunset** jeep · evening free.  
+3. **Day C — first sunrise or culture:** Batur **sunrise** on 2 Jan, **or** [Tumang cooking](/tours/balinese-cooking-class) / [Pejeng cycling](/tours/ubud-ricefield-cycling-tour) on 1 Jan.
+
+Families: ages and tandem rules on [ATV, rafting & jeep with kids](/blog/bali-atv-rafting-jeep-with-kids-2026). Insurance why-it-matters: [Bali adventure insurance](/blog/bali-adventure-insurance-why-you-need-it-2026).
+
+## Why book Sekar for New Year week
+
+- **Published IDR** — no surprise holiday markup  
+- **Named venues** — ATV at All New Bali Adventure, Sedang  
+- **Insurance ages 6–65** on adventure tickets  
+- **Registered Indonesian business (NIB)** — [trust guide](/blog/trusted-bali-tour-operator-nib-insurance-2026)  
+- **WhatsApp confirm first** — no payment to inquire · [anti-scam](/anti-scam)
+
+## Book now — WhatsApp in three lines
+
+1. Say **New Year** + **dates** (e.g. 31 Dec ATV morning · 2 Jan jeep sunrise)  
+2. Send **guest count**, **ages**, and **hotel pin**  
+3. We reply with the **exact IDR** — then you book
+
+**Ready?** Open [Book](/book) or tap a tour and message us now: [ATV](/tours/bali-atv-adventure) · [ATV + rafting](/tours/atv-rafting-combo) · [Batur jeep](/tours/batur-sunrise-jeep-tour) · [rafting](/tours/whitewater-rafting) · [cooking](/tours/balinese-cooking-class). **Spend New Year in Bali with a confirmed adventure seat — book now.**
+`,
+  },
+  {
+    slug: 'new-year-bali-adventures-book-now-2027',
+    title: 'New Year Bali Adventures 2027: Promo Prices & Book Now on WhatsApp',
+    seoTitle: 'New Year Bali Adventures 2027 | Book Now',
+    excerpt:
+      'New Year Bali adventure promo 2027: ATV from 750K, rafting 450K for 2+, Batur jeep from 750K at 3+. No holiday surcharge. Book now for 30 Dec–2 Jan on WhatsApp.',
+    publishedAt: '2026-12-01',
+    author: 'Sekar Bali Activity',
+    image: '/images/adventures/atv-mud-river-splash.jpg',
+    content: `
+**Looking for New Year Bali adventures to book now?** Sekar Bali Activity runs the same published rates through **30 December–2 January** — **no holiday surcharge**. Flagship picks: [ATV](/tours/bali-atv-adventure) from **IDR 750,000**, [Ayung rafting](/tours/whitewater-rafting) **IDR 450,000** each for 2+, [ATV + rafting](/tours/atv-rafting-combo) from **IDR 1,250,000**, and the [private Batur jeep](/tours/batur-sunrise-jeep-tour) from **IDR 750,000** per person at 3+. **Book now** on WhatsApp before those dates fill. **No payment to inquire.**
+
+> **Key Takeaways**
+> - **Promo:** same IDR as any other week · **book now** for peak dates
+> - **ATV** from **750K** · **rafting 450K** (2+) · **combo from 1.25M** · **jeep 750K** pp (3+)
+> - **31 Dec:** morning activity only — evening free  
+> - **2 Jan:** best sunrise jeep slot of the week  
+> - Full plan: [spend New Year in Bali 2027](/blog/spend-new-year-in-bali-2027)
+
+## Book-now price card (New Year week)
+
+| Book this | IDR | Start |
+| --- | --- | --- |
+| [Bali ATV](/tours/bali-atv-adventure) | from **750,000** | Morning |
+| [ATV premium / Land & River](/tours/atv-premium-package-bali) | from **1,665,000** self-meet | [Holiday ATV promo](/blog/atv-christmas-new-year-promo-ubud-2026) |
+| [ATV + rafting combo](/tours/atv-rafting-combo) | from **1,250,000** | ATV first · raft by 12:00 |
+| [Ayung rafting](/tours/whitewater-rafting) | **450,000** / person (2+) | 08:30 / 11:00 / 12:00 |
+| [Batur jeep](/tours/batur-sunrise-jeep-tour) | **750,000** pp tracking (3+) | Sunrise or sunset |
+| [Swing Heaven](/tours/swing-heaven-bali) | from **530,000** | Required shuttle |
+| [Tumang cooking](/tours/balinese-cooking-class) | from **450,000** | Free Ubud pickup |
+
+## Why “book now” matters this week
+
+Hotel traffic, school holidays, and NYE parties mean **30 Dec–2 Jan** seats go first. We do not invent a higher holiday rate — we need the **date locked early** so the boat/arena/jeep desk can hold your group. Free cancel up to **24 hours** if plans change — [cancellation policy](/cancellation-policy).
+
+## One-message WhatsApp template
+
+Copy this into WhatsApp after you open [Book](/book):
+
+> New Year booking — dates: ___ / guests: ___ / ages: ___ / hotel: ___ / want: ATV · rafting · jeep sunset 31 Dec · jeep sunrise 2 Jan
+
+**Ready?** **Book now** — [ATV](/tours/bali-atv-adventure) · [combo](/tours/atv-rafting-combo) · [jeep](/tours/batur-sunrise-jeep-tour) · itinerary guide: [spend New Year in Bali](/blog/spend-new-year-in-bali-2027).
+`,
+  },
+  {
     slug: 'bali-october-november-december-2026-deals',
     title: 'Bali in October, November & December 2026: Year-End Adventure Deals',
     seoTitle: 'Bali Oct–Dec 2026 Deals | Rafting, Jeep, Dirt Bike',
@@ -46,7 +170,7 @@ Full catalog: [Bali adventure packages and prices 2026](/blog/bali-adventure-pac
 
 ## December: Christmas and New Year peak
 
-**December is the busiest month of the year end.** Australian and Indonesian school holidays overlap with Christmas and New Year, so popular dates fill early. Three rules:
+**December is the busiest month of the year end.** Australian and Indonesian school holidays overlap with Christmas and New Year, so popular dates fill early. Full New Year week plan + **book now** CTA: [spend New Year in Bali 2027](/blog/spend-new-year-in-bali-2027) · [New Year adventures promo](/blog/new-year-bali-adventures-book-now-2027). Three rules:
 
 1. **Message 7+ days ahead** for anything on **24–26 December** or **30 December–2 January**
 2. **Morning first** — afternoon rain is common

@@ -1,0 +1,26 @@
+---
+description: Keep indexed SEO stable while the visual design is rebranded
+alwaysApply: true
+---
+
+# Rebrand without moving SEO
+
+Visual work (layout, color, type, spacing, components) can ship. Indexed SEO stays locked until the user asks for an SEO change.
+
+## Safe to change
+
+- Components, Tailwind, fonts, and images
+- Image `src` when the existing `alt` stays
+
+## Leave unchanged
+
+- Slugs and URLs, including `/tours/*`, `/blog/*`, `/planners/*`
+- `seoTitle`, `seoDescription`, `title`, `excerpt`, `shortDescription`, H1 text
+- `SITE_URL`, default and Open Graph titles, canonicals
+- `robots.ts`, `sitemap.ts`, JSON-LD in `src/lib/seo.ts`
+- Header, footer, and `SEO_FOOTER_LINKS` hrefs and anchor text
+- One real text H1 per page. Do not move that heading into an image
+
+## Before finishing a design edit
+
+Run `npm run seo:guard`. It must pass. If it fails, restore the locked field. Refresh the lock with `npm run seo:guard -- --write` only when the user explicitly asked to change SEO copy or URLs.

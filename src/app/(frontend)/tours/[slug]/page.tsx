@@ -1,8 +1,7 @@
 import { notFound } from "next/navigation"
 import type { Metadata } from "next"
-import Image from "next/image"
 import Link from "next/link"
-import { ArrowLeft, Car, Check, Clock, MapPin } from "lucide-react"
+import { Car, Check, Clock, MapPin } from "lucide-react"
 import TravelerRecommendBadge from "@/components/TravelerRecommendBadge"
 import InsuranceBadge, { isInsuredTour } from "@/components/InsuranceBadge"
 import ReactMarkdown from "react-markdown"
@@ -22,7 +21,7 @@ import ActivityPriceCompare, { type ActivityCompareId } from "@/components/Activ
 import KecakVenueBlock from "@/components/KecakVenueBlock"
 import SwingHeavenShuttleMustLabel from "@/components/SwingHeavenShuttleMustLabel"
 import TourItinerary, { TourIncludedLists } from "@/components/TourItinerary"
-import TourPhotoGrid from "@/components/TourPhotoGrid"
+import { TourPhotoMosaic } from "@/components/TourPhotoGrid"
 import TourHeroVideos from "@/components/TourHeroVideos"
 import CookingGeoBlock from "@/components/CookingGeoBlock"
 import JeepGeoBlock from "@/components/JeepGeoBlock"
@@ -1291,7 +1290,7 @@ export default async function TourPage({ params }: Props) {
   }
 
   return (
-    <main className="w-full bg-sand pt-32 pb-28 lg:pb-24">
+    <main className="w-full bg-white pb-28 pt-28 lg:pb-16 lg:pt-32">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(tourSchema) }}
@@ -1366,46 +1365,50 @@ export default async function TourPage({ params }: Props) {
         : null}
 
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
-        <Link
-          href="/#experiences"
-          className="inline-flex items-center gap-2 text-sm font-semibold text-brand-green-light hover:text-brand-green transition-colors mb-8"
-        >
-          <ArrowLeft className="w-4 h-4" /> Back to experiences
-        </Link>
+        <nav aria-label="Breadcrumb" className="mb-5 text-sm text-brand-green-light">
+          <ol className="flex flex-wrap items-center gap-1.5">
+            <li>
+              <Link href="/" className="hover:text-brand-green">Home</Link>
+            </li>
+            <li aria-hidden="true">/</li>
+            <li>
+              <Link href="/experiences" className="hover:text-brand-green">Experiences</Link>
+            </li>
+            <li aria-hidden="true">/</li>
+            <li className="max-w-[18rem] truncate text-brand-green">{tour.title}</li>
+          </ol>
+        </nav>
 
         <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_360px] gap-10 lg:gap-12 items-start">
           <div className="space-y-10 md:space-y-12">
-            <header className="space-y-6">
-              <div className="space-y-2 sm:space-y-3">
-                <div
-                  className={`relative w-full overflow-hidden rounded-3xl shadow-xl ${
-                    underHeroPhotos.length ? "aspect-[16/10] sm:aspect-[16/9]" : "aspect-[16/9]"
-                  }`}
-                >
-                  <Image
-                    src={tour.heroImage.url}
-                    alt={tour.heroImage.alt}
-                    fill
-                    preload
-                    sizes="(max-width: 1024px) 100vw, 66vw"
-                    className="object-cover"
-                  />
-                  {tour.recommendedByTravelersPercent ? (
-                    <TravelerRecommendBadge
-                      percent={tour.recommendedByTravelersPercent}
-                      variant="hero"
-                    />
-                  ) : tour.slug === "ubud-kecak-dance" ? (
-                    <span className="absolute left-3 top-3 z-10 bg-accent-gold px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-white shadow-md">
-                      Most picked
-                    </span>
-                  ) : null}
-                  {isInsuredTour(tour.slug) ? <InsuranceBadge slug={tour.slug} variant="hero" /> : null}
-                </div>
-
-                {underHeroPhotos.length ? <TourPhotoGrid photos={underHeroPhotos} /> : null}
-                {tour.heroVideos?.length ? <TourHeroVideos videos={tour.heroVideos} /> : null}
+            <header className="flex flex-col gap-6">
+              <div>
+                <h1 className="text-3xl font-bold leading-tight tracking-tight text-brand-green md:text-4xl">
+                  {tour.title}
+                </h1>
+                <p className="mt-3 max-w-3xl text-base leading-relaxed text-brand-green-light md:text-lg">
+                  {tour.shortDescription}
+                </p>
               </div>
+              <TourPhotoMosaic
+                photos={[
+                  { url: tour.heroImage.url, alt: tour.heroImage.alt },
+                  ...underHeroPhotos,
+                ]}
+              >
+                {tour.recommendedByTravelersPercent ? (
+                  <TravelerRecommendBadge
+                    percent={tour.recommendedByTravelersPercent}
+                    variant="hero"
+                  />
+                ) : tour.slug === "ubud-kecak-dance" ? (
+                  <span className="inline-flex bg-accent-gold px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-white shadow-md">
+                    Most picked
+                  </span>
+                ) : null}
+                {isInsuredTour(tour.slug) ? <InsuranceBadge slug={tour.slug} variant="hero" /> : null}
+              </TourPhotoMosaic>
+              {tour.heroVideos?.length ? <TourHeroVideos videos={tour.heroVideos} /> : null}
 
               <div className="space-y-4">
                 {isSwingTour(tour) ? <SwingHeavenShuttleMustLabel /> : null}
@@ -1546,12 +1549,6 @@ export default async function TourPage({ params }: Props) {
                   ) : null}
                 </div>
 
-                <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-brand-green uppercase leading-tight">
-                  {tour.title}
-                </h1>
-                <p className="text-lg text-brand-green-light leading-relaxed max-w-3xl">
-                  {tour.shortDescription}
-                </p>
                 {isAtvArenaTour(tour.slug) ? <AtvArenaMeetNote /> : null}
                 {isPayOnSpotTour(tour.slug) ? <PayOnSpotNote /> : null}
                 {shuttleMode ? <PrivateShuttleNote mode={shuttleMode} /> : null}

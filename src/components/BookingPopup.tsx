@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from 'react';
+import Image from 'next/image';
 import { createPortal } from 'react-dom';
 import dynamic from 'next/dynamic';
 import { X, ExternalLink, Info, MapPin, CheckCircle2, Bike, Waves, Users } from 'lucide-react';
@@ -11,6 +12,7 @@ import {
 } from '@/lib/invoice';
 import InvoicePaymentPanel from '@/components/InvoicePaymentPanel';
 import { getTourSlugForActivity } from '@/lib/bookingTourDetails';
+import { getAllTourSlugs, getTourBySlug } from '@/data/tours';
 import { MEETING_POINT } from '@/lib/meetingPoint';
 import { privateShuttleBookingLabel } from '@/data/privateShuttle';
 import {
@@ -187,6 +189,20 @@ export interface TourConfig {
    * in one order (not either/or).
    */
   atvFleetMix?: boolean
+}
+
+function catalogTourForBooking(activityId: string, mappedSlug?: string) {
+  if (mappedSlug) {
+    const mapped = getTourBySlug(mappedSlug)
+    if (mapped) return mapped
+  }
+  const direct = getTourBySlug(activityId)
+  if (direct) return direct
+  const slug = getAllTourSlugs()
+    .slice()
+    .sort((a, b) => b.length - a.length)
+    .find((item) => activityId === item || activityId.startsWith(`${item}-`))
+  return slug ? getTourBySlug(slug) : undefined
 }
 
 function localIsoDate(date: Date): string {
@@ -746,6 +762,10 @@ export function BookingPopup({
   const detailTourSlug = getTourSlugForActivity(
     activeTour.pricingActivityId ?? activeTour.id,
   );
+  const selectedCatalogTour = catalogTourForBooking(
+    activeTour.pricingActivityId ?? activeTour.id,
+    detailTourSlug,
+  );
 
   const handleBook = () => {
     if (!nameOk) return alert("Please enter your name.");
@@ -1153,22 +1173,45 @@ export function BookingPopup({
             />
           ) : (
           <div className="p-6 md:p-8 flex flex-col">
-          <h2 className="hidden md:block text-3xl font-serif text-brand-green font-bold mb-2">Book Experience</h2>
-          {tourOptions && tourOptions.length > 1 ? (
-            <div className="mb-6 pb-4 border-b border-brand-green/10">
-              <div className="flex items-center justify-between gap-3 mb-2">
-                <label className="block text-brand-green font-bold text-sm">Activity *</label>
-                {detailTourSlug ? (
-                  <button
-                    type="button"
-                    onClick={() => setShowDetails(true)}
-                    className="shrink-0 inline-flex items-center gap-1.5 rounded-full border border-brand-green/20 bg-white px-3 py-1.5 text-[11px] font-bold uppercase tracking-wider text-brand-green hover:bg-sand transition-colors"
-                  >
-                    <Info className="w-3.5 h-3.5" />
-                    Details
-                  </button>
+          <h2 className="hidden md:block text-3xl font-serif text-brand-green font-bold mb-4">Book Experience</h2>
+          <div className="mb-6 overflow-hidden rounded-2xl border border-brand-green/10 bg-white shadow-sm">
+            <div className="flex gap-3 p-3">
+              {selectedCatalogTour ? (
+                <div className="relative h-[4.75rem] w-[6.75rem] shrink-0 overflow-hidden rounded-xl bg-sand-dark">
+                  <Image
+                    src={selectedCatalogTour.heroImage.url}
+                    alt={selectedCatalogTour.heroImage.alt}
+                    fill
+                    sizes="108px"
+                    className="object-cover"
+                  />
+                </div>
+              ) : null}
+              <div className="min-w-0 flex-1">
+                <div className="flex items-start justify-between gap-2">
+                  <p className="text-sm font-bold leading-snug text-brand-green">{activeTour.title}</p>
+                  {detailTourSlug ? (
+                    <button
+                      type="button"
+                      onClick={() => setShowDetails(true)}
+                      className="shrink-0 inline-flex h-8 items-center gap-1 rounded-full border border-brand-green/15 px-2.5 text-[11px] font-bold text-brand-green hover:bg-sand"
+                    >
+                      <Info className="h-3.5 w-3.5" />
+                      Details
+                    </button>
+                  ) : null}
+                </div>
+                {selectedCatalogTour ? (
+                  <p className="mt-1 line-clamp-3 text-xs leading-relaxed text-brand-green-light">
+                    {selectedCatalogTour.shortDescription}
+                  </p>
                 ) : null}
               </div>
+            </div>
+          </div>
+          {tourOptions && tourOptions.length > 1 ? (
+            <div className="mb-6 pb-4 border-b border-brand-green/10">
+              <label className="mb-2 block text-sm font-bold text-brand-green">Activity *</label>
               <select
                 value={activeTour.id}
                 onChange={(e) => setSelectedTourId(e.target.value)}
@@ -1200,21 +1243,7 @@ export function BookingPopup({
                 </p>
               ) : null}
             </div>
-          ) : (
-            <div className="mb-6 pb-4 border-b border-brand-green/10 flex items-start justify-between gap-3">
-              <p className="text-brand-green-light text-sm font-bold">{activeTour.title}</p>
-              {detailTourSlug ? (
-                <button
-                  type="button"
-                  onClick={() => setShowDetails(true)}
-                  className="shrink-0 inline-flex items-center gap-1.5 rounded-full border border-brand-green/20 bg-white px-3 py-1.5 text-[11px] font-bold uppercase tracking-wider text-brand-green hover:bg-sand transition-colors"
-                >
-                  <Info className="w-3.5 h-3.5" />
-                  Details
-                </button>
-              ) : null}
-            </div>
-          )}
+          ) : null}
           
           {/* Non-ATV mix (e.g. rafting → add ATV): keep early. ATV fleet mixes sit with bike steppers below. */}
           {mixOptions.length > 0 && !isAtvFleetMix ? (
@@ -1829,23 +1858,6 @@ export function BookingPopup({
 
             {effectiveWantsPickup ? (
             <>
-            <div>
-              <label className="block text-brand-green font-bold text-sm mb-2">Hotel / Pickup Address *</label>
-              <input 
-                type="text" 
-                value={locationDetails} 
-                onChange={(e) => setLocationDetails(e.target.value)}
-                placeholder="e.g. Maya Ubud, Room 102" 
-                className="w-full bg-white border border-brand-green/20 rounded-xl px-4 py-3 text-sm text-brand-green focus:outline-none focus:ring-2 focus:ring-brand-green shadow-sm"
-              />
-              <p className="mt-1.5 text-xs text-brand-green-light">
-                Then open <span className="font-semibold text-brand-green">Set your hotel pin</span>{' '}
-                {pickupIncluded
-                  ? 'so the driver finds your hotel. This pin does not add a pickup fee.'
-                  : 'so the driver finds your hotel and the right shuttle price applies.'}
-              </p>
-            </div>
-
             <button
               type="button"
               onClick={() => setShowPinMap(true)}
@@ -1887,6 +1899,24 @@ export function BookingPopup({
                 ) : null}
               </span>
             </button>
+
+            <div>
+              <label htmlFor="hotel-pickup-address" className="block text-brand-green font-bold text-sm mb-2">Hotel / Pickup Address *</label>
+              <textarea
+                id="hotel-pickup-address"
+                value={locationDetails}
+                onChange={(e) => setLocationDetails(e.target.value)}
+                placeholder="e.g. Maya Ubud, Room 102"
+                rows={2}
+                className="w-full resize-none bg-white border border-brand-green/20 rounded-xl px-4 py-3 text-sm text-brand-green focus:outline-none focus:ring-2 focus:ring-brand-green shadow-sm"
+              />
+              <p className="mt-1.5 text-xs text-brand-green-light">
+                Use <span className="font-semibold text-brand-green">Set your hotel pin</span> above{' '}
+                {pickupIncluded
+                  ? 'so the driver finds your hotel. This pin does not add a pickup fee.'
+                  : 'so the driver finds your hotel and the right shuttle price applies.'}
+              </p>
+            </div>
             {pickupIncluded || requiredShuttle || !meetLabel ? null : meetMapUrl ? (
               <p className="text-xs text-brand-green-light opacity-80">
                 Prefer to self-meet? Uncheck hotel pickup &amp; drop —{' '}

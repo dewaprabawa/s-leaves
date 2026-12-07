@@ -552,7 +552,7 @@ export default function TourBookingCard(props: TourBookingCardProps) {
         </div>
       </div>
 
-      <div className="bg-white rounded-3xl shadow-xl border border-brand-green/10 p-6 md:p-8 space-y-6">
+      <div className="space-y-6 rounded-2xl border border-[#ececec] bg-white p-6 shadow-sm md:p-7">
         {props.getYourGuideUrl && (
           <a
             href={props.getYourGuideUrl}

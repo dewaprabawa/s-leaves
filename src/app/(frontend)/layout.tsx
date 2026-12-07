@@ -9,6 +9,7 @@ import AhrefsAnalytics from "@/components/AhrefsAnalytics"
 import HeaderNav from "@/components/HeaderNav"
 import CardBrandLogos from "@/components/CardBrandLogos"
 import ConsultationInterestTray from "@/components/ConsultationInterestTray"
+import ScrollToTop from "@/components/ScrollToTop"
 import { CONTACT_EMAIL, CONTACT_PHONE_DISPLAY } from "@/lib/contact"
 import WhatsAppContactLink from "@/components/WhatsAppContactLink"
 import { ACTIVITY_BASE } from "@/lib/locations"
@@ -178,12 +179,13 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           Skip to content
         </a>
         <HeaderNav siteName={siteName} />
+        <ScrollToTop />
         <div id="main-content" className="flex-1 flex flex-col w-full">
           <CurrencyProvider>{children}</CurrencyProvider>
         </div>
 
         {/* Footer */}
-        <footer className="bg-ink-soft text-sand pt-16 pb-8">
+        <footer className="border-t border-[#ececec] bg-white pt-16 pb-8 text-brand-green">
           <div className="max-w-7xl mx-auto px-6 lg:px-12">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12 mb-12">
               {/* Brand */}
@@ -196,7 +198,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                     height={56}
                     className="h-14 w-14 rounded-full object-cover shrink-0"
                   />
-                  <span className="font-display text-2xl font-bold uppercase tracking-wide text-sand">
+                  <span className="font-display text-2xl font-bold tracking-tight text-brand-green">
                     Sekar Bali
                   </span>
                 </Link>
@@ -204,11 +206,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                   Tumang cooking class and Pejeng ricefield cycling near Ubud — plus ATV, rafting, coffee, and private day tours with local crews.
                 </p>
                 <div className="flex items-center gap-3">
-                  <a href="https://www.instagram.com/sekarbaliactivity" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-sand/10 flex items-center justify-center hover:bg-accent-gold/90 hover:text-white transition-colors">
+                  <a href="https://www.instagram.com/sekarbaliactivity" target="_blank" rel="noopener noreferrer" className="flex h-11 w-11 items-center justify-center rounded-full bg-sand-dark transition-colors hover:bg-accent-gold hover:text-white">
                     <span className="sr-only">Sekar Bali Activity on Instagram</span>
                     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
                   </a>
-                  <a href="https://www.facebook.com/sekarbaliactivity" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-sand/10 flex items-center justify-center hover:bg-accent-gold/90 hover:text-white transition-colors">
+                  <a href="https://www.facebook.com/sekarbaliactivity" target="_blank" rel="noopener noreferrer" className="flex h-11 w-11 items-center justify-center rounded-full bg-sand-dark transition-colors hover:bg-accent-gold hover:text-white">
                     <span className="sr-only">Sekar Bali Activity on Facebook</span>
                     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
                   </a>
@@ -257,7 +259,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             </div>
 
             {/* Curated internal links */}
-            <div className="border-t border-sand/10 pt-10 pb-8 mb-2">
+            <div className="mb-2 border-t border-black/10 pb-8 pt-10">
               <p className="font-display text-sm font-bold uppercase tracking-wider text-center text-accent-amber mb-6">
                 {SEO_FOOTER_HEADING}
               </p>
@@ -267,7 +269,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                     <li key={link.href + link.label}>
                       <Link
                         href={link.href}
-                        className="text-xs sm:text-sm text-sand/55 hover:text-sand transition-colors"
+                        className="text-xs sm:text-sm text-brand-green-light hover:text-brand-green transition-colors"
                       >
                         {link.label}
                       </Link>
@@ -277,7 +279,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               </nav>
             </div>
 
-            <div className="border-t border-sand/10 pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
+            <div className="flex flex-col items-center justify-between gap-4 border-t border-black/10 pt-6 md:flex-row">
               <p className="text-xs opacity-50">© {new Date().getFullYear()} {siteName}. All rights reserved.</p>
               <p className="flex items-center gap-2.5">
                 <span className="text-xs opacity-60">We accept</span>

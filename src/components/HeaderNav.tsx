@@ -42,7 +42,7 @@ export default function HeaderNav({ siteName }: HeaderNavProps) {
   return (
     <>
       {/* Info Bar */}
-      <div className="fixed top-0 left-0 right-0 z-[60] bg-ink-soft text-sand h-10 flex items-center justify-center">
+      <div className="fixed top-0 left-0 right-0 z-[60] hidden border-b border-black/5 bg-white text-brand-green-light md:flex h-9 items-center justify-center">
         <div className="max-w-7xl mx-auto w-full px-4 flex items-center justify-center md:justify-between">
           <div className="flex items-center gap-4 text-xs sm:text-sm">
             <span className="font-semibold tracking-wide hidden md:inline">Bali Travel &amp; Activities</span>
@@ -59,18 +59,18 @@ export default function HeaderNav({ siteName }: HeaderNavProps) {
       </div>
 
       {/* Floating Pill Header */}
-      <header className={`fixed left-0 right-0 z-50 transition-all duration-300 ease-in-out ${scrolled ? "top-0 pt-2 px-3 md:px-6" : "top-10 pt-3 px-4 md:px-8"}`}>
-        <div className={`max-w-7xl mx-auto rounded-full flex items-center justify-between px-4 md:px-6 transition-all duration-300 ${scrolled ? "floating-header-scrolled h-14 md:h-16" : "floating-header h-14 md:h-16"}`}>
+      <header className="fixed left-0 right-0 top-0 z-50 border-b border-[#ececec] bg-white md:top-9">
+        <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 md:px-6">
           <Link href="/#top" onClick={closeMenu} className="flex items-center gap-2.5 font-bold text-lg text-brand-green hover:opacity-80 transition-opacity shrink-0">
-            <img src="/logo.png" alt={siteName} width={48} height={48} className="h-10 w-10 md:h-12 md:w-12 rounded-full object-cover shrink-0" />
-            <span className="hidden sm:inline font-display text-xl md:text-2xl uppercase tracking-wide leading-none">
+            <img src="/logo.png" alt={siteName} width={40} height={40} className="h-9 w-9 rounded-full object-cover shrink-0" />
+            <span className="font-display text-lg font-bold leading-none tracking-tight text-brand-green">
               Sekar Bali
             </span>
           </Link>
 
-          <nav className="hidden lg:flex items-center gap-1 xl:gap-2">
+          <nav className="hidden lg:flex items-center gap-1 xl:gap-2" aria-label="Main navigation">
             {navLinks.map((link) => (
-              <Link key={link.href} href={link.href} className="px-3 xl:px-4 py-2 text-sm font-medium text-brand-green rounded-lg hover:bg-brand-green/6 hover:text-accent-gold-dark transition-colors">
+              <Link key={link.href} href={link.href} className="rounded-lg px-3 py-2 text-sm font-medium text-brand-green hover:bg-sand-dark hover:text-accent-gold-dark transition-colors">
                 {link.label}
               </Link>
             ))}
@@ -91,7 +91,7 @@ export default function HeaderNav({ siteName }: HeaderNavProps) {
             ) : null}
             <Link
               href="/book"
-              className="inline-flex items-center h-10 md:h-11 px-4 sm:px-6 md:px-8 rounded-full btn-gold-shimmer font-bold text-xs sm:text-sm uppercase tracking-wider"
+              className="inline-flex h-11 min-w-11 items-center rounded-full bg-brand-green px-4 text-sm font-semibold text-white hover:bg-black sm:px-5"
             >
               <span className="sm:hidden">Book</span>
               <span className="hidden sm:inline">Book WhatsApp</span>

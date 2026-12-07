@@ -2,7 +2,7 @@
 @plugin "@tailwindcss/typography";
 
 :root {
-  /* Base palette (contact / sitewide): cool slate wash + navy ink + coral energy */
+  /* Original palette: cool slate wash, navy ink, coral action */
   --background: #f2f5f9;
   --foreground: #0a1628;
   --brand-green: #0a1628;
@@ -34,6 +34,25 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+a, button, [role="button"] {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-gold);
+  outline-offset: 2px;
 }
 
 body {
@@ -43,7 +62,13 @@ body {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  color: var(--brand-green);
+  letter-spacing: -0.02em;
+}
+
+.font-display {
+  font-family: var(--font-sans), sans-serif;
+  letter-spacing: -0.02em;
+  text-transform: none;
 }
 
 /* Let utility text colors win on dark sections */
@@ -164,15 +189,11 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 /* ─── Floating header ─── */
-.floating-header {
-  backdrop-filter: blur(18px) saturate(160%);
-  -webkit-backdrop-filter: blur(18px) saturate(160%);
-  background: rgba(242, 245, 249, 0.92);
-  box-shadow: 0 8px 32px rgba(10, 22, 40, 0.1);
-}
+.floating-header,
 .floating-header-scrolled {
-  background: rgba(242, 245, 249, 0.97);
-  box-shadow: 0 10px 36px rgba(10, 22, 40, 0.14);
+  background: #ffffff;
+  box-shadow: none;
+  border-bottom: 1px solid #ececec;
 }
 
 /* ─── Adventure card hover ─── */
@@ -193,13 +214,12 @@ h1, h2, h3, h4, h5, h6 {
 
 /* ─── Coral energy button ─── */
 .btn-gold-shimmer {
-  background: linear-gradient(135deg, var(--accent-gold), var(--accent-amber), var(--accent-gold));
-  background-size: 200% 100%;
+  background: var(--accent-gold);
   color: #ffffff;
-  transition: all 0.3s ease;
+  transition: background-color 0.2s ease;
 }
 .btn-gold-shimmer:hover {
-  animation: shimmer 1.8s linear infinite, pulseGlow 1.6s ease-in-out infinite;
+  background: var(--accent-gold-dark);
 }
 
 /* Atmosphere wash for secondary sections */
@@ -358,6 +378,24 @@ h1, h2, h3, h4, h5, h6 {
 /* ─── Keep the consultation tray clear of the mobile sticky booking bar ─── */
 .consultation-interest-tray {
   bottom: calc(1rem + env(safe-area-inset-bottom));
+}
+
+.scroll-to-top {
+  bottom: calc(1.25rem + env(safe-area-inset-bottom));
+}
+
+@media (max-width: 1023px) {
+  html.has-mobile-book-bar .scroll-to-top {
+    bottom: calc(5.5rem + env(safe-area-inset-bottom));
+  }
+
+  html.has-consultation-tray .scroll-to-top {
+    bottom: calc(8.5rem + env(safe-area-inset-bottom));
+  }
+
+  html.has-mobile-book-bar.has-consultation-tray .scroll-to-top {
+    bottom: calc(12.5rem + env(safe-area-inset-bottom));
+  }
 }
 
 html.has-consultation-tray body {

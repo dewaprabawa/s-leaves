@@ -400,13 +400,13 @@ function bookingSetupForAdventure(adventureId: string): {
 
 function ExperienceCard({ tour }: { tour: Tour }) {
   return (
-    <article className="group border-b border-brand-green/12 pb-6 hover:border-accent-gold transition-colors">
+    <article className="group">
       <Link
         href={`/tours/${tour.slug}`}
         onClick={() => notifyActivityClick(tour.title, "experience-card")}
-        className="block"
+        className="block rounded-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-gold"
       >
-        <div className="relative mb-4 aspect-[16/10] overflow-hidden">
+        <div className="relative mb-3 overflow-hidden rounded-2xl" style={{ aspectRatio: "4 / 3" }}>
           <Image
             src={tour.heroImage.url}
             alt={tour.heroImage.alt}
@@ -434,16 +434,13 @@ function ExperienceCard({ tour }: { tour: Tour }) {
           ) : null}
           {isInsuredTour(tour.slug) ? <InsuranceBadge slug={tour.slug} variant="card" /> : null}
         </div>
-        <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-accent-gold-dark mb-2">
+        <p className="mb-1 text-sm text-brand-green-light">
           {getTourCategoryLabel(tour.category)}
           {tour.area ? ` · ${tour.area}` : ""}
         </p>
-        <h3 className="font-display text-xl md:text-2xl font-bold uppercase text-brand-green leading-tight mb-2 group-hover:text-accent-gold-dark transition-colors">
+        <h3 className="mb-2 text-base font-semibold leading-snug text-brand-green group-hover:text-accent-gold-dark">
           {tour.title}
         </h3>
-        <p className="text-sm text-brand-green-light leading-relaxed mb-3 line-clamp-2">
-          {tour.shortDescription}
-        </p>
         <div className="flex items-center justify-between gap-3 text-sm">
           <span className="inline-flex items-center gap-1.5 text-brand-green-light">
             <Clock3 className="w-3.5 h-3.5" />
@@ -548,63 +545,60 @@ export default function Home() {
       />
 
       {/* ═══ HERO ═══ */}
-      <section id="top" className="relative w-full min-h-[100svh] flex flex-col justify-end overflow-hidden">
-        <div className="absolute inset-0">
+      <section id="top" className="bg-white px-4 pb-4 pt-28 md:px-8 md:pt-32">
+        <div className="relative mx-auto flex min-h-[440px] max-w-7xl flex-col justify-end overflow-hidden rounded-3xl md:min-h-[520px]">
           <Image
             src="/images/adventures/hero-banner.jpg"
             alt="ATV jungle trail near Ubud — Bali adventure with Sekar Bali Activity"
             fill
             preload
             fetchPriority="high"
-            sizes="100vw"
+            sizes="(max-width: 1280px) 100vw, 1280px"
             quality={75}
             placeholder="blur"
             blurDataURL={HERO_BLUR_DATA_URL}
-            className="object-cover object-[center_42%] hero-kenburns"
+            className="object-cover object-[center_42%]"
           />
-          <div className="hero-overlay absolute inset-0" />
-        </div>
-        <div className="relative z-20 w-full px-6 md:px-12 lg:px-16 pt-32 pb-28 sm:pb-16">
-          <div className="max-w-3xl flex flex-col items-start text-left">
-            <p className="hero-brand text-4xl sm:text-5xl md:text-6xl font-bold uppercase mb-4 animate-fade-in-up">
-              Sekar Bali
-            </p>
-            <h1 className="hero-headline font-display text-5xl sm:text-6xl md:text-7xl lg:text-[5.25rem] font-bold uppercase leading-[0.9] tracking-tight mb-4 animate-fade-in-up-delay-1">
+          <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/45 to-black/20" />
+          <div className="relative z-10 flex flex-col items-start p-6 md:p-12">
+            <h1 className="mb-4 max-w-xl text-4xl font-bold leading-tight text-white drop-shadow-md md:text-6xl">
               Your Bali day,<br />
-              <span className="hero-headline-accent">booked clear</span>
+              booked clear
             </h1>
-            <p className="hero-subcopy text-base md:text-lg max-w-md mb-8 animate-fade-in-up-delay-2">
+            <p className="mb-6 max-w-md text-base text-white/90 md:text-lg">
               Flagship ATV + Ayung rafting from IDR 1.25M. Also private Batur jeep, Tumang cooking, Pejeng cycling — clear IDR, WhatsApp.
             </p>
-            <div className="w-full max-w-xl space-y-3 animate-fade-in-up-delay-3">
+            <div className="w-full max-w-xl">
               <HomeActivitySearch />
-              <div className="flex flex-col sm:flex-row gap-3">
-                <Link
-                  href="/tours/atv-rafting-combo"
-                  className="inline-flex w-full sm:flex-1 items-center justify-center min-h-14 h-14 sm:h-12 px-6 rounded-full btn-gold-shimmer font-bold text-base sm:text-sm uppercase tracking-wider"
-                >
-                  Book ATV + rafting
-                </Link>
-                <Link
-                  href="#experiences"
-                  className="inline-flex w-full sm:flex-1 items-center justify-center min-h-14 h-14 sm:h-12 px-6 rounded-full bg-white/15 border-2 border-white/70 text-white font-bold text-base sm:text-sm uppercase tracking-wider hover:bg-white/25 hover:border-white transition-colors backdrop-blur-sm"
-                >
-                  Browse experiences
-                </Link>
-              </div>
             </div>
           </div>
+        </div>
+        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-6 px-2 py-8 sm:grid-cols-2 lg:grid-cols-4">
+          {[
+            { icon: Compass, title: "Curated near Ubud", body: "ATV, rafting, jeep, cooking, and cycling with the stops written down before you book." },
+            { icon: Clock3, title: "Book on WhatsApp", body: "Send the date and guest count. No payment is taken just to ask." },
+            { icon: Shield, title: "Published IDR prices", body: "The price on the card is the price in the booking message." },
+            { icon: Star, title: "Crew on the day", body: "A crew member is on your departure. Hotel pickup is only included when that activity lists it. Insurance applies only on insured departures." },
+          ].map((item) => (
+            <div key={item.title} className="flex gap-3">
+              <item.icon className="mt-0.5 h-5 w-5 shrink-0 text-brand-green" aria-hidden="true" />
+              <div>
+                <p className="font-semibold text-brand-green">{item.title}</p>
+                <p className="mt-1 text-sm leading-relaxed text-brand-green-light">{item.body}</p>
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 
       {/* ═══ CATEGORY DISCOVERY ═══ */}
-      <section id="experiences" data-animate className="bg-ink-soft text-sand py-12 md:py-16 px-6 lg:px-12">
+      <section id="experiences" data-animate className="bg-white px-6 py-12 text-brand-green md:py-16 lg:px-12">
         <div className="max-w-6xl mx-auto">
           <div className={`mb-8 md:mb-10 ${isVisible("experiences") ? "animate-fade-in-up" : ""}`}>
             <p className="text-accent-amber font-semibold tracking-[0.15em] uppercase text-sm mb-3">
               Travel & activities
             </p>
-            <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold uppercase leading-tight !text-sand">
+            <h2 className="text-3xl font-bold leading-tight text-brand-green md:text-4xl">
               Pick a mood for your Ubud day
             </h2>
           </div>
@@ -613,13 +607,13 @@ export default function Home() {
               <Link
                 key={cat.id}
                 href={cat.href}
-                className={`group border border-sand/15 px-5 py-6 hover:border-accent-amber/60 hover:bg-white/5 transition-all ${isVisible("experiences") ? "animate-fade-in-up" : ""}`}
+                className={`group rounded-2xl border border-black/10 bg-white px-5 py-6 transition-colors hover:border-accent-gold ${isVisible("experiences") ? "animate-fade-in-up" : ""}`}
                 style={{ animationDelay: `${i * 0.08}s` }}
               >
                 <p className="font-display text-xl uppercase font-bold mb-2 group-hover:text-accent-amber transition-colors">
                   {cat.label}
                 </p>
-                <p className="text-sm text-sand/70 leading-relaxed mb-4">{cat.blurb}</p>
+                <p className="mb-4 text-sm leading-relaxed text-brand-green-light">{cat.blurb}</p>
                 <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-accent-amber">
                   Explore <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
                 </span>

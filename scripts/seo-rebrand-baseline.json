@@ -1,0 +1,2330 @@
+{
+  "site": {
+    "url": "https://www.sekarbaliactivity.com",
+    "name": "Sekar Bali Activity",
+    "defaultTitle": "Sekar Bali Activity | Jeep, Cooking & ATV Ubud",
+    "defaultDescription": "Private Mount Batur jeep from IDR 750K, Tumang cooking from 450K, Pejeng cycling promo 550K (was 650K) near Ubud — plus ATV, rafting, swing. WhatsApp booking.",
+    "ogTitle": "Jeep, Cooking & ATV Ubud | Sekar Bali",
+    "ogDescription": "Private Batur jeep, Tumang cooking class, Pejeng cycling, ATV and rafting near Ubud. Transparent IDR, WhatsApp booking — no payment to inquire.",
+    "organizationName": "Sekar Bali Activity",
+    "organizationDescription": "Bali travel activities in Pejeng near Ubud — ATV rides, whitewater rafting, canyon tubing, Swing Heaven jungle swing (Bongkasa), Aloha Ubud Swing (Tegallalang), ricefield cycling, Mount Batur sunrise jeep (Kintamani), Tumang Bali Cooking Class, exclusive Tirta Empul spiritual melukat, Griya Beji Waterfall purification / palm reading / mental healing, coffee tasting, private day tours, a guided motorbike traveling trip, and UTV at Bali Buggy Adventures. Free Ubud hotel pickup on cycling and Tumang cooking class; required shuttle IDR 400,000 Ubud / 650,000 south on Swing Heaven and Aloha; optional shuttle or free self-meet on Tirta Empul purification; Griya Beji pickup IDR 400,000 or self-meet; park / UTV / workshop pickup quoted.",
+    "websiteDescription": "Private Mount Batur jeep from IDR 750K, Tumang cooking from 450K, Pejeng cycling promo 550K (was 650K) near Ubud — plus ATV, rafting, swing. WhatsApp booking."
+  },
+  "robots": {
+    "host": "https://www.sekarbaliactivity.com",
+    "sitemap": "https://www.sekarbaliactivity.com/sitemap.xml",
+    "rules": [
+      {
+        "userAgent": "Googlebot",
+        "allow": "/",
+        "disallow": [
+          "/admin/",
+          "/api/",
+          "/tools/",
+          "/invoice"
+        ]
+      },
+      {
+        "userAgent": "Googlebot-Image",
+        "allow": "/",
+        "disallow": [
+          "/admin/",
+          "/api/",
+          "/tools/",
+          "/invoice"
+        ]
+      },
+      {
+        "userAgent": "Googlebot-Video",
+        "allow": "/"
+      },
+      {
+        "userAgent": "Google-InspectionTool",
+        "allow": "/",
+        "disallow": [
+          "/admin/",
+          "/api/",
+          "/tools/",
+          "/invoice"
+        ]
+      },
+      {
+        "userAgent": "*",
+        "allow": "/",
+        "disallow": [
+          "/admin/",
+          "/api/",
+          "/tools/",
+          "/invoice"
+        ]
+      },
+      {
+        "userAgent": "GPTBot",
+        "allow": "/"
+      },
+      {
+        "userAgent": "ChatGPT-User",
+        "allow": "/"
+      },
+      {
+        "userAgent": "OAI-SearchBot",
+        "allow": "/"
+      },
+      {
+        "userAgent": "ClaudeBot",
+        "allow": "/"
+      },
+      {
+        "userAgent": "Anthropic-AI",
+        "allow": "/"
+      },
+      {
+        "userAgent": "anthropic-ai",
+        "allow": "/"
+      },
+      {
+        "userAgent": "PerplexityBot",
+        "allow": "/"
+      },
+      {
+        "userAgent": "Google-Extended",
+        "allow": "/"
+      },
+      {
+        "userAgent": "GoogleOther",
+        "allow": "/"
+      },
+      {
+        "userAgent": "Applebot-Extended",
+        "allow": "/"
+      },
+      {
+        "userAgent": "Bytespider",
+        "allow": "/"
+      },
+      {
+        "userAgent": "CCBot",
+        "allow": "/"
+      },
+      {
+        "userAgent": "FacebookBot",
+        "allow": "/"
+      },
+      {
+        "userAgent": "meta-externalagent",
+        "allow": "/"
+      },
+      {
+        "userAgent": "cohere-ai",
+        "allow": "/"
+      },
+      {
+        "userAgent": "Amazonbot",
+        "allow": "/"
+      }
+    ]
+  },
+  "sitemapPaths": [
+    "",
+    "/about",
+    "/anti-scam",
+    "/blog",
+    "/blog/5-essential-balinese-spices",
+    "/blog/all-new-bali-adventure-price-2026",
+    "/blog/aloha-ubud-swing-price-2026",
+    "/blog/aloha-ubud-swing-tegallalang-guide-2026",
+    "/blog/aloha-ubud-swing-vs-swing-heaven-2026",
+    "/blog/atv-cave-tunnel-bali-2026",
+    "/blog/atv-christmas-new-year-promo-ubud-2026",
+    "/blog/atv-package-private-transfer-bali-2026",
+    "/blog/atv-premium-package-bali-2026",
+    "/blog/atv-premium-package-vs-kuber-premium-2026",
+    "/blog/atv-premium-promo-deal-ubud-2026",
+    "/blog/atv-rafting-combo-ubud-2026",
+    "/blog/atv-rafting-from-seminyak-canggu-kuta-2026",
+    "/blog/atv-rafting-group-hiace-ubud-2026",
+    "/blog/atv-rafting-premium-package-2026",
+    "/blog/atv-river-tubing-wos-river-bali",
+    "/blog/atv-tandem-rafting-ubud-2026",
+    "/blog/authentic-balinese-village-etiquette-for-travelers",
+    "/blog/bali-6-day-girls-trip-itinerary-2026",
+    "/blog/bali-adventure-insurance-why-you-need-it-2026",
+    "/blog/bali-adventure-packages-prices-2026",
+    "/blog/bali-airport-transfer-guide-dps-to-ubud",
+    "/blog/bali-atv-all-new-bali-adventure-location-guide",
+    "/blog/bali-atv-for-beginners-first-time-guide",
+    "/blog/bali-atv-price-no-hidden-fees-2026",
+    "/blog/bali-atv-rafting-jeep-with-kids-2026",
+    "/blog/bali-atv-ride-locations-2026",
+    "/blog/bali-atv-tour-ubud-guide",
+    "/blog/bali-atv-vs-kuber-cave-2026",
+    "/blog/bali-atv-vs-utv-buggy-2026",
+    "/blog/bali-bird-park-from-ubud-2026",
+    "/blog/bali-canyon-tubing-guide-ubud",
+    "/blog/bali-canyoning-vs-tubing-vs-buggies",
+    "/blog/bali-family-private-itinerary-2026",
+    "/blog/bali-motorbike-tour-idp-license-2026",
+    "/blog/bali-motorbike-tour-price-2026",
+    "/blog/bali-motorbike-tour-vs-dirt-bike-2026",
+    "/blog/bali-motorbike-tour-vs-private-driver-2026",
+    "/blog/bali-october-november-december-2026-deals",
+    "/blog/bali-private-itinerary-what-we-book-vs-you-book",
+    "/blog/bali-rafting-rainy-season-oct-dec-2026",
+    "/blog/bali-safari-packages-compared-2026",
+    "/blog/bali-scooter-tour-vs-atv-2026",
+    "/blog/bali-swing-couples-honeymoon-photos-2026",
+    "/blog/bali-swing-instagram-moments-2026",
+    "/blog/bali-swing-with-lunch-ubud",
+    "/blog/bali-temple-dress-code",
+    "/blog/bali-temples-with-a-guide-2026",
+    "/blog/bali-tours-for-japanese-chinese-travelers-2026",
+    "/blog/bali-whitewater-rafting-near-ubud-guide",
+    "/blog/bali-zoo-vs-bali-safari-vs-taro",
+    "/blog/best-atv-bali-small-groups-2026",
+    "/blog/best-atv-bali-ubud-2026",
+    "/blog/best-bali-atv-price-for-groups-2026",
+    "/blog/best-price-atv-rafting-cycling-scooter-ubud-2026",
+    "/blog/best-price-tirta-empul-tour-2026",
+    "/blog/best-time-to-visit-bali",
+    "/blog/book-atv-ubud-tickets-2026",
+    "/blog/cooking-class-ubud-price-2026-worth-it",
+    "/blog/cycling-cooking-class-ubud-full-day-itinerary",
+    "/blog/east-south-bali-motorbike-tour-2026",
+    "/blog/ebike-vs-pedal-ubud-cycling-tour",
+    "/blog/family-atv-package-ubud-2026",
+    "/blog/first-time-in-bali-local-guide-2026",
+    "/blog/flying-dress-hire-bali-swing",
+    "/blog/french-speaking-guide-bali-2026",
+    "/blog/full-day-ubud-tour-guide-2026",
+    "/blog/fun-atv-bali-vs-all-new-bali-adventure-2026",
+    "/blog/good-price-atv-quad-bike-ubud-2026",
+    "/blog/griya-beji-vs-tirta-empul-melukat",
+    "/blog/griya-beji-waterfall-ubud-guide",
+    "/blog/group-atv-package-ubud-2026",
+    "/blog/half-day-ubud-tanah-lot-sunset-tour-2026",
+    "/blog/harga-atv-ubud-2026",
+    "/blog/harga-atv-ubud-rombongan-2026",
+    "/blog/harga-rafting-ubud-2026",
+    "/blog/history-of-pejeng-bali-ancient-kingdom",
+    "/blog/how-much-does-atv-cost-bali-ubud-2026",
+    "/blog/how-to-book-atv-premium-package-bali-2026",
+    "/blog/how-to-book-bali-adventure-whatsapp",
+    "/blog/how-to-choose-bali-adventure-with-insurance-2026",
+    "/blog/how-to-get-around-ubud",
+    "/blog/how-to-spot-ethical-luwak-coffee-in-bali",
+    "/blog/how-traditional-balinese-kitchens-work",
+    "/blog/inside-balinese-cooking-class-pejeng",
+    "/blog/is-a-tour-guide-worth-it-bali-2026",
+    "/blog/is-bali-swing-worth-it",
+    "/blog/is-ubud-cycling-tour-worth-it",
+    "/blog/is-ubud-kecak-dance-worth-it-2026",
+    "/blog/is-ubud-local-market-visit-worth-it-2026",
+    "/blog/japanese-guide-bali-price-2026",
+    "/blog/japanese-guide-with-private-driver-bali-2026",
+    "/blog/japanese-licensed-guide-ubud-day-2026",
+    "/blog/japanese-speaking-guide-bali-2026",
+    "/blog/kintamani-dirt-bike-rainy-season-2026",
+    "/blog/kintamani-dirt-bike-vs-batur-jeep",
+    "/blog/kintamani-scooter-vs-batur-jeep-2026",
+    "/blog/licensed-tour-guide-bali-2026",
+    "/blog/long-private-driver-day-ubud-2026",
+    "/blog/luwak-coffee-ethical-sourcing",
+    "/blog/luwak-coffee-plantation-umah-kuno-price-2026",
+    "/blog/mental-healing-bali-griya-beji",
+    "/blog/morning-vs-afternoon-tours-bali",
+    "/blog/morning-vs-afternoon-ubud-cooking-class",
+    "/blog/mount-batur-jeep-new-year-sunrise-2026",
+    "/blog/mount-batur-jeep-pickup-times-canggu-ubud-2026",
+    "/blog/mount-batur-jeep-sunrise-vs-sunset",
+    "/blog/mount-batur-jeep-tour-reviews-2026",
+    "/blog/mount-batur-jeep-tour-whats-included-2026",
+    "/blog/mount-batur-jeep-vs-sunrise-trek",
+    "/blog/mount-batur-sit-in-jeep-vs-tracking",
+    "/blog/mount-batur-sunrise-jeep-hot-spring-2026",
+    "/blog/mount-batur-sunrise-jeep-tour-guide-2026",
+    "/blog/mount-batur-sunrise-jeep-tour-price-guide-2026",
+    "/blog/new-year-bali-adventures-book-now-2027",
+    "/blog/palm-reading-bali-griya-beji",
+    "/blog/pejeng-rice-terrace-cycling-vs-tegallalang",
+    "/blog/perfect-one-day-ubud-itinerary",
+    "/blog/pound-spices-by-hand-not-blender",
+    "/blog/premium-atv-adventure-bali-2026",
+    "/blog/premium-atv-adventure-itinerary-ubud-2026",
+    "/blog/premium-atv-adventure-worth-it-2026",
+    "/blog/private-atv-vs-mass-market-ubud",
+    "/blog/private-kintamani-day-jeep-itinerary",
+    "/blog/private-shuttle-vs-grab-bali-activities-2026",
+    "/blog/rafting-ubud-price-2026",
+    "/blog/rafting-vs-tubing-vs-atv-near-ubud",
+    "/blog/spend-new-year-in-bali-2027",
+    "/blog/swing-heaven-atv-combo-ubud-2026",
+    "/blog/swing-heaven-bali-ubud-guide",
+    "/blog/swing-heaven-bird-nest-bali-2026",
+    "/blog/swing-heaven-bongkasa-location",
+    "/blog/swing-heaven-cooking-class-ubud",
+    "/blog/swing-heaven-package-price-2026",
+    "/blog/swing-heaven-photo-spots-bali-2026",
+    "/blog/swing-heaven-vs-tegallalang-bali-swing",
+    "/blog/tandem-atv-ubud-price",
+    "/blog/things-to-do-near-ubud-2026",
+    "/blog/tirta-empu-melukat-ubud-guide",
+    "/blog/tirta-empul-with-japanese-guide-2026",
+    "/blog/top-5-traditional-balinese-foods",
+    "/blog/trusted-bali-tour-operator-nib-insurance-2026",
+    "/blog/ubud-2-day-adventure-plan-jeep-atv-rafting-2026",
+    "/blog/ubud-atv-track-types-mud-jungle-vs-cave-tunnel",
+    "/blog/ubud-cycling-tour-for-families",
+    "/blog/ubud-hotel-pickup-bali-adventures-explained",
+    "/blog/ubud-kecak-dance-kutuh-kaja-2026",
+    "/blog/ubud-kecak-vs-uluwatu-2026",
+    "/blog/ubud-local-market-visit-2026",
+    "/blog/ubud-local-market-visit-itinerary-2026",
+    "/blog/ubud-market-visit-rice-field-walk-2026",
+    "/blog/ubud-muddy-quad-bike-atv-2026",
+    "/blog/ubud-pasar-spices-cooking-class-2026",
+    "/blog/ubud-quad-biking-price-2026",
+    "/blog/ubud-ricefield-cycling-tour-guide-2026",
+    "/blog/ubud-travel-guide-escape-crowds-2026",
+    "/blog/ubud-waterfall-scooter-tour-2026",
+    "/blog/ubud-workshop-classes-2026",
+    "/blog/vegetarian-vegan-cooking-class-ubud",
+    "/blog/what-is-bali-jungle-swing-2026",
+    "/blog/what-is-base-genep-balinese-spice-paste-guide",
+    "/blog/what-is-lawar-balinese-dish",
+    "/blog/what-is-the-subak-system-bali",
+    "/blog/what-to-skip-on-a-6-day-bali-itinerary",
+    "/blog/what-to-wear-ubud-ricefield-cycling",
+    "/blog/whats-new-in-bali-ubud-2026",
+    "/blog/which-bali-wheels-2026",
+    "/blog/why-spend-on-bali-swing-2026",
+    "/blog/withlocals-bali-guide-alternative-2026",
+    "/blog/wos-river-tubing-price-2026",
+    "/book",
+    "/cancellation-policy",
+    "/contact",
+    "/experiences",
+    "/payment-policy",
+    "/planners",
+    "/planners/atv-price-calculator",
+    "/planners/batur-jeep-price",
+    "/planners/cooking-class-price",
+    "/planners/hotel-pickup-checker",
+    "/planners/motorbike-tour-price",
+    "/planners/tirta-empul-price-calculator",
+    "/planners/which-bali-activity",
+    "/privacy-policy",
+    "/refund-policy",
+    "/tours/aloha-ubud-swing",
+    "/tours/atv-premium-package-bali",
+    "/tours/atv-rafting-combo",
+    "/tours/bali-atv-adventure",
+    "/tours/bali-bird-park",
+    "/tours/bali-motorbike-traveling-trip",
+    "/tours/bali-private-itinerary",
+    "/tours/bali-safari-and-marine-park",
+    "/tours/balinese-cooking-class",
+    "/tours/batik-class",
+    "/tours/batur-sunrise-jeep-tour",
+    "/tours/canyon-tubing",
+    "/tours/canyoning",
+    "/tours/dirt-bike-kintamani-black-lava",
+    "/tours/elephant-mud-fun-at-bali-zoo-park",
+    "/tours/full-day-ubud-tour",
+    "/tours/griya-beji-waterfall",
+    "/tours/group-tirta-empul-purification",
+    "/tours/half-day-ubud-tanah-lot-tour",
+    "/tours/jungle-safari-ride-and-lunch-elephant-safari-park-lodge",
+    "/tours/licensed-tour-guide-bali",
+    "/tours/luwak-coffee-plantation",
+    "/tours/night-safari-dinner-under-the-stars-elephant-safari-park-lodge",
+    "/tours/nusa-penida-day-trip",
+    "/tours/silver-making-class",
+    "/tours/swing-heaven-bali",
+    "/tours/tirta-empu-purification",
+    "/tours/ubud-kecak-dance",
+    "/tours/ubud-ricefield-cycling-tour",
+    "/tours/utv-buggy-bali-adventure",
+    "/tours/whitewater-rafting",
+    "/transfers"
+  ],
+  "siteNav": [
+    {
+      "name": "Book Activities",
+      "url": "https://www.sekarbaliactivity.com/book"
+    },
+    {
+      "name": "Tumang Bali Cooking Class",
+      "url": "https://www.sekarbaliactivity.com/tours/balinese-cooking-class"
+    },
+    {
+      "name": "Ubud Ricefield Cycling",
+      "url": "https://www.sekarbaliactivity.com/tours/ubud-ricefield-cycling-tour"
+    },
+    {
+      "name": "Cycling + Cooking Combo",
+      "url": "https://www.sekarbaliactivity.com/book?activity=combo-cycling-cooking"
+    },
+    {
+      "name": "Swing Heaven + Cooking Combo",
+      "url": "https://www.sekarbaliactivity.com/book?activity=combo-swing-cooking"
+    },
+    {
+      "name": "ATV + Ayung Rafting Combo",
+      "url": "https://www.sekarbaliactivity.com/tours/atv-rafting-combo"
+    },
+    {
+      "name": "Best Price ATV Rafting Cycling Scooter",
+      "url": "https://www.sekarbaliactivity.com/blog/best-price-atv-rafting-cycling-scooter-ubud-2026"
+    },
+    {
+      "name": "Bali ATV Adventure",
+      "url": "https://www.sekarbaliactivity.com/tours/bali-atv-adventure"
+    },
+    {
+      "name": "Whitewater Rafting",
+      "url": "https://www.sekarbaliactivity.com/tours/whitewater-rafting"
+    },
+    {
+      "name": "Canyon Tubing",
+      "url": "https://www.sekarbaliactivity.com/tours/canyon-tubing"
+    },
+    {
+      "name": "Swing Heaven Bali",
+      "url": "https://www.sekarbaliactivity.com/tours/swing-heaven-bali"
+    },
+    {
+      "name": "Aloha Ubud Swing",
+      "url": "https://www.sekarbaliactivity.com/tours/aloha-ubud-swing"
+    },
+    {
+      "name": "Private Mount Batur Jeep Tour",
+      "url": "https://www.sekarbaliactivity.com/tours/batur-sunrise-jeep-tour"
+    },
+    {
+      "name": "Batur Jeep Price Guide 2026",
+      "url": "https://www.sekarbaliactivity.com/blog/mount-batur-sunrise-jeep-tour-price-guide-2026"
+    },
+    {
+      "name": "Mount Batur Jeep vs Sunrise Trek",
+      "url": "https://www.sekarbaliactivity.com/blog/mount-batur-jeep-vs-sunrise-trek"
+    },
+    {
+      "name": "Tirta Empu Purification (Melukat)",
+      "url": "https://www.sekarbaliactivity.com/tours/tirta-empu-purification"
+    },
+    {
+      "name": "Griya Beji Waterfall Purification",
+      "url": "https://www.sekarbaliactivity.com/tours/griya-beji-waterfall"
+    },
+    {
+      "name": "Full Day Ubud Tour",
+      "url": "https://www.sekarbaliactivity.com/tours/full-day-ubud-tour"
+    },
+    {
+      "name": "Half Day Ubud & Tanah Lot",
+      "url": "https://www.sekarbaliactivity.com/tours/half-day-ubud-tanah-lot-tour"
+    },
+    {
+      "name": "Private Bali Itinerary",
+      "url": "https://www.sekarbaliactivity.com/tours/bali-private-itinerary"
+    },
+    {
+      "name": "Bali Bird Park",
+      "url": "https://www.sekarbaliactivity.com/tours/bali-bird-park"
+    },
+    {
+      "name": "Bali Canyoning",
+      "url": "https://www.sekarbaliactivity.com/tours/canyoning"
+    },
+    {
+      "name": "UTV at Bali Buggy Adventures",
+      "url": "https://www.sekarbaliactivity.com/tours/utv-buggy-bali-adventure"
+    },
+    {
+      "name": "Bali Motorbike Traveling Trip",
+      "url": "https://www.sekarbaliactivity.com/tours/bali-motorbike-traveling-trip"
+    },
+    {
+      "name": "Free Bali activity planners",
+      "url": "https://www.sekarbaliactivity.com/planners"
+    },
+    {
+      "name": "ATV Ubud price calculator",
+      "url": "https://www.sekarbaliactivity.com/planners/atv-price-calculator"
+    },
+    {
+      "name": "Tirta Empul price calculator",
+      "url": "https://www.sekarbaliactivity.com/planners/tirta-empul-price-calculator"
+    },
+    {
+      "name": "Best Price Tirta Empul Tour 2026",
+      "url": "https://www.sekarbaliactivity.com/blog/best-price-tirta-empul-tour-2026"
+    },
+    {
+      "name": "Hotel pickup checker",
+      "url": "https://www.sekarbaliactivity.com/planners/hotel-pickup-checker"
+    },
+    {
+      "name": "Mount Batur jeep calculator",
+      "url": "https://www.sekarbaliactivity.com/planners/batur-jeep-price"
+    },
+    {
+      "name": "Ubud Batik Class",
+      "url": "https://www.sekarbaliactivity.com/tours/batik-class"
+    },
+    {
+      "name": "Bali Family Private Itinerary",
+      "url": "https://www.sekarbaliactivity.com/blog/bali-family-private-itinerary-2026"
+    },
+    {
+      "name": "6-Day Bali Girls Trip Guide",
+      "url": "https://www.sekarbaliactivity.com/blog/bali-6-day-girls-trip-itinerary-2026"
+    },
+    {
+      "name": "Luwak Coffee Plantation",
+      "url": "https://www.sekarbaliactivity.com/tours/luwak-coffee-plantation"
+    },
+    {
+      "name": "What's New in Bali 2026",
+      "url": "https://www.sekarbaliactivity.com/blog/whats-new-in-bali-ubud-2026"
+    },
+    {
+      "name": "Things to Do Near Ubud 2026",
+      "url": "https://www.sekarbaliactivity.com/blog/things-to-do-near-ubud-2026"
+    },
+    {
+      "name": "About Us",
+      "url": "https://www.sekarbaliactivity.com/about"
+    },
+    {
+      "name": "Contact",
+      "url": "https://www.sekarbaliactivity.com/contact"
+    },
+    {
+      "name": "Blog",
+      "url": "https://www.sekarbaliactivity.com/blog"
+    },
+    {
+      "name": "Anti-Scam",
+      "url": "https://www.sekarbaliactivity.com/anti-scam"
+    },
+    {
+      "name": "Payment Policy",
+      "url": "https://www.sekarbaliactivity.com/payment-policy"
+    },
+    {
+      "name": "Refund Policy",
+      "url": "https://www.sekarbaliactivity.com/refund-policy"
+    },
+    {
+      "name": "Cancellation Policy",
+      "url": "https://www.sekarbaliactivity.com/cancellation-policy"
+    },
+    {
+      "name": "Privacy Policy",
+      "url": "https://www.sekarbaliactivity.com/privacy-policy"
+    }
+  ],
+  "seoFooter": {
+    "heading": "Explore every activity & guide",
+    "links": [
+      {
+        "label": "Ubud Villa Stays guest promos",
+        "href": "https://www.ubudvillastays.com/activities/guest-activity-promos"
+      },
+      {
+        "label": "Book Ubud villa stay",
+        "href": "https://www.ubudvillastays.com/#booking"
+      },
+      {
+        "label": "What's new in Bali 2026",
+        "href": "/blog/whats-new-in-bali-ubud-2026"
+      },
+      {
+        "label": "Bali Oct–Dec 2026 deals",
+        "href": "/blog/bali-october-november-december-2026-deals"
+      },
+      {
+        "label": "Spend New Year in Bali 2027",
+        "href": "/blog/spend-new-year-in-bali-2027"
+      },
+      {
+        "label": "New Year adventures book now",
+        "href": "/blog/new-year-bali-adventures-book-now-2027"
+      },
+      {
+        "label": "Things to do near Ubud 2026",
+        "href": "/blog/things-to-do-near-ubud-2026"
+      },
+      {
+        "label": "Tumang Bali Cooking Class",
+        "href": "/tours/balinese-cooking-class"
+      },
+      {
+        "label": "Book cooking class",
+        "href": "/book?activity=balinese-cooking-class"
+      },
+      {
+        "label": "Inside Tumang cooking class",
+        "href": "/blog/inside-balinese-cooking-class-pejeng"
+      },
+      {
+        "label": "Cooking class Ubud price 2026",
+        "href": "/blog/cooking-class-ubud-price-2026-worth-it"
+      },
+      {
+        "label": "Vegetarian cooking class Ubud",
+        "href": "/blog/vegetarian-vegan-cooking-class-ubud"
+      },
+      {
+        "label": "What is Base Genep?",
+        "href": "/blog/what-is-base-genep-balinese-spice-paste-guide"
+      },
+      {
+        "label": "5 Balinese spices",
+        "href": "/blog/5-essential-balinese-spices"
+      },
+      {
+        "label": "What is lawar?",
+        "href": "/blog/what-is-lawar-balinese-dish"
+      },
+      {
+        "label": "Private Mount Batur jeep",
+        "href": "/tours/batur-sunrise-jeep-tour"
+      },
+      {
+        "label": "Batur jeep tour guide",
+        "href": "/blog/mount-batur-sunrise-jeep-tour-guide-2026"
+      },
+      {
+        "label": "Batur jeep price guide 2026",
+        "href": "/blog/mount-batur-sunrise-jeep-tour-price-guide-2026"
+      },
+      {
+        "label": "Batur jeep vs sunrise trek",
+        "href": "/blog/mount-batur-jeep-vs-sunrise-trek"
+      },
+      {
+        "label": "Batur jeep pickup times",
+        "href": "/blog/mount-batur-jeep-pickup-times-canggu-ubud-2026"
+      },
+      {
+        "label": "Batur jeep sunrise vs sunset",
+        "href": "/blog/mount-batur-jeep-sunrise-vs-sunset"
+      },
+      {
+        "label": "Sit-in jeep vs tracking",
+        "href": "/blog/mount-batur-sit-in-jeep-vs-tracking"
+      },
+      {
+        "label": "Private Kintamani Day",
+        "href": "/blog/private-kintamani-day-jeep-itinerary"
+      },
+      {
+        "label": "Rice paddy cycling Ubud",
+        "href": "/tours/ubud-ricefield-cycling-tour"
+      },
+      {
+        "label": "Is an Ubud cycling tour worth it?",
+        "href": "/blog/is-ubud-cycling-tour-worth-it"
+      },
+      {
+        "label": "Pejeng vs Tegallalang cycling",
+        "href": "/blog/pejeng-rice-terrace-cycling-vs-tegallalang"
+      },
+      {
+        "label": "E-bike vs pedal cycling Ubud",
+        "href": "/blog/ebike-vs-pedal-ubud-cycling-tour"
+      },
+      {
+        "label": "Family cycling tour Ubud",
+        "href": "/blog/ubud-cycling-tour-for-families"
+      },
+      {
+        "label": "Cycling & cooking class day",
+        "href": "/blog/cycling-cooking-class-ubud-full-day-itinerary"
+      },
+      {
+        "label": "Book cycling + cooking",
+        "href": "/book?activity=combo-cycling-cooking"
+      },
+      {
+        "label": "Jungle swing + cooking class",
+        "href": "/blog/swing-heaven-cooking-class-ubud"
+      },
+      {
+        "label": "Book swing + cooking",
+        "href": "/book?activity=combo-swing-cooking"
+      },
+      {
+        "label": "Hotel pickup explained",
+        "href": "/blog/ubud-hotel-pickup-bali-adventures-explained"
+      },
+      {
+        "label": "Bali adventure insurance",
+        "href": "/blog/bali-adventure-insurance-why-you-need-it-2026"
+      },
+      {
+        "label": "Choose adventure with insurance",
+        "href": "/blog/how-to-choose-bali-adventure-with-insurance-2026"
+      },
+      {
+        "label": "Trusted operator NIB & insurance",
+        "href": "/blog/trusted-bali-tour-operator-nib-insurance-2026"
+      },
+      {
+        "label": "Tirta Empul water purification",
+        "href": "/tours/tirta-empu-purification"
+      },
+      {
+        "label": "Group Tirta Empul purification",
+        "href": "/tours/group-tirta-empul-purification"
+      },
+      {
+        "label": "Best price Tirta Empul tour",
+        "href": "/blog/best-price-tirta-empul-tour-2026"
+      },
+      {
+        "label": "Melukat ceremony Ubud guide",
+        "href": "/blog/tirta-empu-melukat-ubud-guide"
+      },
+      {
+        "label": "Griya Beji Waterfall",
+        "href": "/tours/griya-beji-waterfall"
+      },
+      {
+        "label": "Waterfall purification Ubud",
+        "href": "/blog/griya-beji-waterfall-ubud-guide"
+      },
+      {
+        "label": "Griya Beji vs Tirta Empul",
+        "href": "/blog/griya-beji-vs-tirta-empul-melukat"
+      },
+      {
+        "label": "Palm reading Bali",
+        "href": "/blog/palm-reading-bali-griya-beji"
+      },
+      {
+        "label": "Mental healing Bali",
+        "href": "/blog/mental-healing-bali-griya-beji"
+      },
+      {
+        "label": "Best price ATV rafting cycling scooter",
+        "href": "/blog/best-price-atv-rafting-cycling-scooter-ubud-2026"
+      },
+      {
+        "label": "ATV + Ayung rafting combo",
+        "href": "/tours/atv-rafting-combo"
+      },
+      {
+        "label": "ATV + rafting Ubud 2026",
+        "href": "/blog/atv-rafting-combo-ubud-2026"
+      },
+      {
+        "label": "ATV tandem + rafting Ubud",
+        "href": "/blog/atv-tandem-rafting-ubud-2026"
+      },
+      {
+        "label": "Book ATV + rafting",
+        "href": "/book?combo=combo-atv-rafting"
+      },
+      {
+        "label": "ATV + Wos tubing combo",
+        "href": "/blog/atv-river-tubing-wos-river-bali"
+      },
+      {
+        "label": "Book ATV + tubing",
+        "href": "/book?combo=combo-atv-tubing"
+      },
+      {
+        "label": "ATV ride / quad bike Ubud",
+        "href": "/tours/bali-atv-adventure"
+      },
+      {
+        "label": "Book ATV Ubud tickets",
+        "href": "/blog/book-atv-ubud-tickets-2026"
+      },
+      {
+        "label": "Harga ATV Ubud 2026",
+        "href": "/blog/harga-atv-ubud-2026"
+      },
+      {
+        "label": "All New Bali Adventure price",
+        "href": "/blog/all-new-bali-adventure-price-2026"
+      },
+      {
+        "label": "ATV adventures Bali price",
+        "href": "/blog/how-much-does-atv-cost-bali-ubud-2026"
+      },
+      {
+        "label": "Best ATV package Ubud",
+        "href": "/blog/best-atv-bali-ubud-2026"
+      },
+      {
+        "label": "Fun ATV Bali vs All New",
+        "href": "/blog/fun-atv-bali-vs-all-new-bali-adventure-2026"
+      },
+      {
+        "label": "ATV premium vs Kuber Premium",
+        "href": "/blog/atv-premium-package-vs-kuber-premium-2026"
+      },
+      {
+        "label": "Ubud quad biking price 2026",
+        "href": "/blog/ubud-quad-biking-price-2026"
+      },
+      {
+        "label": "Muddy quad bike Ubud",
+        "href": "/blog/ubud-muddy-quad-bike-atv-2026"
+      },
+      {
+        "label": "Good price ATV Ubud",
+        "href": "/blog/good-price-atv-quad-bike-ubud-2026"
+      },
+      {
+        "label": "Tandem ATV Ubud price",
+        "href": "/blog/tandem-atv-ubud-price"
+      },
+      {
+        "label": "All New Bali Adventure arena",
+        "href": "/blog/bali-atv-all-new-bali-adventure-location-guide"
+      },
+      {
+        "label": "Whitewater rafting",
+        "href": "/tours/whitewater-rafting"
+      },
+      {
+        "label": "Ayung River rafting guide",
+        "href": "/blog/bali-whitewater-rafting-near-ubud-guide"
+      },
+      {
+        "label": "Ayung rafting Ubud price 2026",
+        "href": "/blog/rafting-ubud-price-2026"
+      },
+      {
+        "label": "Harga rafting Ubud 2026",
+        "href": "/blog/harga-rafting-ubud-2026"
+      },
+      {
+        "label": "ATV from Canggu / Seminyak",
+        "href": "/blog/atv-rafting-from-seminyak-canggu-kuta-2026"
+      },
+      {
+        "label": "Canyon tubing",
+        "href": "/tours/canyon-tubing"
+      },
+      {
+        "label": "Wos River tubing guide",
+        "href": "/blog/bali-canyon-tubing-guide-ubud"
+      },
+      {
+        "label": "Wos River tubing price 2026",
+        "href": "/blog/wos-river-tubing-price-2026"
+      },
+      {
+        "label": "Swing Heaven Bali",
+        "href": "/tours/swing-heaven-bali"
+      },
+      {
+        "label": "Swing Heaven Ubud guide",
+        "href": "/blog/swing-heaven-bali-ubud-guide"
+      },
+      {
+        "label": "Swing Heaven vs Tegallalang",
+        "href": "/blog/swing-heaven-vs-tegallalang-bali-swing"
+      },
+      {
+        "label": "Swing Heaven Bongkasa location",
+        "href": "/blog/swing-heaven-bongkasa-location"
+      },
+      {
+        "label": "Flying dress hire Bali swing",
+        "href": "/blog/flying-dress-hire-bali-swing"
+      },
+      {
+        "label": "Bali swing with lunch",
+        "href": "/blog/bali-swing-with-lunch-ubud"
+      },
+      {
+        "label": "Is the Bali Swing worth it?",
+        "href": "/blog/is-bali-swing-worth-it"
+      },
+      {
+        "label": "What is a Bali jungle swing?",
+        "href": "/blog/what-is-bali-jungle-swing-2026"
+      },
+      {
+        "label": "Why spend on a Bali swing?",
+        "href": "/blog/why-spend-on-bali-swing-2026"
+      },
+      {
+        "label": "Bali swing Instagram moments",
+        "href": "/blog/bali-swing-instagram-moments-2026"
+      },
+      {
+        "label": "Bali swing couples photos",
+        "href": "/blog/bali-swing-couples-honeymoon-photos-2026"
+      },
+      {
+        "label": "Rafting vs tubing vs ATV",
+        "href": "/blog/rafting-vs-tubing-vs-atv-near-ubud"
+      },
+      {
+        "label": "Umah Kuno Luwak tasting",
+        "href": "/tours/luwak-coffee-plantation"
+      },
+      {
+        "label": "Umah Kuno Luwak price 2026",
+        "href": "/blog/luwak-coffee-plantation-umah-kuno-price-2026"
+      },
+      {
+        "label": "Full day Ubud tour",
+        "href": "/tours/full-day-ubud-tour"
+      },
+      {
+        "label": "Full day Ubud tour guide",
+        "href": "/blog/full-day-ubud-tour-guide-2026"
+      },
+      {
+        "label": "Tanah Lot sunset half day",
+        "href": "/tours/half-day-ubud-tanah-lot-tour"
+      },
+      {
+        "label": "Nusa Penida day trip from Sanur",
+        "href": "/tours/nusa-penida-day-trip"
+      },
+      {
+        "label": "Tanah Lot sunset guide",
+        "href": "/blog/half-day-ubud-tanah-lot-sunset-tour-2026"
+      },
+      {
+        "label": "Private Bali itinerary",
+        "href": "/tours/bali-private-itinerary"
+      },
+      {
+        "label": "Long private driver day",
+        "href": "/blog/long-private-driver-day-ubud-2026"
+      },
+      {
+        "label": "Bali Bird Park",
+        "href": "/tours/bali-bird-park"
+      },
+      {
+        "label": "Bali Safari tickets",
+        "href": "/tours/bali-safari-and-marine-park"
+      },
+      {
+        "label": "Bali Canyoning",
+        "href": "/tours/canyoning"
+      },
+      {
+        "label": "UTV buggy Bali",
+        "href": "/tours/utv-buggy-bali-adventure"
+      },
+      {
+        "label": "Bali motorbike tour",
+        "href": "/tours/bali-motorbike-traveling-trip"
+      },
+      {
+        "label": "Motorbike tour price 2026",
+        "href": "/blog/bali-motorbike-tour-price-2026"
+      },
+      {
+        "label": "Japan, Korea, China & Middle East (English)",
+        "href": "/blog/bali-tours-for-japanese-chinese-travelers-2026"
+      },
+      {
+        "label": "Motorbike vs private driver",
+        "href": "/blog/bali-motorbike-tour-vs-private-driver-2026"
+      },
+      {
+        "label": "Scooter tour vs ATV",
+        "href": "/blog/bali-scooter-tour-vs-atv-2026"
+      },
+      {
+        "label": "Motorbike vs dirt bike",
+        "href": "/blog/bali-motorbike-tour-vs-dirt-bike-2026"
+      },
+      {
+        "label": "Ubud waterfall scooter",
+        "href": "/blog/ubud-waterfall-scooter-tour-2026"
+      },
+      {
+        "label": "Motorbike IDP or pillion",
+        "href": "/blog/bali-motorbike-tour-idp-license-2026"
+      },
+      {
+        "label": "East & South scooter days",
+        "href": "/blog/east-south-bali-motorbike-tour-2026"
+      },
+      {
+        "label": "Kintamani scooter vs jeep",
+        "href": "/blog/kintamani-scooter-vs-batur-jeep-2026"
+      },
+      {
+        "label": "ATV vs Kuber cave",
+        "href": "/blog/bali-atv-vs-kuber-cave-2026"
+      },
+      {
+        "label": "ATV vs UTV buggy",
+        "href": "/blog/bali-atv-vs-utv-buggy-2026"
+      },
+      {
+        "label": "Which Bali wheels",
+        "href": "/blog/which-bali-wheels-2026"
+      },
+      {
+        "label": "Free Bali planners",
+        "href": "/planners"
+      },
+      {
+        "label": "ATV price calculator",
+        "href": "/planners/atv-price-calculator"
+      },
+      {
+        "label": "Tirta Empul price calculator",
+        "href": "/planners/tirta-empul-price-calculator"
+      },
+      {
+        "label": "Motorbike tour calculator",
+        "href": "/planners/motorbike-tour-price"
+      },
+      {
+        "label": "Hotel pickup checker",
+        "href": "/planners/hotel-pickup-checker"
+      },
+      {
+        "label": "Batur jeep calculator",
+        "href": "/planners/batur-jeep-price"
+      },
+      {
+        "label": "Cooking class calculator",
+        "href": "/planners/cooking-class-price"
+      },
+      {
+        "label": "Which Bali activity",
+        "href": "/planners/which-bali-activity"
+      },
+      {
+        "label": "Kintamani dirt bike",
+        "href": "/tours/dirt-bike-kintamani-black-lava"
+      },
+      {
+        "label": "Ubud batik class",
+        "href": "/tours/batik-class"
+      },
+      {
+        "label": "Ubud silver class",
+        "href": "/tours/silver-making-class"
+      },
+      {
+        "label": "Bali Safari packages compared",
+        "href": "/blog/bali-safari-packages-compared-2026"
+      },
+      {
+        "label": "Zoo vs Safari vs Taro",
+        "href": "/blog/bali-zoo-vs-bali-safari-vs-taro"
+      },
+      {
+        "label": "Canyoning vs tubing vs buggies",
+        "href": "/blog/bali-canyoning-vs-tubing-vs-buggies"
+      },
+      {
+        "label": "Ubud workshop classes",
+        "href": "/blog/ubud-workshop-classes-2026"
+      },
+      {
+        "label": "Dirt bike vs Batur jeep",
+        "href": "/blog/kintamani-dirt-bike-vs-batur-jeep"
+      },
+      {
+        "label": "Bali Bird Park from Ubud",
+        "href": "/blog/bali-bird-park-from-ubud-2026"
+      },
+      {
+        "label": "Family private itinerary",
+        "href": "/blog/bali-family-private-itinerary-2026"
+      },
+      {
+        "label": "6-day girls trip guide",
+        "href": "/blog/bali-6-day-girls-trip-itinerary-2026"
+      },
+      {
+        "label": "What we book vs you book",
+        "href": "/blog/bali-private-itinerary-what-we-book-vs-you-book"
+      },
+      {
+        "label": "What to skip on a 6-day trip",
+        "href": "/blog/what-to-skip-on-a-6-day-bali-itinerary"
+      },
+      {
+        "label": "Book on WhatsApp",
+        "href": "/book"
+      },
+      {
+        "label": "Adventure package prices",
+        "href": "/blog/bali-adventure-packages-prices-2026"
+      },
+      {
+        "label": "Airport transfer DPS → Ubud",
+        "href": "/transfers"
+      },
+      {
+        "label": "Blog & travel guides",
+        "href": "/blog"
+      },
+      {
+        "label": "Contact & meeting point",
+        "href": "/contact"
+      },
+      {
+        "label": "About our Pejeng team",
+        "href": "/about"
+      }
+    ]
+  },
+  "headerNav": [
+    {
+      "href": "/#experiences",
+      "label": "Experiences"
+    },
+    {
+      "href": "/#packages",
+      "label": "Packages"
+    },
+    {
+      "href": "/#pricing",
+      "label": "Pricing"
+    },
+    {
+      "href": "/planners",
+      "label": "Planners"
+    },
+    {
+      "href": "/book",
+      "label": "Book"
+    },
+    {
+      "href": "/blog",
+      "label": "Blog"
+    },
+    {
+      "href": "/about",
+      "label": "About"
+    },
+    {
+      "href": "/contact",
+      "label": "Contact"
+    }
+  ],
+  "layoutFooter": [
+    {
+      "href": "/tours/balinese-cooking-class",
+      "label": "Tumang Bali Cooking Class"
+    },
+    {
+      "href": "/tours/ubud-ricefield-cycling-tour",
+      "label": "Ubud Ricefield Cycling"
+    },
+    {
+      "href": "/book?activity=combo-cycling-cooking",
+      "label": "Cycling + Cooking Combo"
+    },
+    {
+      "href": "/book?activity=combo-swing-cooking",
+      "label": "Swing Heaven + Cooking"
+    },
+    {
+      "href": "/tours/atv-rafting-combo",
+      "label": "ATV + Ayung Rafting"
+    },
+    {
+      "href": "/tours/bali-atv-adventure",
+      "label": "ATV Rides"
+    },
+    {
+      "href": "/tours/utv-buggy-bali-adventure",
+      "label": "UTV at Bali Buggy Adventures"
+    },
+    {
+      "href": "/tours/bali-motorbike-traveling-trip",
+      "label": "Bali Motorbike Tour"
+    },
+    {
+      "href": "/tours/whitewater-rafting",
+      "label": "Whitewater Rafting"
+    },
+    {
+      "href": "/tours/canyon-tubing",
+      "label": "Canyon Tubing"
+    },
+    {
+      "href": "/tours/swing-heaven-bali",
+      "label": "Swing Heaven Bali"
+    },
+    {
+      "href": "/tours/aloha-ubud-swing",
+      "label": "Aloha Ubud Swing"
+    },
+    {
+      "href": "/tours/batur-sunrise-jeep-tour",
+      "label": "Private Mount Batur Jeep"
+    },
+    {
+      "href": "/tours/tirta-empu-purification",
+      "label": "Tirta Empul Purification"
+    },
+    {
+      "href": "/tours/griya-beji-waterfall",
+      "label": "Griya Beji Waterfall"
+    },
+    {
+      "href": "/tours/luwak-coffee-plantation",
+      "label": "Luwak Coffee Plantation"
+    },
+    {
+      "href": "/book",
+      "label": "Book All Activities"
+    },
+    {
+      "href": "/#pricing",
+      "label": "All Pricing"
+    },
+    {
+      "href": "/experiences",
+      "label": "All Experiences"
+    },
+    {
+      "href": "/planners",
+      "label": "Free planners"
+    },
+    {
+      "href": "/book",
+      "label": "Book Adventures"
+    },
+    {
+      "href": "/blog/mount-batur-sunrise-jeep-tour-price-guide-2026",
+      "label": "Batur jeep price guide"
+    },
+    {
+      "href": "/blog/whats-new-in-bali-ubud-2026",
+      "label": "What"
+    },
+    {
+      "href": "/blog/things-to-do-near-ubud-2026",
+      "label": "Things to do near Ubud"
+    },
+    {
+      "href": "/blog",
+      "label": "Blog"
+    },
+    {
+      "href": "/about",
+      "label": "About Us"
+    },
+    {
+      "href": "/contact",
+      "label": "Contact"
+    },
+    {
+      "href": "/transfers",
+      "label": "Transfers"
+    },
+    {
+      "href": "/anti-scam",
+      "label": "Anti-Scam"
+    },
+    {
+      "href": "/payment-policy",
+      "label": "Payment Policy"
+    },
+    {
+      "href": "/refund-policy",
+      "label": "Refund Policy"
+    },
+    {
+      "href": "/cancellation-policy",
+      "label": "Cancellation Policy"
+    },
+    {
+      "href": "/privacy-policy",
+      "label": "Privacy Policy"
+    }
+  ],
+  "tours": {
+    "bali-atv-adventure": {
+      "title": "ATV at All New Bali Adventure near Ubud",
+      "serpTitle": "Bali ATV Ubud | All New Bali Adventure · From 750K",
+      "description": "Book ATV Ubud tickets from 750K at All New Bali Adventure — ride price, lunch, insurance. Mud, cave tunnel, small man-made waterfall. Pickup 400K. WhatsApp — no deposit.",
+      "heroAlt": "Muddy quad bike river crossing at All New Bali Adventure near Ubud"
+    },
+    "atv-premium-package-bali": {
+      "title": "ATV Premium Packages near Ubud — ATV or ATV + Rafting, Car or HiAce",
+      "serpTitle": "Best ATV Package Bali | Premium from 2,025,000",
+      "description": "Best ATV package for your group: Premium Trio/Squad/Crew from 2,025,000 or Land & River from 2,475,000. Not Kuber Premium. WhatsApp — no deposit.",
+      "heroAlt": "Sport ATV quad bikes lined up for a private group at All New Bali Adventure in Sedang"
+    },
+    "atv-rafting-combo": {
+      "title": "ATV + Ayung Rafting Combo near Ubud",
+      "serpTitle": "ATV + Rafting Ubud From 1.25M | Why Not 850K",
+      "description": "Sedang ATV + Ayung rafting from 1.25M (750K + 500K floors). Not an unnamed 850K sticker. 10% mix. Pickup 400K or self-meet. WhatsApp — no deposit.",
+      "heroAlt": "Muddy ATV near Ubud paired with Ayung River whitewater rafting"
+    },
+    "batur-sunrise-jeep-tour": {
+      "title": "Private Mount Batur Jeep Tour — Without Hiking",
+      "serpTitle": "Mount Batur Jeep Without Hiking | 2.3M for 2",
+      "description": "Mount Batur sunrise without hiking: private sit-in jeep IDR 2,300,000 for 2. Tracking 1.8M for 2. Breakfast + island-wide pickup. WhatsApp — no deposit.",
+      "heroAlt": "4x4 jeep ride up Mount Batur's volcanic tracks before sunrise"
+    },
+    "whitewater-rafting": {
+      "title": "Ayung River Whitewater Rafting near Ubud",
+      "serpTitle": "Ayung River Rafting Ubud | 450K for 2+ · Lunch",
+      "description": "Ayung River rafting near Ubud, Class II–III. IDR 500,000, or 450,000 for 2+. Lunch included. Pickup 400K Ubud / 650K south. WhatsApp — no deposit.",
+      "heroAlt": "Ayung River rafting paddle team hitting Class II–III rapids near Ubud"
+    },
+    "canyon-tubing": {
+      "title": "Wos River Canyon Tubing near Ubud",
+      "serpTitle": "Wos River Tubing Price | 500K · 450K 2+",
+      "description": "Wos River canyon tubing Ubud — IDR 500,000, or 450,000 for 2+. Life jacket, guide, insurance. Lunch not included. Pickup IDR 400K. Book WhatsApp.",
+      "heroAlt": "Wos River canyon tubing group dropping a small waterfall near Ubud"
+    },
+    "swing-heaven-bali": {
+      "title": "Swing Heaven Bali Jungle Swing near Ubud",
+      "serpTitle": "Swing Heaven Bali Ubud | 14 Spots From 530K",
+      "description": "Swing Heaven Bali: 14 jungle spots from IDR 530K. Lunch 630K. Dress & koi 300K. Shuttle 400K Ubud / 650K south. WhatsApp.",
+      "heroAlt": "Guest in a flying dress on Stairs 2 Heaven at Swing Heaven Bali in Bongkasa near Ubud"
+    },
+    "aloha-ubud-swing": {
+      "title": "Aloha Ubud Swing Tegallalang near Ubud",
+      "serpTitle": "Aloha Ubud Swing | Active 450K · Tegallalang",
+      "description": "Aloha Ubud Swing Tegallalang: Active Package IDR 450K (8 activities + required 50K fee). Entrance 50K. Dress 300K. Photographer 300K. Shuttle 400K Ubud / 650K south. WhatsApp.",
+      "heroAlt": "Guest on the single swing over the valley at Aloha Ubud Swing Tegallalang"
+    },
+    "ubud-ricefield-cycling-tour": {
+      "title": "Ubud Ricefield & Village Cycling Tour",
+      "serpTitle": "Promo Cycling Ubud | 550K · Was 650K",
+      "description": "Pejeng cycling promo IDR 550K (was 650K) with lunch and free Ubud pickup. Quiet Subak lanes, not Tegallalang. WhatsApp.",
+      "heroAlt": "Group cycling through Pejeng rice terraces on the Ubud ricefield village tour"
+    },
+    "luwak-coffee-plantation": {
+      "title": "Luwak Coffee Plantation Experience (Umah Kuno)",
+      "serpTitle": "Umah Kuno Luwak Coffee | Ethical, From 550K pp",
+      "description": "Ethical Luwak coffee tasting at Umah Kuno near Ubud — jungle walk, wood-fire roasting, and a 10-drink tasting flight including Kopi Luwak. IDR 850K solo, 700K each for 2, 550K each for 4+.",
+      "heroAlt": "Luwak Coffee Plantation Umah Kuno"
+    },
+    "balinese-cooking-class": {
+      "title": "Tumang Bali Cooking Class near Ubud",
+      "serpTitle": "Cooking Class Ubud | Petulu · Free Pickup 450K",
+      "description": "Petulu cooking class at Warung Tumang Bali. Morning pasar, rice-field walk, 10+ dishes. Shared IDR 450,000 (1–5) / 350,000 (6–8). Free Ubud pickup.",
+      "heroAlt": "Local market visit before Tumang Bali Cooking Class, with chili, fruit, and spice stalls in a village pasar"
+    },
+    "full-day-ubud-tour": {
+      "title": "Full Day Ubud Tour: Royal Palace, Art Market & Rice Terraces",
+      "serpTitle": "Full Day Ubud Tour | Palace, Market & Rice Terraces",
+      "description": "Private full-day Ubud tour: Royal Palace, Art Market & Tegalalang Rice Terraces. IDR 600K solo, 500K each for 2, 350K each for 4+. Licensed guide add-on.",
+      "heroAlt": "Tegalalang rice terraces framed by jungle palms on the Full Day Ubud Tour"
+    },
+    "licensed-tour-guide-bali": {
+      "title": "Licensed Tour Guide in Bali — English, Japanese or French",
+      "serpTitle": "Licensed Tour Guide Bali | Real History · From 600K",
+      "description": "Worth it for culture days: genuine KTPP guides explain real Bali history — not tourist myths. English 600K · Japanese 700K · French 750K. WhatsApp.",
+      "heroAlt": "Smiling Balinese guide in a white udeng headcloth giving a thumbs-up, ready to meet guests"
+    },
+    "half-day-ubud-tanah-lot-tour": {
+      "title": "Half Day Trip: Explore Ubud Culture & Amazing Sunset at Tanah Lot Temple",
+      "serpTitle": "Half Day Ubud & Tanah Lot Sunset | From IDR 550K pp",
+      "description": "Private half day: Ubud cultural stops then Tanah Lot sunset. IDR 850K solo, 700K each for 2, 550K each for 4+. Licensed guide add-on. Tickets extra.",
+      "heroAlt": "Tanah Lot Sunset"
+    },
+    "tirta-empu-purification": {
+      "title": "Tirta Empul Purification (Melukat)",
+      "serpTitle": "Tirta Empul Melukat | Spiritual Tour 780K",
+      "description": "Exclusive spiritual melukat at Tirta Empul — about 2.5 hours. Ticket, sarong, offering, licensed guide, locker. No breakfast. IDR 780,000 / person. Shuttle optional. Cash or card.",
+      "heroAlt": "Guest under a sacred spout at Tirta Empul during guided melukat purification"
+    },
+    "group-tirta-empul-purification": {
+      "title": "Group Tirta Empul Purification",
+      "serpTitle": "Group Tirta Empul Melukat | 10–12% Off",
+      "description": "Group purification at Tirta Empul for 4–10 guests — 10–12% off the 780K rate. Ticket, sarong, offering, licensed guide, locker. From IDR 702K / person. Shuttle optional.",
+      "heroAlt": "Guests under sacred spouts together during a group melukat purification at Tirta Empul"
+    },
+    "griya-beji-waterfall": {
+      "title": "Griya Beji Waterfall Purification near Ubud",
+      "serpTitle": "Griya Beji Waterfall Ubud | From 300K",
+      "description": "Griya Beji waterfall purification near Ubud. Melukat IDR 300,000, palm reading 1M, mental healing 1.5M. Gate extra. Pickup 400K or self-meet. Not Tirta Empul.",
+      "heroAlt": "Guests at Taman Beji Griya Waterfall in Punggul, Abiansemal near Ubud"
+    },
+    "bali-private-itinerary": {
+      "title": "Private Bali Itinerary: Family, Girls Trip & Long Driver Days",
+      "serpTitle": "Private Bali Itinerary | Family & Groups",
+      "description": "Family, girls trip, or any private group. Consultation only on WhatsApp — no booking form. We quote the driver, Swing Heaven, jeep, cooking, cycling. Clubs and spa stay yours.",
+      "heroAlt": "Guest on a Bali clifftop looking over turquoise water on a private itinerary"
+    },
+    "bali-motorbike-traveling-trip": {
+      "title": "Bali Motorbike Tour — Scooter Day from Ubud",
+      "serpTitle": "Bali Motorbike Tour Ubud | Promo 450K",
+      "description": "Bali motorbike tour from Ubud. Guided 125–160cc scooter. Promo IDR 450K (was 550K). Tickets extra. Ride or pillion. Canggu shuttle 550K. Book on WhatsApp.",
+      "heroAlt": "Guest and Balinese guide smiling on a scooter selfie through Bali village streets on the motorbike tour"
+    },
+    "utv-buggy-bali-adventure": {
+      "title": "UTV at Bali Buggy Adventures",
+      "serpTitle": "UTV Buggy Bali | Single 1.2M · Tandem 1.5M",
+      "description": "Bali Buggy Adventures in Pemogan: 1-hour 7 km UTV. Lunch included. Single IDR 1,200,000 · tandem 1,500,000. WhatsApp.",
+      "heroAlt": "Two UTV buggies splashing through a muddy ricefield track in Bali"
+    },
+    "ubud-kecak-dance": {
+      "title": "Kecak Dance at Pura Dalem Kutuh Kaja, Ubud",
+      "serpTitle": "Kecak Dance Ubud | Pura Dalem · Sun & Tue 100K",
+      "description": "Sunday and Tuesday Kecak at Pura Dalem Gede Kutuh Kaja, Jl. Tirta Tawar, Ubud. IDR 100,000 adult or child. English Ramayana. 10-minute walk or shuttle.",
+      "heroAlt": "Kecak chorus with raised hands around a seated dancer in a temple courtyard at night in Ubud"
+    },
+    "bali-bird-park": {
+      "title": "Bali Bird Park",
+      "serpTitle": "Bali Bird Park Ticket | From IDR 585K",
+      "description": "Bali Bird Park day ticket from IDR 585,000. Feeding sessions, free-flight shows, Komodo keeper talk. WhatsApp booking — pickup quoted.",
+      "heroAlt": "Bali Bird Park"
+    },
+    "elephant-mud-fun-at-bali-zoo-park": {
+      "title": "Elephant Mud Fun at Bali Zoo Park",
+      "serpTitle": "Bali Zoo Elephant Mud Fun | From IDR 1.85M",
+      "description": "Bali Zoo elephant mud-fun session from IDR 1,850,000. Welcome drink, lunch, towel, zoo admission. Morning or afternoon. WhatsApp quote.",
+      "heroAlt": "Elephant Mud Fun at Bali Zoo Park"
+    },
+    "bali-safari-and-marine-park": {
+      "title": "Bali Safari and Marine Park",
+      "serpTitle": "Bali Safari Tickets | From IDR 1M",
+      "description": "Bali Safari packages from IDR 1,000,000: Jungle Hopper, Dragon, Leopard, Rhino, elephant-back, Night Safari. Pick a price option. WhatsApp.",
+      "heroAlt": "Bali Safari and Marine Park"
+    },
+    "canyoning": {
+      "title": "Bali Canyoning",
+      "serpTitle": "Bali Canyoning | From IDR 1.85M",
+      "description": "Guided Bali canyoning from IDR 1,850,000. Rappels, jumps, slides. Age 8+. Send age, height, weight, shoe size on WhatsApp.",
+      "heroAlt": "Bali Canyoning"
+    },
+    "night-safari-dinner-under-the-stars-elephant-safari-park-lodge": {
+      "title": "Night Safari & Dinner — Elephant Safari Park Lodge",
+      "serpTitle": "Taro Night Safari Dinner | From IDR 1.66M",
+      "description": "Taro twilight park evening and dinner under the stars from IDR 1,660,000. Elephant ride is extra. WhatsApp family quote.",
+      "heroAlt": "Night Safari & Dinner — Elephant Safari Park Lodge"
+    },
+    "jungle-safari-ride-and-lunch-elephant-safari-park-lodge": {
+      "title": "Jungle Safari Ride and Lunch — Taro",
+      "serpTitle": "Taro Elephant Jungle Ride | From IDR 1.665M",
+      "description": "Taro jungle elephant safari stroll and lunch from IDR 1,665,000. Elephant Safari Park Lodge. Pickup quoted on WhatsApp.",
+      "heroAlt": "Jungle Safari Ride and Lunch — Taro"
+    },
+    "dirt-bike-kintamani-black-lava": {
+      "title": "Dirt Bike — Kintamani Black Lava",
+      "serpTitle": "Kintamani Dirt Bike | From IDR 1.85M · Lunch Incl.",
+      "description": "Guided Kintamani dirt bike on black lava + forest tracks with Bali Mountain Dirt Bike Adventure. KLX 150 1.85M to KTM 3.6M, kids 75cc 1.5M. Lunch + fuel incl.",
+      "heroAlt": "Dirt bike rider kicking up black lava sand on the Kintamani track"
+    },
+    "silver-making-class": {
+      "title": "Silver Making Class",
+      "serpTitle": "Ubud Silver Making Class | From IDR 650K",
+      "description": "3-hour Ubud silver class from IDR 650,000. Five grams of silver included — ring, pendant, or earrings. WhatsApp booking.",
+      "heroAlt": "Torch flame and tweezers soldering silver beads and a ring at an Ubud silver-making class"
+    },
+    "batik-class": {
+      "title": "Batik Class",
+      "serpTitle": "Ubud Batik Class | From IDR 650K",
+      "description": "3-hour batik workshop from IDR 650,000. Original or traditional motif with a teacher. Take the cloth home. WhatsApp booking.",
+      "heroAlt": "Batik Class"
+    },
+    "nusa-penida-day-trip": {
+      "title": "Nusa Penida Day Trip from Sanur",
+      "serpTitle": "Nusa Penida Snorkeling & Day Trip from Sanur",
+      "description": "Nusa Penida day trip from Sanur. Snorkel Manta Point — mantas not guaranteed; the boat team hunts the best spot. GoPro on snorkel days. From IDR 1,100,000.",
+      "heroAlt": "Diamond Beach on Nusa Penida, a pale cove under white cliffs on the east-coast tour"
+    }
+  },
+  "blogs": {
+    "bali-adventure-insurance-why-you-need-it-2026": {
+      "title": "Bali Adventure Insurance 2026: Why You Really Need It for ATV, Rafting & Jeep",
+      "serpTitle": "Bali Adventure Insurance | Why You Need It 2026",
+      "description": "Why Bali adventure insurance matters for ATV, rafting, and jeep days. Operator cover ages 6–65 on Sekar tickets vs your own travel policy. WhatsApp — no payment to inquire."
+    },
+    "how-to-choose-bali-adventure-with-insurance-2026": {
+      "title": "How to Choose a Bali Adventure Tour: Check Insurance Before You Book",
+      "serpTitle": "Choose Bali Adventure with Insurance | Checklist",
+      "description": "How to pick a Bali ATV, rafting, or jeep day that includes insurance. Checklist: ages 6–65, named venue, WhatsApp quote, no fake cheap sticker. Sekar publishes cover in the IDR."
+    },
+    "trusted-bali-tour-operator-nib-insurance-2026": {
+      "title": "Trusted Bali Tour Operator 2026: NIB, Registered Office & Adventure Insurance",
+      "serpTitle": "Trusted Bali Tour Operator | NIB & Insurance",
+      "description": "Why Sekar Bali Activity is a trusted Bali desk: government NIB registration, office matching Google Business Profile, adventure insurance ages 6–65, WhatsApp booking with no payment to inquire."
+    },
+    "best-price-tirta-empul-tour-2026": {
+      "title": "Best Price Tirta Empul Tour 2026",
+      "serpTitle": "Best Price Tirta Empul Tour | 780K",
+      "description": "Published best price Tirta Empul tour: exclusive spiritual melukat IDR 780,000 / person. Ticket, sarong, offering, licensed guide, locker. Pickup from every Bali zone as an extra — calculator included."
+    },
+    "book-atv-ubud-tickets-2026": {
+      "title": "Book ATV Ubud Tickets 2026: Price, Reviews & Adventure",
+      "serpTitle": "Book ATV Ubud Tickets | From 750K",
+      "description": "Book ATV Ubud tickets from IDR 750,000 at All New Bali Adventure. Ride price, reviews label, waterfall honesty, WhatsApp — no deposit."
+    },
+    "harga-atv-ubud-2026": {
+      "title": "Harga ATV Ubud 2026: Single, Tandem & Cara Pesan WhatsApp",
+      "serpTitle": "Harga ATV Ubud 2026 | Dari 750.000",
+      "description": "Berapa harga ATV Ubud 2026? Single IDR 750.000 / 725.000 / 700.000 · tandem 1.100.000 di All New Bali Adventure. Makan siang termasuk. Pesan WhatsApp tanpa deposit."
+    },
+    "harga-atv-ubud-rombongan-2026": {
+      "title": "Harga ATV Ubud Rombongan 2026: 3, 4, 5 Orang & HiAce 8–15",
+      "serpTitle": "Harga ATV Ubud Rombongan 2026 | Dari 700.000",
+      "description": "Harga ATV Ubud untuk rombongan: 700.000/orang untuk 3+ single, paket Premium dari 2.025.000, Land & River HiAce dari 9.540.000. Antar atau self-meet. WhatsApp tanpa deposit."
+    },
+    "all-new-bali-adventure-price-2026": {
+      "title": "All New Bali Adventure Price 2026: Official ATV Ticket from Sekar",
+      "serpTitle": "All New Bali Adventure Price | ATV Adventures from 750K",
+      "description": "ATV adventures Bali price at All New Bali Adventure with Sekar: single IDR 750,000 / 725,000 / 700,000 · tandem 1,100,000. 350cc, lunch, Sedang track. Why other sites list 450K or USD 47."
+    },
+    "ubud-local-market-visit-2026": {
+      "title": "Ubud Local Market Visit (2026): The Morning of the Tumang Cooking Class",
+      "serpTitle": "Ubud Local Market Visit | Cooking 450K",
+      "description": "The morning Tumang class starts at a traditional pasar, then walks a rice field, then cooks 10+ dishes. Included in the IDR 450,000 promo. Free Ubud pickup. Max 8."
+    },
+    "ubud-pasar-spices-cooking-class-2026": {
+      "title": "What You See at the Ubud Pasar Before the Cooking Class",
+      "serpTitle": "Ubud Pasar Spices | Before Cooking Class",
+      "description": "The Tumang morning class walks a traditional market for chili, citrus, banana, ginger, and the spices in Base Genep. Included in IDR 450,000. Then you cook them."
+    },
+    "ubud-market-visit-rice-field-walk-2026": {
+      "title": "Ubud Market Visit and Rice-Field Walk: The Two Stops Before the Kitchen",
+      "serpTitle": "Ubud Market Visit + Rice Field Walk",
+      "description": "Morning Tumang guests walk a pasar, then a rice field, then cook. Both stops are in the IDR 450,000 class. Afternoon guests still get the rice-field walk."
+    },
+    "is-ubud-local-market-visit-worth-it-2026": {
+      "title": "Is the Ubud Local Market Visit Worth It? Morning Class vs Afternoon",
+      "serpTitle": "Is the Ubud Market Visit Worth It? | 450K",
+      "description": "The pasar is worth it when you want to see the ingredients before you cook them. Same IDR 450,000 as the afternoon class, which skips the market."
+    },
+    "ubud-local-market-visit-itinerary-2026": {
+      "title": "Ubud Local Market Visit Itinerary: Pasar, Rice Field, Then the Feast",
+      "serpTitle": "Ubud Market Visit Itinerary | Morning Class",
+      "description": "Morning Tumang itinerary: free Ubud pickup, traditional pasar, rice-field walk, 10+ dishes, then the meal you cooked. About 3–4 hours. IDR 450,000."
+    },
+    "ubud-kecak-dance-kutuh-kaja-2026": {
+      "title": "Ubud Kecak Dance at Pura Dalem Kutuh Kaja (2026): Time, Price, and the Pin",
+      "serpTitle": "Ubud Kecak Dance 2026 | Kutuh Kaja · 100K",
+      "description": "The Ubud Kecak at Pura Dalem Gede Kutuh Kaja runs Sunday and Tuesday, 19:00–20:00, on Jalan Tirta Tawar. IDR 100,000 per person. About a 10-minute walk from central Ubud, or the usual hotel shuttle."
+    },
+    "ubud-kecak-vs-uluwatu-2026": {
+      "title": "Ubud Kecak vs Uluwatu Kecak (2026): Price, Place, and Which Night to Book",
+      "serpTitle": "Ubud Kecak vs Uluwatu 2026 | 100K vs 150K",
+      "description": "Kutuh Kaja Kecak is IDR 100,000 on Sunday and Tuesday at 19:00 in a central Ubud temple. Uluwatu is a daily sunset cliff show at IDR 150,000 adult, plus temple entrance. Different nights."
+    },
+    "is-ubud-kecak-dance-worth-it-2026": {
+      "title": "Is the Ubud Kecak at Kutuh Kaja Worth IDR 100,000? (2026)",
+      "serpTitle": "Is Ubud Kecak Worth It 2026 | 100K Temple Show",
+      "description": "IDR 100,000 buys Sunday or Tuesday night at Pura Dalem Gede Kutuh Kaja: a one-hour Ramayana Kecak with fire, an English explanation, and a temple courtyard about 10 minutes from central Ubud."
+    },
+    "atv-cave-tunnel-bali-2026": {
+      "title": "ATV Cave Tunnel in Bali (2026): Jungle, River, Mud and a Cave Ride Near Ubud",
+      "serpTitle": "ATV Cave Tunnel Bali 2026 | Cave, River & Mud Near Ubud",
+      "description": "Yes, you can ride an ATV through a cave tunnel near Ubud: our Sedang track at All New Bali Adventure runs jungle, mud and river crossings into its own authentic cave tunnel. Single IDR 750,000, tandem IDR 1,100,000, 1.5 hours, lunch and insurance included."
+    },
+    "bali-atv-price-no-hidden-fees-2026": {
+      "title": "Bali ATV Prices Explained (2026): Publish Price vs Street Price — What Should a Ride Cost?",
+      "serpTitle": "Bali ATV Price Explained 2026 | What Should It Cost?",
+      "description": "Why does the same Bali ATV ride show IDR 1,400,000 on one site and 750,000 on another? Publish vs street vs package prices explained — what drives the cost (track, cave, maintenance, group size) and how to compare without getting upsold."
+    },
+    "best-atv-bali-small-groups-2026": {
+      "title": "Best ATV in Bali for Small Groups (2026): No Big Queues, Maintained Bikes, Published Prices",
+      "serpTitle": "Best ATV Bali for Small Groups 2026 | No Big Queues",
+      "description": "Looking for the best ATV in Bali without the 30-rider stop-and-go queue? A small-group checklist — maintained new ATVs, cave/river/mud track variety, flexible starts, one published price — and how our Sedang ride scores against it."
+    },
+    "private-shuttle-vs-grab-bali-activities-2026": {
+      "title": "Private Shuttle vs Grab for ATV, Rafting & Tubing near Ubud (2026)",
+      "serpTitle": "Private Shuttle vs Grab Ubud | ATV, Rafting 2026",
+      "description": "Do you need a Grab to get to ATV, rafting, or tubing near Ubud? No — private shuttle IDR 400,000 from Ubud or IDR 650,000 from the south coast once per booking. The driver waits during the activity, then drives you back. Own driver or Grab is always fine too."
+    },
+    "premium-atv-adventure-bali-2026": {
+      "title": "Premium ATV Adventure near Ubud (2026): Private Car, Cave, Mud and River",
+      "serpTitle": "Premium ATV Adventure Bali 2026 | Private Car · From 2,025,000",
+      "description": "A premium ATV adventure near Ubud is a 1.5-hour jungle, mud, river and cave ride at All New Bali Adventure, plus a private shuttle just for your group. Packages for 3, 4 or 5 guests from IDR 2,025,000 — 10% off booking the same parts separately."
+    },
+    "premium-atv-adventure-itinerary-ubud-2026": {
+      "title": "Premium ATV Adventure Itinerary (2026): Hotel to Cave Track and Home",
+      "serpTitle": "Premium ATV Adventure Itinerary 2026 | Ubud Day Plan",
+      "description": "Hour by hour for a premium ATV adventure near Ubud: private hotel pickup, 1.5-hour cave, mud and river ride, lunch, then home — or Ayung rafting on Land & River. Starts 08:00–14:00. From IDR 2,025,000."
+    },
+    "premium-atv-adventure-worth-it-2026": {
+      "title": "Is a Premium ATV Adventure Worth It? (2026 Price vs Booking Separately)",
+      "serpTitle": "Is a Premium ATV Adventure Worth It? 2026 | 10% Off",
+      "description": "A premium ATV adventure is worth it when your group wants one private car and a mix of singles plus a tandem. 3 guests IDR 2,025,000 vs IDR 2,250,000 booked separately. If everyone wants their own quad, book singles instead."
+    },
+    "atv-rafting-premium-package-2026": {
+      "title": "ATV + Rafting Premium Package (2026): Land & River With a Private Shuttle, 10% Off",
+      "serpTitle": "ATV + Rafting Premium Package Bali 2026 | Private Car",
+      "description": "Land & River: single ATV + Ayung rafting for every guest. Private car for 2–7 (from IDR 2,475,000) or private HiAce for 8–15 (from 9,540,000). 10% off. No tubing."
+    },
+    "atv-premium-package-bali-2026": {
+      "title": "ATV Premium Package Bali (2026): Singles + Tandem + Private Shuttle, 10% Off",
+      "serpTitle": "ATV Premium Package Bali 2026 | From IDR 2,025,000",
+      "description": "The ATV premium package near Ubud: single ATVs, one tandem, and a private shuttle just for your group. 3 guests IDR 2,025,000, 4 guests IDR 2,655,000, 5 guests IDR 3,240,000 — 10% off booking the same parts separately."
+    },
+    "group-atv-package-ubud-2026": {
+      "title": "Group ATV in Ubud (2026): 3–5 Premium, Self-Meet, or HiAce for 8–15",
+      "serpTitle": "Group ATV Package Ubud 2026 | 3–5 or HiAce 8–15",
+      "description": "Book ATV near Ubud for 3–5 with singles + one tandem, or Land & River for 2–15. Private car, self-meet, or HiAce for big groups. Prices from IDR 2,025,000."
+    },
+    "atv-package-private-transfer-bali-2026": {
+      "title": "Bali ATV With a Private Transfer (2026): From Seminyak, Canggu, Kuta or Ubud",
+      "serpTitle": "Bali ATV With Private Transfer 2026 | Seminyak, Canggu",
+      "description": "Want a Bali ATV ride with your own car and driver? The ATV premium package includes a private shuttle just for your group from Seminyak, Canggu, Kuta, Sanur or Ubud. Drive times, what is included, and prices from IDR 2,025,000."
+    },
+    "family-atv-package-ubud-2026": {
+      "title": "Family ATV Package Near Ubud (2026): Tandem for the Kids, Private Shuttle, One Price",
+      "serpTitle": "Family ATV Package Ubud 2026 | Kids Tandem + Private Car",
+      "description": "A family ATV package near Ubud built for parents and kids: singles for the drivers, one tandem so a child rides behind a parent, and a private shuttle just for your family. 3 guests IDR 2,025,000, 4 guests IDR 2,655,000, 5 guests IDR 3,240,000 — 10% off booking separately."
+    },
+    "atv-premium-promo-deal-ubud-2026": {
+      "title": "ATV Promo Near Ubud (2026): The Premium Package Deal — 10% Off ATV or ATV + Rafting, Private Shuttle Included",
+      "serpTitle": "ATV Promo Ubud 2026 | Premium Deal 10% Off + Private Car",
+      "description": "The honest ATV promo near Ubud in 2026: premium packages at 10% off the published bikes + private shuttle — ATV family/group packages from IDR 2,025,000 and ATV + rafting Land & River from IDR 2,475,000. No promo code, no fake countdown, no payment to inquire."
+    },
+    "how-to-book-atv-premium-package-bali-2026": {
+      "title": "How to Book the ATV Premium Package Bali (2026): WhatsApp in 4 Steps",
+      "serpTitle": "How to Book ATV Premium Package Bali | WhatsApp",
+      "description": "Book the ATV premium package Bali in four WhatsApp steps: pick ATV-only or Land & River, send date, ages and hotel pin, confirm pickup, pay on the spot. From IDR 2,025,000. No deposit to inquire."
+    },
+    "atv-premium-package-vs-kuber-premium-2026": {
+      "title": "ATV Premium Package vs Kuber Premium (2026): Two Different “Premium” Tickets",
+      "serpTitle": "ATV Premium Package vs Kuber Premium | Not the Same",
+      "description": "“ATV premium package Bali” often means Kuber’s cave-upgrade ticket. Sekar Bali’s premium package is a group bundle at All New Bali Adventure with a private shuttle from IDR 2,025,000. Same word — different product."
+    },
+    "atv-christmas-new-year-promo-ubud-2026": {
+      "title": "ATV Christmas & New Year Promo Ubud 2026: Same Rates, Morning Starts, Shuttle or Self-Meet",
+      "serpTitle": "ATV Christmas & New Year Promo Ubud 2026 | Same Rates",
+      "description": "Christmas and New Year ATV near Ubud at the same published premium package rates — no holiday surcharge. With shuttle from IDR 2,025,000 or self-meet from 1,665,000. Book early for 24 Dec–2 Jan."
+    },
+    "atv-rafting-group-hiace-ubud-2026": {
+      "title": "ATV + Rafting for Groups of 8–15 near Ubud (2026): Private HiAce Minibus",
+      "serpTitle": "ATV Rafting Group HiAce Ubud 2026 | 8–15 Guests",
+      "description": "Land & River for big groups: every guest gets a single ATV plus Ayung rafting, with a private Toyota HiAce for pickup. 8 guests IDR 9,540,000 · 10 guests 11,610,000 · 12 guests 13,680,000 · 15 guests 16,785,000 — 10% off."
+    },
+    "best-bali-atv-price-for-groups-2026": {
+      "title": "Best Bali ATV Price for Groups 2026: Published Totals for 3, 4, 5, 8–15",
+      "serpTitle": "Best Bali ATV Price for Groups 2026 | From 700K",
+      "description": "Best published Bali ATV price for groups at Sedang: 700K each for 3+ singles, Premium packages from 2,025,000, Land & River HiAce from 9,540,000. Shuttle or self-meet. WhatsApp — no deposit."
+    },
+    "licensed-tour-guide-bali-2026": {
+      "title": "Licensed Tour Guide in Bali (2026): Price, Languages & How to Book a Guide Only",
+      "serpTitle": "Licensed Tour Guide Bali 2026 | Price per Booking",
+      "description": "Book a government-licensed Bali tour guide: guide only English 600K / Japanese 700K / French 750K. Optional JP/FR + driver: 850K in Ubud (outside guide + 550K). Extra hour IDR 150,000."
+    },
+    "japanese-speaking-guide-bali-2026": {
+      "title": "Japanese-Speaking Guide in Bali (2026): Licensed Guide Price & How to Book",
+      "serpTitle": "Japanese Speaking Guide Bali 2026 | From IDR 700K",
+      "description": "Book a government-licensed Japanese-speaking guide: guide only IDR 700,000 for 8 hours, or optional + private driver IDR 850,000 in Ubud (outside 700K + 550K). 日本語の要約あり。"
+    },
+    "french-speaking-guide-bali-2026": {
+      "title": "French-Speaking Guide in Bali (2026): Licensed Guide Price & How to Book",
+      "serpTitle": "French Speaking Guide Bali 2026 | From IDR 750K",
+      "description": "Book a government-licensed French-speaking guide: guide only IDR 750,000 for 8 hours, or optional + private driver IDR 850,000 in Ubud (outside 750K + 550K). Résumé en français."
+    },
+    "is-a-tour-guide-worth-it-bali-2026": {
+      "title": "Is a Tour Guide Worth It in Bali? Real History, Proven Guides & Clear Explanations (2026)",
+      "serpTitle": "Is a Tour Guide Worth It in Bali? Real History",
+      "description": "Yes for culture days — a genuine KTPP-licensed guide explains real Bali history (not tourist myths), with proven temple experience and clear commentary. From IDR 600,000 per booking. When you can skip one."
+    },
+    "bali-temples-with-a-guide-2026": {
+      "title": "Bali Temples With a Guide vs Without: What You Miss (2026)",
+      "serpTitle": "Bali Temples With a Guide vs Without | What You Miss",
+      "description": "Visiting Bali temples alone is easy — understanding them is not. What a licensed guide explains at Tirta Empul, Ubud palace, and village temples: courtyards, offerings, fountain order, odalan ceremonies, and etiquette. Guide from IDR 600,000 per booking."
+    },
+    "first-time-in-bali-local-guide-2026": {
+      "title": "First Time in Bali? How a Local Guide Makes the Trip Easier (2026)",
+      "serpTitle": "First Time in Bali? Why a Local Guide Helps (2026)",
+      "description": "First trip to Bali? A licensed local guide takes the guesswork out of temples, ceremonies, dress codes, and timing — so you spend the day enjoying, not planning. Who benefits most, how to use a guide on a 5–7 day trip, and 2026 prices."
+    },
+    "withlocals-bali-guide-alternative-2026": {
+      "title": "Withlocals Bali Guide Alternative (2026): Licensed Guide Only vs Marketplace Locals",
+      "serpTitle": "Withlocals Bali Alternative | Licensed Guide 2026",
+      "description": "Looking for a Withlocals Bali guide alternative? Sekar Bali Activity books government-licensed guides (KTPP): English 600,000 guide only; Japanese/French 850,000 with private driver in Ubud (outside: guide + 550,000 driver). Honest comparison of marketplace locals vs a licensed guide."
+    },
+    "japanese-guide-bali-price-2026": {
+      "title": "Japanese Guide Bali Price (2026): Licensed Guide Only vs + Driver",
+      "serpTitle": "Japanese Guide Bali Price 2026 | 700K or 850K",
+      "description": "Japanese licensed guide price in Bali 2026: guide only IDR 700,000 for 8 hours, or + private driver IDR 850,000 in Ubud (outside 700K + 550K). Extra hour 150K. 料金表あり。"
+    },
+    "japanese-guide-with-private-driver-bali-2026": {
+      "title": "Japanese Guide with Private Driver in Bali (2026): IDR 850,000 in Ubud",
+      "serpTitle": "Japanese Guide + Driver Bali | IDR 850K Ubud",
+      "description": "Book a licensed Japanese guide with private car and driver: IDR 850,000 in Ubud for 8 hours (outside: 700K guide + 550K driver). Up to 6 guests. Guide-only still available at 700K."
+    },
+    "japanese-licensed-guide-ubud-day-2026": {
+      "title": "Japanese Licensed Guide Ubud Day (2026): Sample Temple & Culture Itinerary",
+      "serpTitle": "Japanese Guide Ubud Day 2026 | Sample Itinerary",
+      "description": "Sample 8-hour Ubud day with a licensed Japanese guide: palace, temples, rice terraces, optional Tirta Empul. Guide only 700K, or + driver 850K in Ubud. 日本語の行程例あり。"
+    },
+    "tirta-empul-with-japanese-guide-2026": {
+      "title": "Tirta Empul with a Japanese Guide (2026): Melukat Explained in Japanese",
+      "serpTitle": "Tirta Empul Japanese Guide 2026 | Melukat",
+      "description": "Visit Tirta Empul melukat with a licensed Japanese guide: fountain order, offerings, and etiquette in Japanese. Guide only from IDR 700,000, or pair with our private melukat package."
+    },
+    "best-atv-bali-ubud-2026": {
+      "title": "Best ATV in Bali & Ubud (2026): How to Choose — What Reddit and Reviews Keep Saying",
+      "serpTitle": "Best ATV Package Bali Ubud 2026 | How to Choose",
+      "description": "Best ATV package in Bali? Match terrain, group size, and shuttle — not a slogan. Sedang ATV from IDR 750,000; group premium packages from 2,025,000. Checklist from Reddit and reviews."
+    },
+    "bali-atv-ride-locations-2026": {
+      "title": "Bali ATV Ride Locations (2026): Ubud, Payangan, Sedang & Tabanan — Which Is Closest to Your Hotel",
+      "serpTitle": "Bali ATV Ride Locations 2026 | Ubud, Sedang, Tabanan",
+      "description": "Where are the ATV tracks in Bali? Payangan and Tegallalang north of Ubud, Sedang south-west of Ubud, and Tabanan on the west coast. Drive times from Ubud, Seminyak, and Canggu, and what each area is known for."
+    },
+    "mount-batur-sunrise-jeep-hot-spring-2026": {
+      "title": "Mount Batur Sunrise Jeep Tour + Natural Hot Spring (2026): Batur vs Toya Devasya, Prices, Timing",
+      "serpTitle": "Mount Batur Jeep + Natural Hot Spring 2026 | Prices",
+      "description": "Add a natural hot spring to the Mount Batur sunrise jeep: Batur hot spring +IDR 150,000 or Toya Devasya +IDR 300,000 per person, ticket included. Totals for 2–4 guests, timing, and what to bring."
+    },
+    "mount-batur-jeep-tour-reviews-2026": {
+      "title": "Mount Batur Jeep Tour Reviews (2026): What Travelers Praise, What Goes Wrong, How to Pick",
+      "serpTitle": "Mount Batur Jeep Tour Reviews 2026 | What to Check",
+      "description": "What do Mount Batur jeep tour reviews actually say? Travelers praise the sunrise, lava field, and driver photos; complaints are late pickups, worn jeeps, rushed driving, and crowds. A checklist to pick a good operator."
+    },
+    "fun-atv-bali-vs-all-new-bali-adventure-2026": {
+      "title": "Fun ATV Bali vs All New Bali Adventure (2026): Two Different Arenas Near Ubud",
+      "serpTitle": "Fun ATV Bali vs All New Bali Adventure | Price & Track",
+      "description": "Fun ATV Bali is a Sukawati brand. All New Bali Adventure in Sedang is where Sekar books jungle mud ATV from IDR 750,000. Side-by-side location, published prices, and when to book which — we do not sell Fun ATV tickets."
+    },
+    "atv-rafting-from-seminyak-canggu-kuta-2026": {
+      "title": "ATV from Canggu or Seminyak 2026: 750K Ride + 650K South Pickup",
+      "serpTitle": "ATV from Canggu/Seminyak | 750K + 650K",
+      "description": "ATV from Canggu or Seminyak: ride from IDR 750,000 + south-coast private shuttle IDR 650,000 once. Totals for 1 rider, tandem, couple. Rafting add-on. WhatsApp."
+    },
+    "bali-atv-rafting-jeep-with-kids-2026": {
+      "title": "Bali ATV, Rafting & Batur Jeep with Kids (2026): Ages, Tandem, Child Prices",
+      "serpTitle": "Bali ATV & Rafting with Kids | Ages, Child Prices",
+      "description": "Can kids do ATV, rafting, or the Mount Batur jeep in Bali? ATV and jeep from 6, rafting typically 7+; insurance covers ages 6–65. Child ATV 700K, child rafting 450K, tandem quads, and a no-hike sit-in jeep."
+    },
+    "mount-batur-jeep-tour-whats-included-2026": {
+      "title": "Mount Batur Jeep Tour: What's Included and the Costs Cheap Listings Leave Out (2026)",
+      "serpTitle": "Mount Batur Jeep Tour: What's Included 2026",
+      "description": "Mount Batur jeep tours advertised from IDR 300,000 often add pickup per car, entrance fees, or breakfast. Checklist of what to ask, and what our private jeep includes: pickup, breakfast, entrance, insurance."
+    },
+    "ubud-2-day-adventure-plan-jeep-atv-rafting-2026": {
+      "title": "2-Day Bali Adventure Plan: Mount Batur Jeep Sunrise + ATV & Ayung Rafting (2026 Prices)",
+      "serpTitle": "2-Day Bali Adventure: Batur Jeep + ATV & Rafting",
+      "description": "Do Mount Batur jeep sunrise, Ubud ATV, and Ayung rafting in two days without burning out. Day-by-day timing, what to pack, and the real total for 2 guests: from IDR 4,000,000 with pickup."
+    },
+    "spend-new-year-in-bali-2027": {
+      "title": "Spend New Year in Bali 2027: Adventure Itinerary & Book Now",
+      "serpTitle": "Spend New Year in Bali 2027 | Book Adventures",
+      "description": "How to spend New Year in Bali 2027: ATV + rafting, Batur jeep, cooking, and Swing Heaven. Same published IDR — no holiday surcharge. Book now on WhatsApp for 30 Dec–2 Jan."
+    },
+    "new-year-bali-adventures-book-now-2027": {
+      "title": "New Year Bali Adventures 2027: Promo Prices & Book Now on WhatsApp",
+      "serpTitle": "New Year Bali Adventures 2027 | Book Now",
+      "description": "New Year Bali adventure promo 2027: ATV from 750K, rafting 450K for 2+, Batur jeep from 750K at 3+. No holiday surcharge. Book now for 30 Dec–2 Jan on WhatsApp."
+    },
+    "bali-october-november-december-2026-deals": {
+      "title": "Bali in October, November & December 2026: Year-End Adventure Deals",
+      "serpTitle": "Bali Oct–Dec 2026 Deals | Rafting, Jeep, Dirt Bike",
+      "description": "Visiting Bali in October, November, December, or for New Year 2027? Rafting 450K for 2+, private Batur jeep 750K at 3+, Kintamani dirt bike from 1.85M. Weather, crowds, and WhatsApp booking."
+    },
+    "bali-rafting-rainy-season-oct-dec-2026": {
+      "title": "Bali Rafting in Rainy Season (October–December 2026): Ayung River at 450K",
+      "serpTitle": "Bali Rafting Oct–Dec 2026 | Rainy Season · 450K",
+      "description": "Is Ayung River rafting good in Bali rainy season? Fuller water, morning slots, IDR 450,000 per person for 2+ with lunch. Weather refunds and New Year booking tips."
+    },
+    "mount-batur-jeep-new-year-sunrise-2026": {
+      "title": "Mount Batur Jeep for Christmas & New Year 2026/27: Sunrise, Sunset & Booking Tips",
+      "serpTitle": "Batur Jeep New Year 2027 | Sunrise · From 750K",
+      "description": "Private Mount Batur jeep over Christmas and New Year: sit-in 2.3M for 2, tracking 750K pp at 3+. Breakfast + island-wide pickup. Why the 31 Dec sunset beats a 2 AM pickup after the party."
+    },
+    "kintamani-dirt-bike-rainy-season-2026": {
+      "title": "Kintamani Dirt Bike in Rainy Season (October–December 2026): Why Wet Lava Rides Better",
+      "serpTitle": "Kintamani Dirt Bike Oct–Dec 2026 | From 1.85M",
+      "description": "Ride the Kintamani black lava in the wet season: less dust, more grip. KLX/CRF 150 from IDR 1,850,000 with lunch + fuel. Hotel shuttle 650K per booking. Holiday booking tips."
+    },
+    "bali-scooter-tour-vs-atv-2026": {
+      "title": "Bali Scooter Tour vs ATV 2026: Road Day or Jungle Mud?",
+      "serpTitle": "Bali Scooter vs ATV | 450K or 750K",
+      "description": "Guided Bali scooter promo from IDR 450,000 vs Sedang ATV from IDR 750,000. Public roads vs jungle mud. WhatsApp booking."
+    },
+    "bali-motorbike-tour-vs-dirt-bike-2026": {
+      "title": "Bali Motorbike Tour vs Dirt Bike 2026: Scooter or Enduro?",
+      "serpTitle": "Motorbike vs Dirt Bike Bali | 450K vs 1.85M+",
+      "description": "Public-road scooter from IDR 450,000 vs Kintamani dirt bike from 1.85M. Different machines. WhatsApp."
+    },
+    "ubud-waterfall-scooter-tour-2026": {
+      "title": "Ubud Waterfall Scooter Tour 2026: Five Falls from IDR 500K",
+      "serpTitle": "Ubud Waterfall Scooter Tour | IDR 500K",
+      "description": "Guided Ubud waterfall scooter day IDR 500,000 per bike — Kanto Lampo, Tibumana, Suwat, Tukad Cepung, Tegenungan. Tickets extra. WhatsApp."
+    },
+    "bali-motorbike-tour-idp-license-2026": {
+      "title": "Bali Motorbike Tour IDP 2026: Ride Yourself or Go Pillion",
+      "serpTitle": "Bali Motorbike Tour IDP | Ride or Pillion",
+      "description": "International Driving Permit recommended if you ride the Bali scooter tour. Pillion if you do not want to drive. Promo from IDR 450,000. WhatsApp."
+    },
+    "east-south-bali-motorbike-tour-2026": {
+      "title": "East & South Bali Motorbike Tour 2026: Besakih or Uluwatu",
+      "serpTitle": "East & South Bali Scooter | 750K–800K",
+      "description": "South Bali scooter IDR 750,000 (Tanah Lot, Uluwatu, GWK, Melasti). East Bali IDR 800,000 (Besakih, Tirta Gangga, Virgin Beach). WhatsApp."
+    },
+    "kintamani-scooter-vs-batur-jeep-2026": {
+      "title": "Kintamani Scooter vs Batur Jeep 2026: Ride or Sit for Sunrise",
+      "serpTitle": "Kintamani Scooter vs Jeep | 650K or 750K",
+      "description": "Kintamani scooter day IDR 650,000 vs private Mount Batur jeep from IDR 750,000 (3+). Public road vs 4×4 crater rim. WhatsApp."
+    },
+    "bali-atv-vs-kuber-cave-2026": {
+      "title": "All New Bali Adventure vs Kuber ATV 2026: Mud Track or Cave?",
+      "serpTitle": "ATV vs Kuber Cave | Sedang Mud 750K",
+      "description": "We ride All New Bali Adventure in Sedang from IDR 750,000 — jungle mud and river crossings, not Kuber’s Payangan cave. Honest 2026 compare."
+    },
+    "which-bali-wheels-2026": {
+      "title": "Which Bali Wheels to Book 2026: Scooter, ATV, UTV, Dirt Bike, Jeep",
+      "serpTitle": "Which Bali Wheels 2026 | Scooter to Jeep",
+      "description": "Chooser for Bali scooter (from 450K), Sedang ATV (750K), UTV (1.2M), Kintamani dirt bike (1.85M), Batur jeep (from 750K). WhatsApp."
+    },
+    "atv-rafting-combo-ubud-2026": {
+      "title": "ATV Single + Rafting Ubud 2026: Flagship Mud Then Ayung",
+      "serpTitle": "ATV + Rafting Ubud From 1.25M | Why Not 850K",
+      "description": "ATV + Ayung rafting from 1.25M at published floors — Sedang ATV + Class II–III, not an unnamed 850K sticker. Couple two singles 2.35M before 10%. WhatsApp."
+    },
+    "atv-tandem-rafting-ubud-2026": {
+      "title": "ATV Tandem + Rafting Ubud 2026: Couple Day From 2.0M",
+      "serpTitle": "ATV Tandem + Rafting Ubud | 2.0M · 10%",
+      "description": "Couple tandem ATV + Ayung rafting: 1.1M bike + two 450K rafting seats = 2.0M before 10% mix (1.8M after). Pickup 400K or self-meet. WhatsApp."
+    },
+    "harga-rafting-ubud-2026": {
+      "title": "Harga Rafting Ubud 2026: Ayung 450K (2+) · Makan Siang Termasuk",
+      "serpTitle": "Harga Rafting Ubud 2026 | 450K untuk 2+",
+      "description": "Berapa harga rafting Ayung Ubud 2026? IDR 500.000 (1) · 450.000 untuk 2+. Makan siang, helm, asuransi termasuk. Antar Ubud 400.000 / selatan 650.000. WhatsApp tanpa deposit."
+    },
+    "rafting-ubud-price-2026": {
+      "title": "Ayung River Rafting Ubud Price 2026: 500K, Lunch, Pickup Extra",
+      "serpTitle": "Ayung Rafting Ubud Price 2026 | 500K · 450K",
+      "description": "Ayung River rafting near Ubud is IDR 500,000, or IDR 450,000 for 2+ (min 2). Lunch, gear, and insurance included. Pickup IDR 400,000 Ubud / 650,000 south — or self-meet."
+    },
+    "wos-river-tubing-price-2026": {
+      "title": "Wos River Tubing Price 2026: 500K, or 450K for 2+",
+      "serpTitle": "Wos River Tubing Price 2026 | 500K · 450K",
+      "description": "Canyon tubing on the Wos River near Ubud is IDR 500,000, or IDR 450,000 for 2+. Life jacket, guide, insurance. Lunch and hotel pickup are not in the ticket."
+    },
+    "bali-atv-vs-utv-buggy-2026": {
+      "title": "Bali ATV vs UTV 2026: Sedang Quad or Pemogan Buggy?",
+      "serpTitle": "ATV vs UTV Bali 2026 | 750K or 1.2M",
+      "description": "Sedang ATV from IDR 750,000 (sit-on quad, 1.5-hr ride) vs Pemogan UTV 1.2M single / 1.5M tandem (sit-in, 1 hr / 7 km). Honest 2026 compare."
+    },
+    "bali-safari-packages-compared-2026": {
+      "title": "Bali Safari Packages Compared 2026: Hopper, Dragon, Leopard, Rhino",
+      "serpTitle": "Bali Safari Packages 2026 | Hopper to Rhino",
+      "description": "Jungle Hopper IDR 1M, Dragon 1.3M, Leopard 1.8M, Rhino 2.3M, elephant-back 1.45M, night 1.3M. Honest 2026 table. WhatsApp booking."
+    },
+    "bali-zoo-vs-bali-safari-vs-taro": {
+      "title": "Bali Zoo vs Bali Safari vs Taro: Which Elephant Park to Book",
+      "serpTitle": "Bali Zoo vs Safari vs Taro | 2026 Prices",
+      "description": "Bali Zoo mud fun IDR 1.85M, Bali Safari packages from 1M, Taro ride+lunch 1.665M. Three venues. Honest 2026 comparison."
+    },
+    "bali-canyoning-vs-tubing-vs-buggies": {
+      "title": "Bali Canyoning vs Canyon Tubing vs UTV Buggy (2026)",
+      "serpTitle": "Canyoning vs Tubing vs UTV | 2026",
+      "description": "Canyoning from IDR 1.85M, Wos tubing 500K, UTV 1.2M single / 1.5M tandem, Sedang ATV from 750K. Four different sports. WhatsApp booking."
+    },
+    "ubud-workshop-classes-2026": {
+      "title": "Ubud Workshop Classes 2026: Batik & Silver",
+      "serpTitle": "Ubud Batik & Silver Classes 2026 | From 650K",
+      "description": "Batik and silver from IDR 650K (3 hours). Pickup quoted. WhatsApp booking."
+    },
+    "kintamani-dirt-bike-vs-batur-jeep": {
+      "title": "Kintamani Dirt Bike vs Mount Batur Jeep: Which Sunrise Sport?",
+      "serpTitle": "Kintamani Dirt Bike vs Batur Jeep | 2026",
+      "description": "Dirt bike from IDR 1.85M on black lava. Private Batur jeep from 750K at 3+ with breakfast and island-wide pickup. Different sports."
+    },
+    "bali-bird-park-from-ubud-2026": {
+      "title": "Bali Bird Park from Ubud 2026: Price, Shows & Pickup",
+      "serpTitle": "Bali Bird Park from Ubud | Shows & Pickup",
+      "description": "Bali Bird Park in Batubulan from IDR 585,000. Feeding sessions and free-flight shows. Pickup quoted. WhatsApp booking."
+    },
+    "bali-6-day-girls-trip-itinerary-2026": {
+      "title": "6-Day Bali Girls Trip Itinerary 2026: Photo Days, Clubs, and What We Book",
+      "serpTitle": "6-Day Bali Girls Trip Itinerary | Driver + Swing",
+      "description": "A 6-lady Bali plan: Seminyak + FINNS, Swing Heaven photo day, Uluwatu, Ubud spa night, Kintamani sunrise, watersports. We book the driver, swing, and jeep — you keep the clubs."
+    },
+    "long-private-driver-day-ubud-2026": {
+      "title": "Long Private Driver Day near Ubud: One Car, Two Activities, Honest IDR",
+      "serpTitle": "Long Private Driver Day Ubud | From 600K",
+      "description": "One 10–14 hour private car from IDR 600,000 plus the activities we actually sell: cycling + cooking, Swing Heaven + cooking, or Griya Beji. Consultation only. No all-in luxury package."
+    },
+    "bali-family-private-itinerary-2026": {
+      "title": "Bali Family Private Itinerary 2026: Slow Days, Jeep, Cooking, Driver",
+      "serpTitle": "Bali Family Private Itinerary | Driver + Jeep",
+      "description": "A private family Bali week: no-hike Batur jeep, Tumang cooking, Pejeng cycling, one swing stop. We book the driver and those SKUs. Restaurants and spa stay yours."
+    },
+    "bali-private-itinerary-what-we-book-vs-you-book": {
+      "title": "Private Bali Itinerary: What We Book vs What You Keep",
+      "serpTitle": "Private Bali Itinerary Split | Driver + Days",
+      "description": "For family, girls, or any private Bali plan we book the driver, Swing Heaven, jeep, cooking, cycling. You keep clubs, spa, Kecak, and restaurants. Honest 2026 split."
+    },
+    "what-to-skip-on-a-6-day-bali-itinerary": {
+      "title": "What to Skip on a 6-Day Private Bali Itinerary (2026)",
+      "serpTitle": "What to Skip on a 6-Day Bali Itinerary",
+      "description": "On a 6-day private Bali week — family or girls trip — skip Nusa Penida, Lovina dolphins, extra temples, mall days, and three Kintamani cafés. Keep one sunrise and slack."
+    },
+    "griya-beji-waterfall-ubud-guide": {
+      "title": "Griya Beji Waterfall near Ubud: Purification, Prices & Pickup 2026",
+      "serpTitle": "Griya Beji Guide 2026 | Hours & Pickup",
+      "description": "Taman Beji Griya Waterfall in Punggul: melukat IDR 300,000, palm reading 1M, mental healing 1.5M. Not Tirta Empul. WhatsApp booking."
+    },
+    "griya-beji-vs-tirta-empul-melukat": {
+      "title": "Griya Beji vs Tirta Empul Melukat: Which Purification to Book",
+      "serpTitle": "Griya Beji vs Tirta Empul | Which Melukat",
+      "description": "Griya Beji waterfall melukat is IDR 300,000 in Punggul. Tirta Empul spiritual melukat is IDR 780,000 with ticket, sarong, offering, licensed guide, and locker (shuttle optional). Honest 2026 comparison."
+    },
+    "palm-reading-bali-griya-beji": {
+      "title": "Palm Reading in Bali at Griya Beji Waterfall: Price & What to Expect",
+      "serpTitle": "Palm Reading Bali | Griya Beji 1M",
+      "description": "Palm reading at Griya Beji Waterfall is IDR 1,000,000. Birth date plus hand lines — book ahead. Punggul, Abiansemal. WhatsApp booking."
+    },
+    "mental-healing-bali-griya-beji": {
+      "title": "Mental Healing in Bali at Griya Beji: Therapy Price 2026",
+      "serpTitle": "Mental Healing Bali | Griya Beji 1.5M",
+      "description": "Mental healing / healing therapy at Griya Beji Waterfall is IDR 1,500,000. Guided relaxation, not a hospital clinic. Book ahead. WhatsApp."
+    },
+    "aloha-ubud-swing-price-2026": {
+      "title": "Aloha Ubud Swing Price 2026: Active Package, Entrance, Dress & Photographer",
+      "serpTitle": "Aloha Ubud Swing Price | 400K Active 2026",
+      "description": "Aloha Ubud Swing Tegallalang 2026 prices: Active Package IDR 450,000 (8 activities + required 50K fee), Entrance 50,000, dress 300,000, photographer 300,000, required shuttle 400,000 Ubud / 650,000 south."
+    },
+    "aloha-ubud-swing-tegallalang-guide-2026": {
+      "title": "Aloha Ubud Swing Tegallalang Guide 2026: Location, Hours & What to Book",
+      "serpTitle": "Aloha Ubud Swing Tegallalang | Guide 2026",
+      "description": "Aloha Ubud Swing on Jl. Raya Tegallalang near Ubud: hours 08:00–17:00, Active Package IDR 450,000, Entrance 50,000, required shuttle 400K/650K. How to get there and what each package includes."
+    },
+    "aloha-ubud-swing-vs-swing-heaven-2026": {
+      "title": "Aloha Ubud Swing vs Swing Heaven 2026: Tegallalang or Bongkasa?",
+      "serpTitle": "Aloha vs Swing Heaven | Which Swing 2026",
+      "description": "Honest comparison: Aloha Ubud Swing (Tegallalang, from IDR 450,000) vs Swing Heaven (Bongkasa, from IDR 530,000). Different parks, different photos — Sekar Bali Activity books both with required shuttle."
+    },
+    "swing-heaven-package-price-2026": {
+      "title": "Swing Heaven Bali Price 2026: Package, Lunch, Dress, Koi Pond & Shuttle",
+      "serpTitle": "Swing Heaven Price 2026 | 530K · Lunch 630K",
+      "description": "Swing Heaven Bali 2026 prices: package IDR 530,000, lunch 630,000, flying dress 300,000, koi pond boat 300,000, required shuttle 400,000 from Ubud or 650,000 from the south coast. All options on one page."
+    },
+    "swing-heaven-photo-spots-bali-2026": {
+      "title": "Swing Heaven Photo Spots 2026: All 14 Swings, Nests & Jungle Beds",
+      "serpTitle": "Swing Heaven Photo Spots | 14 Options 2026",
+      "description": "Every Swing Heaven Bali photo spot in one guide: tandem bench, single and adrenaline swings, egg / heart / bird / onion nests, Stairs 2 Heaven, Titanic, jungle bed, and more — all included from IDR 530,000."
+    },
+    "swing-heaven-bird-nest-bali-2026": {
+      "title": "Swing Heaven Bird Nest Bali 2026: Photo Spot, Dress & Price",
+      "serpTitle": "Swing Heaven Bird Nest | Photo Spot 2026",
+      "description": "The bird nest at Swing Heaven Bali is one of 14 included photo spots — circular nest over jungle and reflecting water. Package from IDR 530,000. Optional flying dress IDR 300,000. How to shoot it."
+    },
+    "swing-heaven-atv-combo-ubud-2026": {
+      "title": "Swing Heaven + ATV Combo near Ubud 2026: Same-District Day",
+      "serpTitle": "Swing Heaven + ATV Combo Ubud | Same Day",
+      "description": "Pair Swing Heaven in Bongkasa with ATV at All New Bali Adventure in Sedang — same Abiansemal district. Swing from IDR 530,000, ATV from IDR 750,000. Shuttle rules for each. One WhatsApp thread."
+    },
+    "swing-heaven-cooking-class-ubud": {
+      "title": "Swing Heaven + Cooking Class in Ubud: Jungle Swing Then Tumang Kitchen",
+      "serpTitle": "Swing Heaven + Cooking Class Ubud | 530K + 450K",
+      "description": "Morning Swing Heaven in Bongkasa from IDR 530,000 (hotel driver included), then afternoon Tumang cooking promo IDR 450,000. Not Happy Swing. One WhatsApp thread."
+    },
+    "swing-heaven-vs-tegallalang-bali-swing": {
+      "title": "Swing Heaven vs Tegallalang Bali Swing: Which Park to Book",
+      "serpTitle": "Swing Heaven vs Tegallalang | Bongkasa Jungle",
+      "description": "Swing Heaven is a Bongkasa jungle park over the Ayung River from IDR 530,000 — not the Tegallalang rice-terrace swing strip. Side-by-side 2026 comparison."
+    },
+    "swing-heaven-bongkasa-location": {
+      "title": "Where Is Swing Heaven Bali? Bongkasa Address & How to Get There",
+      "serpTitle": "Swing Heaven Location | Bongkasa near Ubud",
+      "description": "Swing Heaven is on Jl. Tangga Yuda, Bongkasa (Abiansemal) over the Ayung River — a short drive from Ubud. Hotel driver included and required. Map, hours."
+    },
+    "flying-dress-hire-bali-swing": {
+      "title": "Flying Dress Hire at Swing Heaven Bali: Price & When to Add It",
+      "serpTitle": "Flying Dress Bali Swing | IDR 300K Hire",
+      "description": "Flying dress hire at Swing Heaven is IDR 300,000. Optional flowing photo dress for nests and swings — your phone, not a photographer. WhatsApp size on booking."
+    },
+    "bali-swing-with-lunch-ubud": {
+      "title": "Bali Swing with Lunch near Ubud: Swing Heaven 630K Package",
+      "serpTitle": "Bali Swing with Lunch | Swing Heaven 630K",
+      "description": "Swing Heaven lunch package is IDR 630,000 — IDR 100,000 more than the 530,000 jungle-swing ticket. What lunch adds, duration, and when to skip it."
+    },
+    "what-is-bali-jungle-swing-2026": {
+      "title": "What Is a Bali Jungle Swing? How Swing Heaven Works (2026)",
+      "serpTitle": "What Is a Bali Jungle Swing? | Swing Heaven 2026",
+      "description": "A Bali jungle swing is a harnessed photo park over the rainforest — not a playground. At Swing Heaven Bongkasa: 14 spots, from IDR 530,000, required shuttle, own-phone photos. How the day works."
+    },
+    "why-spend-on-bali-swing-2026": {
+      "title": "Why Spend on a Bali Swing? When IDR 530K Is Actually Worth It",
+      "serpTitle": "Why Spend on Bali Swing? | Worth It 2026",
+      "description": "Why pay for a Bali jungle swing in 2026? Cost breakdown for Swing Heaven (530K–630K + shuttle), what you get vs skip, and when the spend beats a free rice-terrace walk."
+    },
+    "bali-swing-instagram-moments-2026": {
+      "title": "Bali Swing Instagram Moments 2026: Best Shots at Swing Heaven",
+      "serpTitle": "Bali Swing Instagram Moments | Swing Heaven",
+      "description": "Best Instagram and Reels moments at Swing Heaven Bali: bird nest, Stairs 2 Heaven, Titanic, flying dress, adrenaline swing. From IDR 530,000 — shoot order, light, and what not to film."
+    },
+    "bali-swing-couples-honeymoon-photos-2026": {
+      "title": "Bali Swing for Couples & Honeymoon Photos (2026)",
+      "serpTitle": "Bali Swing Couples Photos | Honeymoon 2026",
+      "description": "Swing Heaven for couples and honeymoons: tandem bench, romantic bed, nests with flying dress, Stairs 2 Heaven. From IDR 530,000 each + shuttle. Sample photo circuit and totals."
+    },
+    "ubud-muddy-quad-bike-atv-2026": {
+      "title": "Muddy Quad Bike Ubud 2026: Jungle Mud & River Crossings",
+      "serpTitle": "Muddy Quad Bike Ubud | From 750K",
+      "description": "Muddy quad bike near Ubud at All New Bali Adventure — jungle puddles, river crossings, arena boots. From IDR 750K. Not a cave park. WhatsApp — no deposit."
+    },
+    "good-price-atv-quad-bike-ubud-2026": {
+      "title": "Good Price ATV Quad Bike Ubud 2026: Published 750K–700K",
+      "serpTitle": "Good Price ATV Ubud | 750K · 700K",
+      "description": "Good published ATV price near Ubud: 750K (1), 725K (2), 700K (3+). Lunch, boots, insurance. Not a 235K sticker. WhatsApp — no deposit."
+    },
+    "whats-new-in-bali-ubud-2026": {
+      "title": "What's New in Bali 2026: Ubud Adventures We Can Book",
+      "serpTitle": "What's New in Bali 2026 | Ubud Adventures",
+      "description": "2026 near Ubud: flagship ATV + rafting from 1.25M, ATV from 750K, cooking 450K, jeep no-hike. Honest IDR. WhatsApp — no deposit."
+    },
+    "best-price-atv-rafting-cycling-scooter-ubud-2026": {
+      "title": "Best Price ATV, Rafting, Cycling & Scooter Tour Ubud 2026",
+      "serpTitle": "Best Price ATV Rafting Cycling Scooter | 2026",
+      "description": "Published best rates near Ubud: ATV from 750K, rafting 500K (450K for 2+), cycling promo 550K (was 650K) with free pickup, scooter promo 450K. WhatsApp — no deposit."
+    },
+    "ubud-quad-biking-price-2026": {
+      "title": "Ubud Quad Biking 2026: Price, Reviews, Waterfall & Gorilla Cave",
+      "serpTitle": "Ubud Quad Biking Price | From 750K",
+      "description": "Quad biking Ubud price from IDR 750K with lunch. Not a free ride. Not Gorilla Cave. Pickup 400K or self-meet. Book All New Bali Adventure on WhatsApp."
+    },
+    "things-to-do-near-ubud-2026": {
+      "title": "Things to Do Near Ubud 2026: Prices, Pickup & What to Book",
+      "serpTitle": "Things to Do Near Ubud 2026 | Day Picks",
+      "description": "Every Sekar Bali Activity near Ubud with 2026 IDR prices — cooking, cycling, ATV, rafting, tubing, Swing Heaven, Griya Beji, Batur jeep, UTV, motorbike trip, park tickets, workshops, and private day tours. WhatsApp booking, no deposit."
+    },
+    "bali-motorbike-tour-price-2026": {
+      "title": "Bali Motorbike Tour Price 2026: Promo Rates & Canggu Shuttle",
+      "serpTitle": "Bali Motorbike Tour Price 2026 | Promo 450K",
+      "description": "2026 Bali scooter promo from IDR 450,000 (was 550,000) per bike. East Bali 800,000 (was 900,000). Canggu, Jimbaran, Nusa Dua shuttle IDR 550,000 once per booking. WhatsApp."
+    },
+    "bali-tours-for-japanese-chinese-travelers-2026": {
+      "title": "Bali Tours for Japan, Korea, China & Middle East 2026 (English)",
+      "serpTitle": "Bali Tours in English | Japan to Middle East",
+      "description": "Guests from Japan, Korea, China, and the Middle East book Sekar Bali Activity in English. Prices stay in IDR. WhatsApp — no translated form. Motorbike promo from 450K."
+    },
+    "bali-motorbike-tour-vs-private-driver-2026": {
+      "title": "Bali Motorbike Tour vs Private Driver 2026: Scooter or Car?",
+      "serpTitle": "Bali Motorbike vs Driver | From 450K",
+      "description": "Guided Bali scooter day from IDR 450,000 per bike versus a private Ubud car at IDR 350,000–600,000 per person. Tickets extra on both. WhatsApp booking."
+    },
+    "full-day-ubud-tour-guide-2026": {
+      "title": "Full Day Ubud Tour 2026: Palace, Market & Rice Terraces",
+      "serpTitle": "Full Day Ubud Clock | Palace to Tegalalang",
+      "description": "Private full-day Ubud tour: IDR 600,000 solo, 500,000 each for 2, 350,000 each for 4+. Royal Palace, Art Market, Tegalalang. Licensed guide optional."
+    },
+    "half-day-ubud-tanah-lot-sunset-tour-2026": {
+      "title": "Half Day Ubud & Tanah Lot Sunset Tour 2026",
+      "serpTitle": "Tanah Lot Sunset Clock | From IDR 550K pp",
+      "description": "Private half-day shuttle from Ubud to Tanah Lot sunset: IDR 850,000 solo, 700,000 each for 2, 550,000 each for 4+. Licensed guide optional. Tickets extra."
+    },
+    "luwak-coffee-plantation-umah-kuno-price-2026": {
+      "title": "Umah Kuno Luwak Coffee Price 2026 (Ethical Tasting)",
+      "serpTitle": "Is Umah Kuno Luwak Worth It? 2026 Price",
+      "description": "Umah Kuno Luwak tasting: IDR 850,000 solo, 700,000 each for 2, 550,000 each for 4+ — jungle walk, wood-fire roast, 10-drink flight. Transport not included."
+    },
+    "swing-heaven-bali-ubud-guide": {
+      "title": "Swing Heaven Bali near Ubud: Prices, Spots & Pickup 2026",
+      "serpTitle": "Swing Heaven Guide 2026 | Spots & Pickup",
+      "description": "Swing Heaven Bali in Bongkasa from IDR 530,000 — 14 jungle photo spots, lunch package 630K, dress hire 300K. Required shuttle IDR 400K. Not Tegallalang. WhatsApp booking."
+    },
+    "tandem-atv-ubud-price": {
+      "title": "Tandem ATV Ubud 2026: 1.1M for Two vs Two Singles 1.45M",
+      "serpTitle": "Tandem ATV Ubud 1.1M · Two Singles 1.45M",
+      "description": "Tandem ATV Ubud is IDR 1,100,000 for two on one bike. Two singles are IDR 1,450,000. Save 350K if one guest will not drive. Pickup 400K or self-meet. WhatsApp."
+    },
+    "tirta-empu-melukat-ubud-guide": {
+      "title": "Tirta Empul Spiritual Melukat near Ubud (2026)",
+      "serpTitle": "Tirta Empul Melukat Guide | 780K",
+      "description": "Exclusive spiritual purification at Tirta Empul — Bali’s legendary sacred spring. IDR 780,000 per person with ticket, sarong, offering, licensed guide, and locker. Shuttle optional. Cash or card."
+    },
+    "bali-atv-for-beginners-first-time-guide": {
+      "title": "Bali ATV for Beginners (2026)",
+      "serpTitle": "First-Time ATV Ubud | From 750K",
+      "description": "First-time All New ATV Bali from IDR 750,000 — no experience needed. Lunch in. Pickup 400K or self-meet. WhatsApp — no deposit."
+    },
+    "how-much-does-atv-cost-bali-ubud-2026": {
+      "title": "ATV Price in Bali / Ubud (2026)",
+      "serpTitle": "ATV Adventures Bali Price | From 750K",
+      "description": "ATV adventures Bali price 2026: single from IDR 750,000 · tandem 1.1M at All New Bali Adventure. Lunch and gear in. Pickup 400K or self-meet. Book WhatsApp."
+    },
+    "is-ubud-cycling-tour-worth-it": {
+      "title": "Is an Ubud Cycling Tour Worth It?",
+      "serpTitle": "Is Ubud Cycling Worth It? | Promo 550K",
+      "description": "Ricefield cycling in Pejeng vs Tegallalang crowds — promo IDR 550K (was 650K) with free Ubud pickup and lunch. Honest pros, cons, and who should skip it."
+    },
+    "private-atv-vs-mass-market-ubud": {
+      "title": "Private vs Mass-Market ATV Near Ubud",
+      "serpTitle": "Private vs Mass-Market ATV Near Ubud",
+      "description": "Private / small-group ATV at All New Bali Adventure vs big-bus quads — clear IDR pricing, WhatsApp booking, and a Sedang (Abiansemal) base near Ubud."
+    },
+    "bali-atv-tour-ubud-guide": {
+      "title": "Bali ATV Tour Near Ubud (2026)",
+      "serpTitle": "ATV Ubud Guide | Arena, Trails & Combos",
+      "description": "ATV near Ubud from IDR 750K — trails, lunch, gear, insurance. Optional Wos tubing. WhatsApp booking, no upfront payment."
+    },
+    "atv-river-tubing-wos-river-bali": {
+      "title": "ATV + Tubing Ubud 2026: Gentler Land Then Wos River",
+      "serpTitle": "ATV + Tubing Ubud | From 1.25M",
+      "description": "Book ATV + Wos River tubing near Ubud. From 1.25M at floors. 10% mix at checkout. Pickup 400K or self-meet — not free. WhatsApp."
+    },
+    "how-to-book-bali-adventure-whatsapp": {
+      "title": "Book a Bali Adventure on WhatsApp",
+      "serpTitle": "Book a Bali Adventure on WhatsApp",
+      "description": "What to send on WhatsApp — name, adult/child, hotel, activity, and price — so Sekar Bali Activity can confirm fast."
+    },
+    "history-of-pejeng-bali-ancient-kingdom": {
+      "title": "The History of Pejeng: Bali's Ancient Kingdom Near Ubud",
+      "serpTitle": "The History of Pejeng: Bali's Ancient Kingdom Near Ubud",
+      "description": "Discover the hidden history of Pejeng, once the center of the mighty Pejeng Kingdom. Learn why this small village holds some of Bali's most significant archaeological treasures."
+    },
+    "what-is-the-subak-system-bali": {
+      "title": "What is the Subak System? Understanding Bali's Ancient Irrigation",
+      "serpTitle": "What Is the Subak System? | Pejeng Cycling",
+      "description": "The lush green rice terraces of Bali aren't just beautiful—they are a marvel of ancient engineering and community cooperation known as the Subak system."
+    },
+    "5-essential-balinese-spices": {
+      "title": "5 Balinese Spices for Cooking Class",
+      "serpTitle": "5 Balinese Spices | Tumang Cooking Class",
+      "description": "Turmeric, galangal, lemongrass, candlenut, kencur — the Base Genep spices you pound in Tumang Bali Cooking Class."
+    },
+    "luwak-coffee-ethical-sourcing": {
+      "title": "Ethical Luwak Coffee in Pejeng",
+      "serpTitle": "Ethical Luwak Coffee in Pejeng",
+      "description": "Cage-free vs commercial Luwak in Bali — how Umah Kuno wild-harvests beans in Pejeng and which red flags to avoid."
+    },
+    "ubud-travel-guide-escape-crowds-2026": {
+      "title": "Ubud Travel Guide: How to Escape the Crowds in 2026",
+      "serpTitle": "Ubud Travel Guide: How to Escape the Crowds in 2026",
+      "description": "Ubud is famous worldwide, which means the center is often packed. Here is our local guide on how to experience the real, quiet, and spiritual side of Ubud."
+    },
+    "morning-vs-afternoon-tours-bali": {
+      "title": "Morning vs. Afternoon Tours in Bali: Which is Better?",
+      "serpTitle": "Morning vs. Afternoon Tours in Bali: Which is Better?",
+      "description": "Trying to plan your Bali itinerary? We break down the pros, cons, and weather patterns to help you choose the best time for your activities."
+    },
+    "perfect-one-day-ubud-itinerary": {
+      "title": "The Perfect One-Day Ubud Itinerary: Royal Palace to Tanah Lot Sunset",
+      "serpTitle": "The Perfect One-Day Ubud Itinerary: Royal Palace to Tanah Lot Sunset",
+      "description": "Short on time? Here is exactly how to spend one full day in Ubud, covering the Royal Palace, Art Market, Rice Terraces, and ending with a spectacular sunset at Tanah Lot."
+    },
+    "best-time-to-visit-bali": {
+      "title": "Best Time to Visit Bali for Culture and Weather",
+      "serpTitle": "Best Time to Visit Bali for Culture and Weather",
+      "description": "Trying to plan your Bali itinerary? Here is a breakdown of the best months to visit for perfect weather and cultural festivals."
+    },
+    "bali-temple-dress-code": {
+      "title": "Bali Temple Dress Code Guide",
+      "serpTitle": "Bali Temple Dress Code | Melukat Ready",
+      "description": "Sarong, sash, covered shoulders — what temples require in Bali, plus what we provide on tours. Avoid gate turnaways."
+    },
+    "is-bali-swing-worth-it": {
+      "title": "Is the Bali Swing Worth It? An Honest Review",
+      "serpTitle": "Is the Bali Swing Worth It? An Honest Review",
+      "description": "You have seen the photos all over Instagram, but is the famous Bali Swing actually worth your time and money? Here is an honest local review — including Swing Heaven in Bongkasa from IDR 530,000."
+    },
+    "top-5-traditional-balinese-foods": {
+      "title": "Top 5 Traditional Balinese Foods You Must Try",
+      "serpTitle": "Top 5 Balinese Foods | Cook Them at Tumang",
+      "description": "From slow-roasted chicken to spicy sambal, here are the top 5 authentic Balinese dishes you need to taste during your holiday."
+    },
+    "how-to-get-around-ubud": {
+      "title": "How to Get Around Ubud: Transport Guide 2026",
+      "serpTitle": "How to Get Around Ubud: Transport Guide 2026",
+      "description": "Navigating the narrow, busy streets of Ubud can be challenging. Here is everything you need to know about private drivers, scooters, and ride-sharing apps."
+    },
+    "inside-balinese-cooking-class-pejeng": {
+      "title": "Inside Tumang Bali Cooking Class Near Ubud",
+      "serpTitle": "Inside Tumang Kitchen | Market & 10 Dishes",
+      "description": "Market tour, rice-field walk, Base Genep, and 10+ dishes — what happens in Tumang Bali Cooking Class (promo IDR 450,000 / person; was IDR 506,370)."
+    },
+    "pejeng-rice-terrace-cycling-vs-tegallalang": {
+      "title": "Pejeng vs Tegallalang Cycling",
+      "serpTitle": "Pejeng vs Tegallalang Cycling",
+      "description": "Quiet Pejeng Subak lanes vs busy Tegallalang photo terraces — which Ubud rice-field day fits you. Lunch + free Ubud pickup on our ride."
+    },
+    "what-is-base-genep-balinese-spice-paste-guide": {
+      "title": "What Is Base Genep Spice Paste?",
+      "serpTitle": "What Is Base Genep? | Cook It at Tumang",
+      "description": "Base Genep explained — 15-spice Balinese paste, why hand-pounding matters, and where to cook it in Pejeng."
+    },
+    "bali-airport-transfer-guide-dps-to-ubud": {
+      "title": "DPS to Ubud Transfer Guide",
+      "serpTitle": "DPS to Ubud Transfer Guide",
+      "description": "Private DPS→Ubud transfer from IDR 700,000: 60–90 min, avoid arrival-hall touts. Pre-book with flight tracking — no surge surprises."
+    },
+    "authentic-balinese-village-etiquette-for-travelers": {
+      "title": "Authentic Balinese Village Etiquette: 7 Cultural Rules Every Traveler Should Know",
+      "serpTitle": "Authentic Balinese Village Etiquette: 7 Cultural Rules Every Traveler Should Know",
+      "description": "Navigating village life in Pejeng and Ubud with respect. Learn traditional rules for temple visits, daily offerings (Canang Sari), local homes, and Banjar customs."
+    },
+    "how-to-spot-ethical-luwak-coffee-in-bali": {
+      "title": "Spot Ethical Luwak Coffee in Bali",
+      "serpTitle": "Spot Ethical Luwak Coffee in Bali",
+      "description": "Cage-free vs commercial Luwak farms near Ubud — wild harvest signs, tasting tips at Umah Kuno, and how to book a Pejeng visit."
+    },
+    "ubud-ricefield-cycling-tour-guide-2026": {
+      "title": "Ubud Cycling Tour Guide 2026",
+      "serpTitle": "Ubud Cycling Tour Guide 2026",
+      "description": "Ubud ricefield cycling — promo IDR 550K (was 650K), free hotel pickup, lunch, and the Pejeng village itinerary step by step."
+    },
+    "bali-whitewater-rafting-near-ubud-guide": {
+      "title": "Whitewater Rafting Near Ubud: Rapids, Prices & Booking Guide (2026)",
+      "serpTitle": "Whitewater Rafting Near Ubud: Rapids, Prices & Booking Guide (2026)",
+      "description": "Plan a Bali whitewater rafting day near Ubud — Class II–III rapids, IDR 500,000 per person, safety gear included, and how to combine rafting with ATV or cycling."
+    },
+    "bali-canyon-tubing-guide-ubud": {
+      "title": "Bali Canyon Tubing Near Ubud: Wos River Float, Prices & Tips (2026)",
+      "serpTitle": "Canyon Tubing Ubud | 500K · 450K 2+",
+      "description": "Canyon tubing Bali on the Wos River — IDR 500,000, or IDR 450,000 for 2+. Beginner-friendly. Pickup 400K or self-meet. Book WhatsApp."
+    },
+    "bali-adventure-packages-prices-2026": {
+      "title": "Bali Adventure Prices 2026",
+      "serpTitle": "Bali Activity Prices 2026 | From 450K",
+      "description": "ATV from IDR 750K, rafting and tubing 500K (450K for 2+), ricefield cycling promo 550K (was 650K), private Mount Batur jeep sit-in 2.3M for 2 / 2.85M for 3 / tracking 1.8M for 2 / 750K (3+ tracking), Kintamani Day 1.3M promo, Tirta Empul 780K, Luwak 850K solo / 550K each for 4+, cooking 450K, full-day Ubud 600K solo / 350K each for 4+ — 2026 package prices in one place."
+    },
+    "bali-atv-all-new-bali-adventure-location-guide": {
+      "title": "All New Bali Adventure Location (Sedang Pin)",
+      "serpTitle": "All New Bali Adventure Location | Sedang",
+      "description": "Directions to All New Bali Adventure in Sedang. Book the ATV from 750K on the tour page — this URL is the pin only."
+    },
+    "ubud-hotel-pickup-bali-adventures-explained": {
+      "title": "Ubud Hotel Pickup for Bali Adventures: Free vs Surcharge Explained (2026)",
+      "serpTitle": "Ubud Hotel Pickup for Bali Adventures: Free vs Surcharge Explained (2026)",
+      "description": "Which Sekar Bali Activity tours include pickup? Cycling and Tumang cooking (Ubud). Swing Heaven (driver included). Tirta Empu melukat (private shuttle). Private Mount Batur jeep (island-wide). ATV, rafting, tubing, and Griya Beji add IDR 400,000."
+    },
+    "rafting-vs-tubing-vs-atv-near-ubud": {
+      "title": "Rafting vs Tubing vs ATV Near Ubud",
+      "serpTitle": "Rafting vs Tubing vs ATV Near Ubud",
+      "description": "Compare rafting, Wos tubing, and ATV near Ubud — prices, intensity, duration, and best combos."
+    },
+    "cycling-cooking-class-ubud-full-day-itinerary": {
+      "title": "Cycling + Tumang Cooking Class Day in Ubud",
+      "serpTitle": "Cycling + Cooking Ubud | Promo 550K + 450K",
+      "description": "Pejeng ricefield cycling (promo IDR 550K, was 650K, free Ubud pickup) plus Tumang cooking (promo 450K) — one WhatsApp day. No deposit to inquire."
+    },
+    "ubud-atv-track-types-mud-jungle-vs-cave-tunnel": {
+      "title": "Ubud ATV Tracks Explained: Jungle Mud Trail vs Cave & Tunnel Routes",
+      "serpTitle": "Ubud ATV Tracks | Jungle Mud vs Cave",
+      "description": "Ubud ATV operators run different track styles — jungle mud + river crossings vs cave/tunnel routes. What each feels like, and how to pick the right one."
+    },
+    "mount-batur-sunrise-jeep-tour-price-guide-2026": {
+      "title": "Private Mount Batur Jeep Price Guide (2026)",
+      "serpTitle": "Batur Jeep Price Tiers 2026 | 2 vs 3+ Guests",
+      "description": "Mount Batur private jeep prices near Kintamani for 2026 — 2-guest minimum, pair and group IDR tiers, hot spring add-on, and pickup timing."
+    },
+    "cooking-class-ubud-price-2026-worth-it": {
+      "title": "Cooking Class Ubud Price 2026: Is Tumang Worth It?",
+      "serpTitle": "Is Tumang Cooking Class Worth 450K?",
+      "description": "Tumang Bali Cooking Class is promo IDR 450,000 (was 506,370) with free Ubud pickup, max 8 guests, and 10+ dishes — honest 2026 worth-it verdict."
+    },
+    "vegetarian-vegan-cooking-class-ubud": {
+      "title": "Vegetarian & Vegan Cooking Class in Ubud (Tumang)",
+      "serpTitle": "Vegetarian Cooking Class Ubud | Full Tumang Menu",
+      "description": "Tumang Bali Cooking Class offers a full vegetarian or vegan menu on request — same promo IDR 450,000, max 8, free Ubud pickup. Tell WhatsApp before class."
+    },
+    "morning-vs-afternoon-ubud-cooking-class": {
+      "title": "Morning vs Afternoon Cooking Class in Ubud",
+      "serpTitle": "Morning vs Afternoon Cooking Class in Ubud",
+      "description": "Tumang AM class includes the market tour; afternoon is rice-field walk + kitchen — same promo IDR 450,000 and free Ubud pickup. How to choose."
+    },
+    "mount-batur-sunrise-jeep-tour-guide-2026": {
+      "title": "Private Mount Batur Jeep Guide (2026)",
+      "serpTitle": "Mount Batur Jeep Tour Guide 2026: Times, Route, Tips",
+      "description": "No-hike 4×4 to the Mount Batur crater rim — 6–7 hours, island-wide pickup, IDR tiers, breakfast included. 2026 itinerary from Ubud and south Bali."
+    },
+    "mount-batur-jeep-vs-sunrise-trek": {
+      "title": "Mount Batur Jeep vs Sunrise Trek: Without Hiking vs Summit Hike",
+      "serpTitle": "Batur Jeep vs Trek | Without Hiking · 2.3M for 2",
+      "description": "Mount Batur sunrise without hiking? Private sit-in jeep IDR 2,300,000 for 2 to a crater-rim viewpoint (~1,350m). Tracking 1.8M for 2. Summit trek is a different product — not our jeep."
+    },
+    "mount-batur-jeep-pickup-times-canggu-ubud-2026": {
+      "title": "Mount Batur Jeep Pickup Times from Canggu, Seminyak & Ubud",
+      "serpTitle": "Batur Jeep Pickup Times | Canggu Seminyak Ubud",
+      "description": "Island-wide hotel pickup is included on the Batur sunrise jeep — typical 02:00–03:00. South Bali leaves earliest; Ubud a little later. Breakfast included."
+    },
+    "what-is-lawar-balinese-dish": {
+      "title": "What Is Lawar? Bali’s Ceremonial Salad",
+      "serpTitle": "What Is Lawar? | Tumang Class 450K",
+      "description": "What is lawar? Bali’s chopped coconut-and-spice salad. Cook it at Tumang Bali Cooking Class — promo IDR 450,000, free Ubud pickup. WhatsApp — no deposit."
+    },
+    "how-traditional-balinese-kitchens-work": {
+      "title": "How Traditional Balinese Kitchens Work",
+      "serpTitle": "Traditional Balinese Kitchen | Tumang Class",
+      "description": "A Balinese paon is a south-side family kitchen: stone mortar, wood or gas wok, no hotel demo line. How Tumang’s village class uses that layout."
+    },
+    "pound-spices-by-hand-not-blender": {
+      "title": "Why Pound Spices by Hand (Not a Blender)",
+      "serpTitle": "Pound Spices by Hand | Base Genep Ubud",
+      "description": "Hand-pounding Base Genep crushes oils without heating them. A blender is faster — and often bitter. When Tumang still uses a stone mortar."
+    },
+    "ebike-vs-pedal-ubud-cycling-tour": {
+      "title": "E-Bike vs Pedal Bike: Ubud Cycling Tour",
+      "serpTitle": "E-Bike vs Pedal Cycling Ubud | Pejeng",
+      "description": "Most Ubud listings are fat-tire e-bikes or Kintamani downhill shuttles. Sekar Bali’s Pejeng ride is a standard pedal bike on mostly flat Subak lanes — lunch + free Ubud pickup, promo IDR 550,000 (was 650,000)."
+    },
+    "what-to-wear-ubud-ricefield-cycling": {
+      "title": "What to Wear on an Ubud Ricefield Cycling Tour",
+      "serpTitle": "What to Wear Ubud Cycling | Pejeng Ride",
+      "description": "Closed shoes, breathable clothes, sun protection — Pejeng ricefield cycling is a 2-hour pedal (not e-bike) with lunch and free Ubud pickup, promo IDR 550,000 (was 650,000)."
+    },
+    "ubud-cycling-tour-for-families": {
+      "title": "Ubud Cycling Tour for Families (Pejeng)",
+      "serpTitle": "Family Cycling Tour Ubud | Lunch Included",
+      "description": "Pejeng ricefield cycling suits families comfortable on bikes — 2 hours, pedal bikes, lunch included, free Ubud pickup, insurance ages 6–65. Promo IDR 550,000 (was 650,000)."
+    },
+    "mount-batur-jeep-sunrise-vs-sunset": {
+      "title": "Mount Batur Jeep: Sunrise vs Sunset",
+      "serpTitle": "Batur Jeep Sunrise vs Sunset | Same Price",
+      "description": "Same private 4×4 and crater-rim viewpoint — sunrise is 6–7 hours from a 02:00–03:00 pickup; sunset is 4–5 hours from 14:30–15:30. Same IDR. Breakfast included."
+    },
+    "mount-batur-sit-in-jeep-vs-tracking": {
+      "title": "Sit-In Jeep vs Tracking Jeep on Mount Batur",
+      "serpTitle": "Sit-In vs Tracking Jeep Batur | 2.3M vs 1.8M",
+      "description": "Private sit-in 4×4 stays seated to the crater rim (IDR 2,300,000 for 2). Tracking jeep adds a guided walk (IDR 1,800,000 for 2) — still not the 2-hour summit trek. Breakfast included."
+    },
+    "private-kintamani-day-jeep-itinerary": {
+      "title": "Private Kintamani Day: Jeep, Hot Spring & Coffee",
+      "serpTitle": "Private Kintamani Day | Promo 1.3M",
+      "description": "Private Kintamani Day is promo IDR 1,300,000 (was 1,450,000) — jeep or tracking, hot spring ticket, breakfast, Umah Kuno coffee, rice terrace. Min 2 guests."
+    }
+  },
+  "planners": {
+    "which-bali-activity": {
+      "h1": "Which Bali activity should I book?",
+      "serpTitle": "Which Bali activity calculator",
+      "description": "Free chooser for Ubud-area days. Answers which Bali activity to book from mood, guest count, and hotel area, then shows the 2026 IDR from-price."
+    },
+    "atv-price-calculator": {
+      "h1": "Free ATV Ubud price calculator",
+      "serpTitle": "ATV Ubud price calculator",
+      "description": "Free ATV Ubud price calculator for All New Bali Adventure in Sedang. Single from IDR 750,000, tandem IDR 1,100,000 per bike, pickup IDR 400,000 or self-meet."
+    },
+    "tirta-empul-price-calculator": {
+      "h1": "Free Tirta Empul price calculator",
+      "serpTitle": "Tirta Empul price calculator",
+      "description": "Free Tirta Empul price calculator. Exclusive spiritual melukat IDR 780,000 per person for about 2.5 hours (ticket, sarong, offering, licensed guide, locker — no breakfast). Add optional shuttle from Ubud (IDR 400,000), south coast (IDR 650,000), or self-meet free. North / East quoted on WhatsApp."
+    },
+    "motorbike-tour-price": {
+      "h1": "Free Bali motorbike tour price calculator",
+      "serpTitle": "Bali motorbike tour calculator",
+      "description": "Free Bali motorbike tour price calculator. Promo from IDR 450,000 per scooter. Tickets extra. Pickup at your chosen area. South shuttle IDR 550,000 from Canggu, Jimbaran, or Nusa Dua."
+    },
+    "hotel-pickup-checker": {
+      "h1": "Is hotel pickup included in Ubud?",
+      "serpTitle": "Hotel pickup checker Ubud",
+      "description": "Free hotel pickup checker for Sekar Bali Activity. Cycling and cooking include free Ubud pickup. Swing Heaven includes the hotel driver. The Batur jeep includes island-wide pickup. ATV, rafting, tubing, Griya Beji, and Tirta Empul are IDR 400,000 Ubud / 650,000 south or self-meet."
+    },
+    "batur-jeep-price": {
+      "h1": "Free Mount Batur jeep price calculator",
+      "serpTitle": "Mount Batur jeep calculator",
+      "description": "Free Mount Batur jeep price calculator. Sit-in IDR 2,300,000 for 2 or IDR 2,850,000 for 3, tracking IDR 1,800,000 for 2 or IDR 750,000 per person for 3+. Breakfast included. Optional hot spring +IDR 150,000."
+    },
+    "cooking-class-price": {
+      "h1": "Free Tumang cooking class price calculator",
+      "serpTitle": "Cooking class Ubud calculator",
+      "description": "Free Tumang cooking class price calculator. Shared promo IDR 450,000 per person. Private kitchen IDR 1,000,000 per person. Complimentary Ubud-area hotel pickup on both."
+    }
+  }
+}

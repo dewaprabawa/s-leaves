@@ -120,6 +120,7 @@ function ticketTour(opts: {
   imageAlt?: string
   /** Extra gallery shots after the hero (slug without .jpg under /images/adventures/). */
   galleryExtras?: { slug: string; alt: string }[]
+  heroVideos?: Tour["heroVideos"]
 }): Tour {
   const basePrice = opts.publishedPrice ?? money(opts.sourcePrice)
   const image = hero(opts.imageSlug ?? opts.slug, opts.imageAlt ?? opts.title)
@@ -142,6 +143,7 @@ function ticketTour(opts: {
     seoDescription: opts.seoDescription,
     heroImage: image,
     gallery,
+    heroVideos: opts.heroVideos,
     shortDescription: opts.shortDescription,
     fullDescription: opts.fullDescription,
     highlights: opts.highlights,
@@ -537,6 +539,13 @@ Wet season (December–May) is the usual Kintamani window (traction, less dust).
         "No. The jeep is a private 4×4 to a crater-rim viewpoint. This is a guided dirt bike on lava and forest tracks.",
     },
     pickupFaqAnswer: `Not in the bike price. The hotel shuttle is IDR ${KINTAMANI_DIRT_BIKE_SHUTTLE_IDR.toLocaleString("id-ID")} once per booking, or meet at ${KINTAMANI_DIRT_BIKE_HOST} in Suter, Kintamani. Tick the shuttle when you book and drop your hotel pin.`,
+    heroVideos: [
+      {
+        url: "https://ozlaogfktmmzyjml.public.blob.vercel-storage.com/WhatsApp%20Video%202026-11-17%20at%2007.39.31.mp4",
+        label: "Kintamani black lava dirt bike — guest ride clip",
+        poster: "/images/adventures/dirt-bike-black-lava-drift-wide.jpg",
+      },
+    ],
   }),
   ticketTour({
     slug: "silver-making-class",

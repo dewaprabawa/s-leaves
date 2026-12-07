@@ -41,7 +41,6 @@ import {
   ATV_RAFTING_PREMIUM_SELF_MEET_PACKAGES,
   HIACE_SHUTTLE_IDR,
 } from '@/data/atvPremium'
-import { resolveBaliSafariSlug } from '@/data/parkWorkshopTours'
 import {
   UTV_BUGGY_ADDRESS,
   UTV_BUGGY_SINGLE_IDR,
@@ -1526,7 +1525,7 @@ export const ACTIVITY_GEO_BY_SLUG: Record<string, ActivityGeoCorpus> = {
 }
 
 export function getActivityGeo(slug: string): ActivityGeoCorpus | undefined {
-  return ACTIVITY_GEO_BY_SLUG[resolveBaliSafariSlug(slug)]
+  return ACTIVITY_GEO_BY_SLUG[slug]
 }
 
 export const ALL_ACTIVITY_GEO = Object.values(ACTIVITY_GEO_BY_SLUG)

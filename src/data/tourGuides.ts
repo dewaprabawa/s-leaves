@@ -1,5 +1,3 @@
-import { resolveBaliSafariSlug } from "@/data/parkWorkshopTours"
-
 /**
  * Related blog guides per tour slug — strengthens internal linking / reduces orphans.
  */
@@ -822,7 +820,7 @@ export const TOUR_RELATED_GUIDES: Record<string, TourRelatedGuide[]> = {
     {
       title: 'Motorbike tour price 2026',
       href: '/blog/bali-motorbike-tour-price-2026',
-      blurb: 'Promo table plus the IDR 550K Canggu / Jimbaran / Nusa Dua shuttle.',
+      blurb: 'Promo table plus the IDR 650K Canggu / Jimbaran / Nusa Dua shuttle.',
     },
     {
       title: 'Full day Ubud tour guide 2026',
@@ -964,31 +962,6 @@ export const TOUR_RELATED_GUIDES: Record<string, TourRelatedGuide[]> = {
       blurb: 'From IDR 700,000 per MPV. HiAce airport run quoted.',
     },
   ],
-  'bali-bird-park': [
-    { title: 'Bali Bird Park from Ubud 2026', href: '/blog/bali-bird-park-from-ubud-2026', blurb: 'IDR 585K · Batubulan shows · pickup quoted.' },
-    { title: 'Zoo vs Safari vs Taro', href: '/blog/bali-zoo-vs-bali-safari-vs-taro', blurb: 'Bird Park is a fourth venue — not an elephant park.' },
-    { title: 'Things to do near Ubud 2026', href: '/blog/things-to-do-near-ubud-2026', blurb: 'Family park tickets next to cooking and jeep prices.' },
-  ],
-  'elephant-mud-fun-at-bali-zoo-park': [
-    { title: 'Zoo vs Safari vs Taro', href: '/blog/bali-zoo-vs-bali-safari-vs-taro', blurb: 'Mud fun is Bali Zoo in Singapadu — not Safari.' },
-    { title: 'Bali Safari packages', href: '/blog/bali-safari-packages-compared-2026', blurb: 'If you wanted a safari journey instead.' },
-    { title: 'Taro jungle ride + lunch', href: '/tours/jungle-safari-ride-and-lunch-elephant-safari-park-lodge', blurb: 'Quieter lodge stroll near Ubud.' },
-  ],
-  'bali-safari-and-marine-park': [
-    { title: 'Bali Safari packages compared', href: '/blog/bali-safari-packages-compared-2026', blurb: 'Hopper 1M · Dragon 1.3M · Leopard 1.8M · Rhino 2.3M — pick the option on this page.' },
-    { title: 'Zoo vs Safari vs Taro', href: '/blog/bali-zoo-vs-bali-safari-vs-taro', blurb: 'Three elephant venues, three clocks.' },
-    { title: 'Taro jungle ride + lunch', href: '/tours/jungle-safari-ride-and-lunch-elephant-safari-park-lodge', blurb: 'Quieter lodge stroll near Ubud — not this park.' },
-  ],
-  'jungle-safari-ride-and-lunch-elephant-safari-park-lodge': [
-    { title: 'Zoo vs Safari vs Taro', href: '/blog/bali-zoo-vs-bali-safari-vs-taro', blurb: 'Taro is the Ubud-area lodge, not Gianyar Safari.' },
-    { title: 'Taro night dinner', href: '/tours/night-safari-dinner-under-the-stars-elephant-safari-park-lodge', blurb: 'Same lodge, evening ticket.' },
-    { title: 'Bali Safari tickets', href: '/tours/bali-safari-and-marine-park', blurb: 'Hopper to Rhino plus Night Safari — pick a price option.' },
-  ],
-  'night-safari-dinner-under-the-stars-elephant-safari-park-lodge': [
-    { title: 'Zoo vs Safari vs Taro', href: '/blog/bali-zoo-vs-bali-safari-vs-taro', blurb: 'Taro dinner ≠ Bali Safari Night Safari.' },
-    { title: 'Taro jungle ride + lunch', href: '/tours/jungle-safari-ride-and-lunch-elephant-safari-park-lodge', blurb: 'Daytime ticket at the same lodge.' },
-    { title: 'Bali Safari Night Safari', href: '/tours/bali-safari-and-marine-park', blurb: 'BBQ + night journey — evening option on the Safari page.' },
-  ],
   canyoning: [
     { title: 'Canyoning vs tubing vs buggies', href: '/blog/bali-canyoning-vs-tubing-vs-buggies', blurb: 'Ropes vs sit-on-tube vs sit-in UTV.' },
     { title: 'Wos River canyon tubing', href: '/tours/canyon-tubing', blurb: 'Easy float at IDR 500K — not a gorge descent.' },
@@ -1020,12 +993,12 @@ export const TOUR_RELATED_GUIDES: Record<string, TourRelatedGuide[]> = {
   'bali-motorbike-traveling-trip': [
     { title: 'Motorbike tour calculator', href: '/planners/motorbike-tour-price', blurb: 'Add scooters and the Canggu / Jimbaran / Nusa Dua shuttle in IDR.' },
     { title: 'Best price ATV, rafting, cycling & scooter', href: '/blog/best-price-atv-rafting-cycling-scooter-ubud-2026', blurb: 'Published scooter promo 450K next to ATV, rafting, and cycling.' },
-    { title: 'Motorbike tour price 2026', href: '/blog/bali-motorbike-tour-price-2026', blurb: 'Promo from IDR 450K (was 550K). Canggu / Jimbaran / Nusa Dua shuttle IDR 550K once per booking.' },
+    { title: 'Motorbike tour price 2026', href: '/blog/bali-motorbike-tour-price-2026', blurb: 'Promo from IDR 450K (was 550K). Canggu / Jimbaran / Nusa Dua shuttle IDR 650K once per booking.' },
     { title: 'Japan, Korea, China & Middle East (English)', href: '/blog/bali-tours-for-japanese-chinese-travelers-2026', blurb: 'Same English WhatsApp and IDR prices. Includes Korea and the Middle East (UAE, Saudi, Qatar).' },
     { title: 'Motorbike tour vs private driver', href: '/blog/bali-motorbike-tour-vs-private-driver-2026', blurb: 'Scooter promo from IDR 450K vs private car at 350–600K per person — tickets extra on both.' },
     { title: 'Scooter tour vs ATV', href: '/blog/bali-scooter-tour-vs-atv-2026', blurb: 'Public-road day from 450K versus Sedang mud from 750K.' },
     { title: 'Motorbike vs dirt bike', href: '/blog/bali-motorbike-tour-vs-dirt-bike-2026', blurb: 'Automatic scooter versus the Kintamani enduro from 1.85M.' },
-    { title: 'Ubud waterfall scooter', href: '/blog/ubud-waterfall-scooter-tour-2026', blurb: 'Five falls from IDR 500K — tickets extra.' },
+    { title: 'Ubud waterfall scooter', href: '/blog/ubud-waterfall-scooter-tour-2026', blurb: 'Five falls from IDR 550K — tickets extra.' },
     { title: 'IDP or pillion', href: '/blog/bali-motorbike-tour-idp-license-2026', blurb: 'Ride with an IDP or sit behind a driver.' },
     { title: 'East & South scooter days', href: '/blog/east-south-bali-motorbike-tour-2026', blurb: 'Uluwatu 750K or Besakih 800K per scooter.' },
     { title: 'Kintamani scooter vs jeep', href: '/blog/kintamani-scooter-vs-batur-jeep-2026', blurb: 'Public-road 650K versus private crater-rim 4×4.' },
@@ -1138,14 +1111,6 @@ export const TOUR_HOST_NOTES: Record<
     title: 'From our Punggul purification hosts',
     body: 'Taman Beji Griya Waterfall is a living shrine on Jl. Mawar, Desa Punggul — waterfall melukat, palm reading, and mental healing. It is not Tirta Empul (our exclusive spiritual melukat at IDR 780,000). We confirm the 2026 park board and practitioner availability on WhatsApp. Healing is guided relaxation, not a hospital clinic.',
   },
-  'bali-bird-park': {
-    title: 'From our booking desk',
-    body: 'We book Bali Bird Park in Batubulan the same way we book Swing Heaven — WhatsApp date and guest count, then we confirm the ticket. We do not run the park. Pickup is a quoted driver or self-meet at the gate, never assumed in the from-price.',
-  },
-  'bali-safari-and-marine-park': {
-    title: 'From our booking desk',
-    body: 'Safari package names are easy to mix up. Pick Hopper, Dragon, Leopard, Rhino, elephant-back, or Night on this page — or say the name on WhatsApp — and we will not upsell you a ride you did not ask for. We book the published park ticket; pickup is shuttle or a quoted car.',
-  },
   canyoning: {
     title: 'From our booking desk',
     body: 'Canyoning only works if every guest sends age, height, weight, and shoe size. We will not confirm a line without those numbers. This is a gorge with ropes — not Wos River tubing and not a Penida boat.',
@@ -1156,14 +1121,14 @@ export const TOUR_HOST_NOTES: Record<
   },
   'bali-motorbike-traveling-trip': {
     title: 'From our scooter guides',
-    body: 'Say the destination and whether you ride or go pillion. An International Driving Permit is recommended if you drive. 2026 promo is per 125–160cc automatic scooter — Ubud IDR 450,000 (was 550,000), the waterfall day IDR 500,000, East Bali IDR 800,000 (was 900,000). Temple and waterfall tickets stay on you. We meet at the area you choose. Shuttle from Canggu, Jimbaran, or Nusa Dua is IDR 550,000 once per booking — not the IDR 400,000 ATV pickup surcharge. This is not Sedang ATV and not a dirt-bike enduro.',
+    body: 'Say the destination and whether you ride or go pillion. An International Driving Permit is recommended if you drive. 2026 promo is per 125–160cc automatic scooter — Ubud IDR 450,000 (was 550,000), the waterfall day IDR 550,000, East Bali IDR 800,000 (was 900,000). Temple and waterfall tickets stay on you. We meet at the area you choose. Shuttle from Canggu, Jimbaran, or Nusa Dua is IDR 650,000 once per booking — not the IDR 400,000 ATV pickup surcharge. This is not Sedang ATV and not a dirt-bike enduro.',
   },
 }
 
 export function getTourRelatedGuides(slug: string): TourRelatedGuide[] {
-  return TOUR_RELATED_GUIDES[resolveBaliSafariSlug(slug)] ?? []
+  return TOUR_RELATED_GUIDES[slug] ?? []
 }
 
 export function getTourHostNote(slug: string) {
-  return TOUR_HOST_NOTES[resolveBaliSafariSlug(slug)]
+  return TOUR_HOST_NOTES[slug]
 }

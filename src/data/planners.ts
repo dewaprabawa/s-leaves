@@ -188,9 +188,9 @@ export const PLANNERS: Planner[] = [
     h1: 'Free Bali motorbike tour price calculator',
     job: 'Ubud to East scooter promo plus the Canggu / Jimbaran / Nusa Dua shuttle.',
     description:
-      'Free Bali motorbike tour price calculator. Promo from IDR 450,000 per scooter. Tickets extra. Pickup at your chosen area. South shuttle IDR 550,000 from Canggu, Jimbaran, or Nusa Dua.',
+      'Free Bali motorbike tour price calculator. Promo from IDR 450,000 per scooter. Tickets extra. Pickup at your chosen area. South shuttle IDR 650,000 from Canggu, Jimbaran, or Nusa Dua.',
     definition:
-      'The Bali motorbike tour price calculator is a free IDR estimator for the guided 125–160cc scooter day. Promo rates run from IDR 450,000 (Ubud) to IDR 800,000 (East) per scooter. Attraction tickets and lunch stay on you. Pickup is at the area you choose. A Canggu, Jimbaran, or Nusa Dua shuttle is IDR 550,000 once per booking — not the IDR 400,000 ATV surcharge.',
+      'The Bali motorbike tour price calculator is a free IDR estimator for the guided 125–160cc scooter day. Promo rates run from IDR 450,000 (Ubud) to IDR 800,000 (East) per scooter. Attraction tickets and lunch stay on you. Pickup is at the area you choose. A Canggu, Jimbaran, or Nusa Dua shuttle is IDR 650,000 once per booking — not the IDR 400,000 ATV surcharge.',
     keywords: [
       'Bali motorbike tour price calculator',
       'scooter tour Ubud cost',
@@ -205,7 +205,7 @@ export const PLANNERS: Planner[] = [
     howItWorks: [
       'Pick a destination: Ubud, waterfalls, Kintamani, South, North, or East.',
       'Enter how many scooters — price is per bike, not per person.',
-      'Add the IDR 550,000 shuttle only if we collect you from Canggu, Jimbaran, or Nusa Dua.',
+      'Add the IDR 650,000 shuttle only if we collect you from Canggu, Jimbaran, or Nusa Dua.',
     ],
     qa: [
       {
@@ -384,7 +384,7 @@ export const PICKUP_ACTIVITIES: Array<{
   { id: 'melukat', label: 'Tirta Empul spiritual melukat', href: '/tours/tirta-empu-purification' },
   { id: 'coffee', label: 'Umah Kuno luwak', href: '/tours/luwak-coffee-plantation' },
   { id: 'utv', label: 'UTV at Bali Buggy Adventures', href: '/tours/utv-buggy-bali-adventure' },
-  { id: 'parks', label: 'Park / workshop tickets', href: '/tours/bali-bird-park' },
+  { id: 'parks', label: 'Canyoning and workshop tickets', href: '/tours/canyoning' },
   { id: 'itinerary', label: 'Private itinerary / driver day', href: '/tours/bali-private-itinerary' },
 ]
 

@@ -3,7 +3,7 @@ export const MOTORBIKE_TRIP_SLUG = "bali-motorbike-traveling-trip"
 
 /** Bookable promo rates — do not raise these when showing a compare-at list. */
 export const MOTORBIKE_UBUD_IDR = 450_000
-export const MOTORBIKE_WATERFALL_IDR = 500_000
+export const MOTORBIKE_WATERFALL_IDR = 550_000
 export const MOTORBIKE_KINTAMANI_IDR = 650_000
 export const MOTORBIKE_SOUTH_IDR = 750_000
 export const MOTORBIKE_NORTH_IDR = 750_000
@@ -35,7 +35,7 @@ export const ATV_VS_UTV_ARTICLE_SLUG = "bali-atv-vs-utv-buggy-2026"
 export const WHEELS_CHOOSER_ARTICLE_SLUG = "which-bali-wheels-2026"
 
 /** Flat shuttle upsell — Canggu, Jimbaran, or Nusa Dua only. Not the IDR 400K adventure surcharge. */
-export const MOTORBIKE_SOUTH_SHUTTLE_IDR = 550_000
+export const MOTORBIKE_SOUTH_SHUTTLE_IDR = 650_000
 export const MOTORBIKE_SOUTH_SHUTTLE_AREAS = "Canggu, Jimbaran, and Nusa Dua"
 export const MOTORBIKE_SOUTH_SHUTTLE_BLURB =
   `IDR ${(MOTORBIKE_SOUTH_SHUTTLE_IDR / 1000).toFixed(0)},000 once per booking when we collect you from Canggu, Jimbaran, or Nusa Dua. Not the IDR 400,000 ATV/rafting surcharge. Skip this if your pin is already in the ride area.`

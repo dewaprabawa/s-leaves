@@ -62,7 +62,6 @@ import {
 import { NUSA_PENIDA_TOUR } from "@/data/nusaPenida"
 import {
   PARK_WORKSHOP_TOURS,
-  resolveBaliSafariSlug,
 } from "@/data/parkWorkshopTours"
 import {
   UTV_BUGGY_ADDRESS,
@@ -3793,7 +3792,7 @@ More: [what we book vs you book](/blog/bali-private-itinerary-what-we-book-vs-yo
     basePrice: MOTORBIKE_UBUD_IDR,
     seoTitle: "Bali Motorbike Tour Ubud | Promo 450K",
     seoDescription:
-      "Bali motorbike tour from Ubud. Guided 125–160cc scooter. Promo IDR 450K (was 550K). Tickets extra. Ride or pillion. Canggu shuttle 550K. Book on WhatsApp.",
+      "Bali motorbike tour from Ubud. Guided 125–160cc scooter. Promo IDR 450K (was 550K). Tickets extra. Ride or pillion. Canggu shuttle 650K. Book on WhatsApp.",
     heroImage: {
       url: "/images/adventures/motorbike-tour-hero.jpg",
       alt: "Guest and Balinese guide smiling on a scooter selfie through Bali village streets on the motorbike tour",
@@ -3896,7 +3895,7 @@ Message WhatsApp with your **date, pickup pin, destination, ride or pillion**, a
       "125–160cc automatic motorbikes/scooters",
       "Ubud promo IDR 450K (was 550K) · East promo IDR 800K (was 900K)",
       "Ride yourself (IDP recommended) or pillion",
-      "Pickup at your chosen area · Canggu / Jimbaran / Nusa Dua shuttle IDR 550K",
+      "Pickup at your chosen area · Canggu / Jimbaran / Nusa Dua shuttle IDR 650K",
       "Not Sedang ATV and not a private car day",
     ],
     included: [
@@ -3988,7 +3987,7 @@ Message WhatsApp with your **date, pickup pin, destination, ride or pillion**, a
       {
         id: "faq-moto-jp-cn",
         question: "Can Japanese, Korean, Chinese, or Middle East visitors book this in English?",
-        answer: "Yes. The website, WhatsApp booking, and published prices stay in English and Indonesian rupiah. Guides speak English. You do not need Japanese, Korean, Chinese, or Arabic on the form. Ride yourself with an International Driving Permit, or say pillion. If you stay in Canggu, Jimbaran, or Nusa Dua, the shuttle is IDR 550,000 once per booking. https://www.sekarbaliactivity.com/blog/bali-tours-for-japanese-chinese-travelers-2026",
+        answer: "Yes. The website, WhatsApp booking, and published prices stay in English and Indonesian rupiah. Guides speak English. You do not need Japanese, Korean, Chinese, or Arabic on the form. Ride yourself with an International Driving Permit, or say pillion. If you stay in Canggu, Jimbaran, or Nusa Dua, the shuttle is IDR 650,000 once per booking. https://www.sekarbaliactivity.com/blog/bali-tours-for-japanese-chinese-travelers-2026",
       },
       {
         id: "faq-moto-6",
@@ -4274,8 +4273,7 @@ Cover shoulders and knees. Women who are menstruating are asked not to enter the
 ]
 
 export function getTourBySlug(slug: string): Tour | undefined {
-  const resolved = resolveBaliSafariSlug(slug)
-  return TOURS.find((tour) => tour.slug === resolved)
+  return TOURS.find((tour) => tour.slug === slug)
 }
 
 export function getAllTourSlugs(): string[] {

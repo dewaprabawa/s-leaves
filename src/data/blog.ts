@@ -1844,7 +1844,7 @@ After the track at All New Bali Adventure, many guests add [Wos River tubing](/t
 > - **Private shuttle:** IDR 400,000 from Ubud · IDR 650,000 from the south coast (ATV, rafting, tubing, Griya Beji)
 > - **Swing Heaven:** required shuttle — same zone rates (no self-meet)
 > - **Cycling outside Ubud:** IDR 400,000 surcharge (e.g. Seminyak, Canggu, Kuta)
-> - **Motorbike Canggu / Jimbaran / Nusa Dua shuttle:** IDR 550,000 once per booking
+> - **Motorbike Canggu / Jimbaran / Nusa Dua shuttle:** IDR 650,000 once per booking
 > - **Private shuttle:** your driver waits during the activity and drives you back — no Grab needed. Own driver or Grab is always fine (self-meet free)
 > - **Booking:** Set your hotel pin in the booking popup map
 
@@ -1863,7 +1863,7 @@ After the track at All New Bali Adventure, many guests add [Wos River tubing](/t
 | Canyon Tubing | ❌ No | +IDR 400,000 |
 | Swing Heaven Bali (Bongkasa) | ✅ Yes — driver included (required) | Included in the ticket |
 | Griya Beji Waterfall (Punggul) | ❌ No — self-meet free | +IDR 400,000 |
-| Bali Motorbike Tour | ✅ Chosen-area pickup in the scooter promo | Canggu / Jimbaran / Nusa Dua shuttle **IDR 550,000** once per booking |
+| Bali Motorbike Tour | ✅ Chosen-area pickup in the scooter promo | Canggu / Jimbaran / Nusa Dua shuttle **IDR 650,000** once per booking |
 
 ## Why Cycling Includes Free Pickup
 
@@ -1908,9 +1908,9 @@ ATV rides run at **All New Bali Adventure** arena. Most guests book hotel pickup
 
 ## Motorbike shuttle from Canggu, Jimbaran, or Nusa Dua
 
-The [Bali motorbike tour](/tours/bali-motorbike-traveling-trip) includes pickup at your chosen area in the scooter promo. If we collect you from **Canggu, Jimbaran, or Nusa Dua**, add **IDR 550,000 once per booking**. That is not the IDR 400,000 ATV/rafting surcharge. Skip it if your pin is already in the ride area. Table: [motorbike tour price 2026](/blog/bali-motorbike-tour-price-2026).
+The [Bali motorbike tour](/tours/bali-motorbike-traveling-trip) includes pickup at your chosen area in the scooter promo. If we collect you from **Canggu, Jimbaran, or Nusa Dua**, add **IDR 650,000 once per booking**. That is not the IDR 400,000 ATV/rafting surcharge. Skip it if your pin is already in the ride area. Table: [motorbike tour price 2026](/blog/bali-motorbike-tour-price-2026).
 
-**Book with the right pickup** — [Ubud Ricefield Cycling (free Ubud pickup)](/tours/ubud-ricefield-cycling-tour) · [Tirta Empul melukat (shuttle optional)](/tours/tirta-empu-purification) · [private Mount Batur jeep (pickup included)](/tours/batur-sunrise-jeep-tour) · [ATV at All New Bali Adventure](/tours/bali-atv-adventure) · [Swing Heaven (required shuttle IDR 400K)](/tours/swing-heaven-bali) · [Griya Beji Waterfall (IDR 400K or self-meet)](/tours/griya-beji-waterfall) · [Bali motorbike tour (Canggu / Jimbaran / Nusa Dua shuttle IDR 550K)](/tours/bali-motorbike-traveling-trip).
+**Book with the right pickup** — [Ubud Ricefield Cycling (free Ubud pickup)](/tours/ubud-ricefield-cycling-tour) · [Tirta Empul melukat (shuttle optional)](/tours/tirta-empu-purification) · [private Mount Batur jeep (pickup included)](/tours/batur-sunrise-jeep-tour) · [ATV at All New Bali Adventure](/tours/bali-atv-adventure) · [Swing Heaven (required shuttle IDR 400K)](/tours/swing-heaven-bali) · [Griya Beji Waterfall (IDR 400K or self-meet)](/tours/griya-beji-waterfall) · [Bali motorbike tour (Canggu / Jimbaran / Nusa Dua shuttle IDR 650K)](/tours/bali-motorbike-traveling-trip).
 `
   },
   {

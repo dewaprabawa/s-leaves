@@ -15,8 +15,6 @@
  * locker/shower claims, ATV minimum-age numbers, Happy Swing tickets.
  */
 
-import { resolveBaliSafariSlug } from '@/data/parkWorkshopTours'
-
 export const BRAND_KEYWORD = 'Sekar Bali Activity'
 
 export type ActivityKeywordSlug =
@@ -677,11 +675,7 @@ export const NICHE_KEYWORDS = [
   'Bali girls trip',
   'private Bali itinerary',
   'custom Bali itinerary',
-  'Bali Safari ticket',
-  'Bali Safari package comparison',
   'Bali canyoning',
-  'Bali Bird Park',
-  'Bali Zoo elephant mud fun',
   'Ubud batik class',
   'Ubud silver class',
   'Kintamani dirt bike',
@@ -718,8 +712,6 @@ export const SITE_KEYWORDS: string[] = uniqueKeywords([
   ...KEYWORD_CLUSTERS['batur-sunrise-jeep-tour'].head.slice(0, 3),
   ...ACTIVITY_ORDER.flatMap((slug) => KEYWORD_CLUSTERS[slug].head.slice(0, 2)),
   'Tirta Empul water purification ceremony',
-  'Bali Bird Park',
-  'Bali Safari ticket',
   'Bali canyoning',
   'Ubud batik class',
   ...NICHE_KEYWORDS,
@@ -771,57 +763,6 @@ export const BOOK_PAGE_KEYWORDS: string[] = uniqueKeywords([
 
 /** Park tickets and Ubud workshops we book (imported catalog — +IDR 200K vs source from-price). */
 export const PARK_WORKSHOP_KEYWORD_CLUSTERS: Record<string, KeywordCluster> = {
-  'bali-bird-park': {
-    head: ['Bali Bird Park', 'Bali Bird Park ticket', 'Bali Bird Park Batubulan'],
-    book: [
-      'Bali Bird Park price 2026',
-      'Bali Bird Park from Ubud',
-      'Bali Bird Park with pickup',
-      'family bird park Bali',
-    ],
-    compare: ['Bali Bird Park vs Bali Zoo'],
-  },
-  'elephant-mud-fun-at-bali-zoo-park': {
-    head: ['Bali Zoo elephant mud fun', 'elephant mud fun Bali', 'Bali Zoo ticket'],
-    book: [
-      'Bali Zoo elephant price 2026',
-      'Bali Zoo mud fun Ubud',
-      'Bali Zoo elephant mud fun with lunch',
-    ],
-    compare: ['Bali Zoo vs Bali Safari', 'Bali Zoo vs Taro elephant'],
-  },
-  'bali-safari-and-marine-park': {
-    head: [
-      'Bali Safari ticket',
-      'Bali Safari and Marine Park',
-      'Bali Safari Jungle Hopper',
-      'Bali Safari from Ubud',
-      'Bali Safari night safari',
-      'Bali Safari elephant ride',
-    ],
-    book: [
-      'Bali Safari Jungle Hopper price',
-      'cheapest Bali Safari ticket',
-      'Bali Safari Dragon package price',
-      'Bali Safari with lunch',
-      'Bali Safari Leopard package price',
-      'Bali Safari elephant ride 10 minutes',
-      'Bali Safari Rhino package price',
-      'Bali Safari unlimited safari',
-      'Bali Safari elephant ride price',
-      '30 minute elephant ride Bali Safari',
-      'Bali Safari night package price',
-      'Bali Safari night safari from Ubud',
-    ],
-    compare: [
-      'Jungle Hopper vs Dragon Bali Safari',
-      'Leopard vs Dragon Bali Safari',
-      'Rhino vs Leopard Bali Safari',
-      'Bali Safari night vs day',
-      'Bali Safari night vs Taro dinner',
-      'elephant ride Bali Safari vs Taro',
-    ],
-  },
   canyoning: {
     head: ['Bali canyoning', 'canyoning Ubud', 'Kalimudah canyon Bali'],
     book: [
@@ -830,16 +771,6 @@ export const PARK_WORKSHOP_KEYWORD_CLUSTERS: Record<string, KeywordCluster> = {
       'family canyoning Bali',
     ],
     compare: ['canyoning vs canyon tubing Bali', 'canyoning vs UTV buggy'],
-  },
-  'night-safari-dinner-under-the-stars-elephant-safari-park-lodge': {
-    head: ['Taro night safari dinner', 'Elephant Safari Park Lodge dinner'],
-    book: ['Taro elephant park dinner price', 'Taro night safari from Ubud'],
-    compare: ['Taro night safari vs Bali Safari night'],
-  },
-  'jungle-safari-ride-and-lunch-elephant-safari-park-lodge': {
-    head: ['Taro elephant jungle ride', 'Elephant Safari Park Lodge'],
-    book: ['Taro elephant ride lunch price', 'Taro elephant safari from Ubud'],
-    compare: ['Taro elephant ride vs Bali Safari'],
   },
   'utv-buggy-bali-adventure': {
     head: ['UTV buggy Bali', 'Bali Buggy Adventures', 'UTV ride Bali'],
@@ -868,7 +799,7 @@ export const PARK_WORKSHOP_KEYWORD_CLUSTERS: Record<string, KeywordCluster> = {
 }
 
 export function getKeywordCluster(slug: string): KeywordCluster | undefined {
-  const resolved = resolveBaliSafariSlug(slug)
+  const resolved = slug
   if (resolved in KEYWORD_CLUSTERS) {
     return KEYWORD_CLUSTERS[resolved as ActivityKeywordSlug]
   }
@@ -876,7 +807,7 @@ export function getKeywordCluster(slug: string): KeywordCluster | undefined {
 }
 
 export function getActivityKeywords(slug: string): string[] | undefined {
-  const resolved = resolveBaliSafariSlug(slug)
+  const resolved = slug
   if (resolved in ACTIVITY_KEYWORDS) {
     return ACTIVITY_KEYWORDS[resolved as ActivityKeywordSlug]
   }
@@ -1048,12 +979,9 @@ const BLOG_TO_ACTIVITY: Record<string, ActivityKeywordSlug | ActivityKeywordSlug
   'bali-private-itinerary-what-we-book-vs-you-book': 'bali-private-itinerary',
   'what-to-skip-on-a-6-day-bali-itinerary': 'bali-private-itinerary',
   'long-private-driver-day-ubud-2026': 'bali-private-itinerary',
-  'bali-safari-packages-compared-2026': 'site',
-  'bali-zoo-vs-bali-safari-vs-taro': 'site',
   'bali-canyoning-vs-tubing-vs-buggies': ['canyon-tubing', 'bali-atv-adventure'],
   'ubud-workshop-classes-2026': 'site',
   'kintamani-dirt-bike-vs-batur-jeep': 'batur-sunrise-jeep-tour',
-  'bali-bird-park-from-ubud-2026': 'site',
   'swing-heaven-bali-ubud-guide': 'swing-heaven-bali',
   'swing-heaven-package-price-2026': 'swing-heaven-bali',
   'swing-heaven-photo-spots-bali-2026': 'swing-heaven-bali',
@@ -1527,14 +1455,6 @@ const BLOG_EXTRA_KEYWORDS: Record<string, string[]> = {
     'long private driver day Ubud',
     'long day Bali private driver',
   ],
-  'bali-safari-packages-compared-2026': [
-    'Bali Safari package comparison',
-    'Jungle Hopper vs Dragon vs Leopard vs Rhino',
-  ],
-  'bali-zoo-vs-bali-safari-vs-taro': [
-    'Bali Zoo vs Bali Safari',
-    'Taro elephant park vs Bali Safari',
-  ],
   'bali-canyoning-vs-tubing-vs-buggies': [
     'canyoning vs canyon tubing Bali',
     'UTV vs ATV Ubud',
@@ -1631,10 +1551,6 @@ const BLOG_EXTRA_KEYWORDS: Record<string, string[]> = {
     'Bali dirt bike December',
     'Kintamani dirt bike price',
     'Bali Mountain Dirt Bike Adventure',
-  ],
-  'bali-bird-park-from-ubud-2026': [
-    'Bali Bird Park price 2026',
-    'Bali Bird Park from Ubud',
   ],
   'bali-tours-for-japanese-chinese-travelers-2026': [
     'Bali tour for Japanese travelers',

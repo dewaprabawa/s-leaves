@@ -232,7 +232,7 @@ export function MotorbikePriceCalculator() {
           onChange={(event) => setSouthShuttle(event.target.checked)}
           className="h-4 w-4 accent-brand-green"
         />
-        Collect us from Canggu, Jimbaran, or Nusa Dua (IDR 550,000 once)
+        Collect us from Canggu, Jimbaran, or Nusa Dua (IDR 650,000 once)
       </label>
       {quote.ok ? <QuoteResult quote={quote} pagePath="/planners/motorbike-tour-price" /> : <ErrorBox message={quote.error} />}
     </div>

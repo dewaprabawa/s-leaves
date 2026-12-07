@@ -142,9 +142,6 @@ const ARTICLE_TO_ACTIVITY: Record<string, string> = {
   'bali-private-itinerary-what-we-book-vs-you-book': 'bali-private-itinerary',
   'what-to-skip-on-a-6-day-bali-itinerary': 'bali-private-itinerary',
   'long-private-driver-day-ubud-2026': 'bali-private-itinerary',
-  'bali-safari-packages-compared-2026': 'bali-safari-and-marine-park',
-  'bali-zoo-vs-bali-safari-vs-taro': 'elephant-mud-fun-at-bali-zoo-park',
-  'bali-bird-park-from-ubud-2026': 'bali-bird-park',
   'bali-canyoning-vs-tubing-vs-buggies': 'canyoning',
   'ubud-workshop-classes-2026': 'batik-class',
   'kintamani-dirt-bike-vs-batur-jeep': 'dirt-bike-kintamani-black-lava',
@@ -158,7 +155,7 @@ const ARTICLE_TO_ACTIVITY: Record<string, string> = {
 
 const HUB_SNIPPET: ArticleGeoSnippet = {
   tldr:
-    'Sekar Bali Activity publishes 2026 Ubud-area IDR on every money page: Tumang cooking promo IDR 450,000 with free Ubud pickup, Pejeng cycling promo IDR 550,000 (was 650,000), ATV from IDR 750,000, rafting and tubing IDR 500,000 (IDR 450,000 for 2+), Swing Heaven from IDR 530,000, private Batur jeep from IDR 750,000 (3+), plus park tickets we book (Bird Park from IDR 585,000, Safari from IDR 1,000,000, canyoning from IDR 1,850,000, batik and silver classes from IDR 650,000). WhatsApp booking — no deposit to inquire.',
+    'Sekar Bali Activity publishes 2026 Ubud-area IDR on every money page: Tumang cooking promo IDR 450,000 with free Ubud pickup, Pejeng cycling promo IDR 550,000 (was 650,000), ATV from IDR 750,000, rafting and tubing IDR 500,000 (IDR 450,000 for 2+), Swing Heaven from IDR 530,000, private Batur jeep from IDR 750,000 (3+), plus tickets we book (canyoning from IDR 1,850,000, batik and silver classes from IDR 650,000). WhatsApp booking — no deposit to inquire.',
   updated: ACTIVITY_GEO_UPDATED,
   bookHref: '/book',
   bookLabel: 'Book an activity',

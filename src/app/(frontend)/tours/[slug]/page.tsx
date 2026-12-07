@@ -1435,6 +1435,11 @@ export default async function TourPage({ params }: Props) {
                       Promo
                     </span>
                   ) : null}
+                  {isAtvTour(tour) || isRaftingTour(tour) || tour.slug === "atv-rafting-combo" ? (
+                    <span className="inline-flex rounded-full bg-accent-gold px-3 py-1 text-xs font-bold uppercase tracking-wider text-white">
+                      {tour.slug === "atv-rafting-combo" ? "Lunch on both tickets" : "Lunch included"}
+                    </span>
+                  ) : null}
                   <span className="inline-flex rounded-full bg-brand-green/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-brand-green">
                     {getTourCategoryLabel(tour.category)}
                   </span>

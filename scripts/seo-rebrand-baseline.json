@@ -159,7 +159,6 @@
     "/blog/bali-atv-tour-ubud-guide",
     "/blog/bali-atv-vs-kuber-cave-2026",
     "/blog/bali-atv-vs-utv-buggy-2026",
-    "/blog/bali-bird-park-from-ubud-2026",
     "/blog/bali-canyon-tubing-guide-ubud",
     "/blog/bali-canyoning-vs-tubing-vs-buggies",
     "/blog/bali-family-private-itinerary-2026",
@@ -170,7 +169,6 @@
     "/blog/bali-october-november-december-2026-deals",
     "/blog/bali-private-itinerary-what-we-book-vs-you-book",
     "/blog/bali-rafting-rainy-season-oct-dec-2026",
-    "/blog/bali-safari-packages-compared-2026",
     "/blog/bali-scooter-tour-vs-atv-2026",
     "/blog/bali-swing-couples-honeymoon-photos-2026",
     "/blog/bali-swing-instagram-moments-2026",
@@ -179,7 +177,6 @@
     "/blog/bali-temples-with-a-guide-2026",
     "/blog/bali-tours-for-japanese-chinese-travelers-2026",
     "/blog/bali-whitewater-rafting-near-ubud-guide",
-    "/blog/bali-zoo-vs-bali-safari-vs-taro",
     "/blog/best-atv-bali-small-groups-2026",
     "/blog/best-atv-bali-ubud-2026",
     "/blog/best-bali-atv-price-for-groups-2026",
@@ -318,25 +315,20 @@
     "/tours/atv-premium-package-bali",
     "/tours/atv-rafting-combo",
     "/tours/bali-atv-adventure",
-    "/tours/bali-bird-park",
     "/tours/bali-motorbike-traveling-trip",
     "/tours/bali-private-itinerary",
-    "/tours/bali-safari-and-marine-park",
     "/tours/balinese-cooking-class",
     "/tours/batik-class",
     "/tours/batur-sunrise-jeep-tour",
     "/tours/canyon-tubing",
     "/tours/canyoning",
     "/tours/dirt-bike-kintamani-black-lava",
-    "/tours/elephant-mud-fun-at-bali-zoo-park",
     "/tours/full-day-ubud-tour",
     "/tours/griya-beji-waterfall",
     "/tours/group-tirta-empul-purification",
     "/tours/half-day-ubud-tanah-lot-tour",
-    "/tours/jungle-safari-ride-and-lunch-elephant-safari-park-lodge",
     "/tours/licensed-tour-guide-bali",
     "/tours/luwak-coffee-plantation",
-    "/tours/night-safari-dinner-under-the-stars-elephant-safari-park-lodge",
     "/tours/nusa-penida-day-trip",
     "/tours/silver-making-class",
     "/tours/swing-heaven-bali",
@@ -427,10 +419,6 @@
     {
       "name": "Private Bali Itinerary",
       "url": "https://www.sekarbaliactivity.com/tours/bali-private-itinerary"
-    },
-    {
-      "name": "Bali Bird Park",
-      "url": "https://www.sekarbaliactivity.com/tours/bali-bird-park"
     },
     {
       "name": "Bali Canyoning",
@@ -905,14 +893,6 @@
         "href": "/blog/long-private-driver-day-ubud-2026"
       },
       {
-        "label": "Bali Bird Park",
-        "href": "/tours/bali-bird-park"
-      },
-      {
-        "label": "Bali Safari tickets",
-        "href": "/tours/bali-safari-and-marine-park"
-      },
-      {
         "label": "Bali Canyoning",
         "href": "/tours/canyoning"
       },
@@ -1017,14 +997,6 @@
         "href": "/tours/silver-making-class"
       },
       {
-        "label": "Bali Safari packages compared",
-        "href": "/blog/bali-safari-packages-compared-2026"
-      },
-      {
-        "label": "Zoo vs Safari vs Taro",
-        "href": "/blog/bali-zoo-vs-bali-safari-vs-taro"
-      },
-      {
         "label": "Canyoning vs tubing vs buggies",
         "href": "/blog/bali-canyoning-vs-tubing-vs-buggies"
       },
@@ -1035,10 +1007,6 @@
       {
         "label": "Dirt bike vs Batur jeep",
         "href": "/blog/kintamani-dirt-bike-vs-batur-jeep"
-      },
-      {
-        "label": "Bali Bird Park from Ubud",
-        "href": "/blog/bali-bird-park-from-ubud-2026"
       },
       {
         "label": "Family private itinerary",
@@ -1362,7 +1330,7 @@
     "bali-motorbike-traveling-trip": {
       "title": "Bali Motorbike Tour — Scooter Day from Ubud",
       "serpTitle": "Bali Motorbike Tour Ubud | Promo 450K",
-      "description": "Bali motorbike tour from Ubud. Guided 125–160cc scooter. Promo IDR 450K (was 550K). Tickets extra. Ride or pillion. Canggu shuttle 550K. Book on WhatsApp.",
+      "description": "Bali motorbike tour from Ubud. Guided 125–160cc scooter. Promo IDR 450K (was 550K). Tickets extra. Ride or pillion. Canggu shuttle 650K. Book on WhatsApp.",
       "heroAlt": "Guest and Balinese guide smiling on a scooter selfie through Bali village streets on the motorbike tour"
     },
     "utv-buggy-bali-adventure": {
@@ -1377,41 +1345,11 @@
       "description": "Sunday and Tuesday Kecak at Pura Dalem Gede Kutuh Kaja, Jl. Tirta Tawar, Ubud. IDR 100,000 adult or child. English Ramayana. 10-minute walk or shuttle.",
       "heroAlt": "Kecak chorus with raised hands around a seated dancer in a temple courtyard at night in Ubud"
     },
-    "bali-bird-park": {
-      "title": "Bali Bird Park",
-      "serpTitle": "Bali Bird Park Ticket | From IDR 585K",
-      "description": "Bali Bird Park day ticket from IDR 585,000. Feeding sessions, free-flight shows, Komodo keeper talk. WhatsApp booking — pickup quoted.",
-      "heroAlt": "Bali Bird Park"
-    },
-    "elephant-mud-fun-at-bali-zoo-park": {
-      "title": "Elephant Mud Fun at Bali Zoo Park",
-      "serpTitle": "Bali Zoo Elephant Mud Fun | From IDR 1.85M",
-      "description": "Bali Zoo elephant mud-fun session from IDR 1,850,000. Welcome drink, lunch, towel, zoo admission. Morning or afternoon. WhatsApp quote.",
-      "heroAlt": "Elephant Mud Fun at Bali Zoo Park"
-    },
-    "bali-safari-and-marine-park": {
-      "title": "Bali Safari and Marine Park",
-      "serpTitle": "Bali Safari Tickets | From IDR 1M",
-      "description": "Bali Safari packages from IDR 1,000,000: Jungle Hopper, Dragon, Leopard, Rhino, elephant-back, Night Safari. Pick a price option. WhatsApp.",
-      "heroAlt": "Bali Safari and Marine Park"
-    },
     "canyoning": {
       "title": "Bali Canyoning",
       "serpTitle": "Bali Canyoning | From IDR 1.85M",
       "description": "Guided Bali canyoning from IDR 1,850,000. Rappels, jumps, slides. Age 8+. Send age, height, weight, shoe size on WhatsApp.",
       "heroAlt": "Bali Canyoning"
-    },
-    "night-safari-dinner-under-the-stars-elephant-safari-park-lodge": {
-      "title": "Night Safari & Dinner — Elephant Safari Park Lodge",
-      "serpTitle": "Taro Night Safari Dinner | From IDR 1.66M",
-      "description": "Taro twilight park evening and dinner under the stars from IDR 1,660,000. Elephant ride is extra. WhatsApp family quote.",
-      "heroAlt": "Night Safari & Dinner — Elephant Safari Park Lodge"
-    },
-    "jungle-safari-ride-and-lunch-elephant-safari-park-lodge": {
-      "title": "Jungle Safari Ride and Lunch — Taro",
-      "serpTitle": "Taro Elephant Jungle Ride | From IDR 1.665M",
-      "description": "Taro jungle elephant safari stroll and lunch from IDR 1,665,000. Elephant Safari Park Lodge. Pickup quoted on WhatsApp.",
-      "heroAlt": "Jungle Safari Ride and Lunch — Taro"
     },
     "dirt-bike-kintamani-black-lava": {
       "title": "Dirt Bike — Kintamani Black Lava",
@@ -1750,9 +1688,9 @@
       "description": "Public-road scooter from IDR 450,000 vs Kintamani dirt bike from 1.85M. Different machines. WhatsApp."
     },
     "ubud-waterfall-scooter-tour-2026": {
-      "title": "Ubud Waterfall Scooter Tour 2026: Five Falls from IDR 500K",
-      "serpTitle": "Ubud Waterfall Scooter Tour | IDR 500K",
-      "description": "Guided Ubud waterfall scooter day IDR 500,000 per bike — Kanto Lampo, Tibumana, Suwat, Tukad Cepung, Tegenungan. Tickets extra. WhatsApp."
+      "title": "Ubud Waterfall Scooter Tour 2026: Five Falls from IDR 550K",
+      "serpTitle": "Ubud Waterfall Scooter Tour | IDR 550K",
+      "description": "Guided Ubud waterfall scooter day IDR 550,000 per bike — Kanto Lampo, Tibumana, Suwat, Tukad Cepung, Tegenungan. Tickets extra. WhatsApp."
     },
     "bali-motorbike-tour-idp-license-2026": {
       "title": "Bali Motorbike Tour IDP 2026: Ride Yourself or Go Pillion",
@@ -1809,16 +1747,6 @@
       "serpTitle": "ATV vs UTV Bali 2026 | 750K or 1.2M",
       "description": "Sedang ATV from IDR 750,000 (sit-on quad, 1.5-hr ride) vs Pemogan UTV 1.2M single / 1.5M tandem (sit-in, 1 hr / 7 km). Honest 2026 compare."
     },
-    "bali-safari-packages-compared-2026": {
-      "title": "Bali Safari Packages Compared 2026: Hopper, Dragon, Leopard, Rhino",
-      "serpTitle": "Bali Safari Packages 2026 | Hopper to Rhino",
-      "description": "Jungle Hopper IDR 1M, Dragon 1.3M, Leopard 1.8M, Rhino 2.3M, elephant-back 1.45M, night 1.3M. Honest 2026 table. WhatsApp booking."
-    },
-    "bali-zoo-vs-bali-safari-vs-taro": {
-      "title": "Bali Zoo vs Bali Safari vs Taro: Which Elephant Park to Book",
-      "serpTitle": "Bali Zoo vs Safari vs Taro | 2026 Prices",
-      "description": "Bali Zoo mud fun IDR 1.85M, Bali Safari packages from 1M, Taro ride+lunch 1.665M. Three venues. Honest 2026 comparison."
-    },
     "bali-canyoning-vs-tubing-vs-buggies": {
       "title": "Bali Canyoning vs Canyon Tubing vs UTV Buggy (2026)",
       "serpTitle": "Canyoning vs Tubing vs UTV | 2026",
@@ -1833,11 +1761,6 @@
       "title": "Kintamani Dirt Bike vs Mount Batur Jeep: Which Sunrise Sport?",
       "serpTitle": "Kintamani Dirt Bike vs Batur Jeep | 2026",
       "description": "Dirt bike from IDR 1.85M on black lava. Private Batur jeep from 750K at 3+ with breakfast and island-wide pickup. Different sports."
-    },
-    "bali-bird-park-from-ubud-2026": {
-      "title": "Bali Bird Park from Ubud 2026: Price, Shows & Pickup",
-      "serpTitle": "Bali Bird Park from Ubud | Shows & Pickup",
-      "description": "Bali Bird Park in Batubulan from IDR 585,000. Feeding sessions and free-flight shows. Pickup quoted. WhatsApp booking."
     },
     "bali-6-day-girls-trip-itinerary-2026": {
       "title": "6-Day Bali Girls Trip Itinerary 2026: Photo Days, Clubs, and What We Book",
@@ -1997,7 +1920,7 @@
     "bali-motorbike-tour-price-2026": {
       "title": "Bali Motorbike Tour Price 2026: Promo Rates & Canggu Shuttle",
       "serpTitle": "Bali Motorbike Tour Price 2026 | Promo 450K",
-      "description": "2026 Bali scooter promo from IDR 450,000 (was 550,000) per bike. East Bali 800,000 (was 900,000). Canggu, Jimbaran, Nusa Dua shuttle IDR 550,000 once per booking. WhatsApp."
+      "description": "2026 Bali scooter promo from IDR 450,000 (was 550,000) per bike. East Bali 800,000 (was 900,000). Canggu, Jimbaran, Nusa Dua shuttle IDR 650,000 once per booking. WhatsApp."
     },
     "bali-tours-for-japanese-chinese-travelers-2026": {
       "title": "Bali Tours for Japan, Korea, China & Middle East 2026 (English)",
@@ -2309,7 +2232,7 @@
     "motorbike-tour-price": {
       "h1": "Free Bali motorbike tour price calculator",
       "serpTitle": "Bali motorbike tour calculator",
-      "description": "Free Bali motorbike tour price calculator. Promo from IDR 450,000 per scooter. Tickets extra. Pickup at your chosen area. South shuttle IDR 550,000 from Canggu, Jimbaran, or Nusa Dua."
+      "description": "Free Bali motorbike tour price calculator. Promo from IDR 450,000 per scooter. Tickets extra. Pickup at your chosen area. South shuttle IDR 650,000 from Canggu, Jimbaran, or Nusa Dua."
     },
     "hotel-pickup-checker": {
       "h1": "Is hotel pickup included in Ubud?",

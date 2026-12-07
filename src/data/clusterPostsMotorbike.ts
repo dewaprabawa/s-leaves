@@ -16,7 +16,7 @@ export const MOTORBIKE_CLUSTER_POSTS = [
 > **Key Takeaways**
 > - Scooter: **IDR 450,000–800,000** / bike · 8–10 hours · temples, waterfalls, coasts
 > - ATV: **from IDR 750,000** / rider · 1.5-hour ride · mud, river crossings, lunch
-> - Scooter pickup is at the **area you choose** · Canggu / Jimbaran / Nusa Dua shuttle **IDR 550,000**
+> - Scooter pickup is at the **area you choose** · Canggu / Jimbaran / Nusa Dua shuttle **IDR 650,000**
 > - ATV pickup is **IDR 400,000** or self-meet at Sedang
 > - Not a dirt-bike enduro and not Kuber’s cave track
 
@@ -29,7 +29,7 @@ export const MOTORBIKE_CLUSTER_POSTS = [
 | How long | 8–10 hours | 1.5-hour ride (plus briefing and lunch) |
 | Lunch | Your own warung | Included |
 | Tickets | Extra at temples / falls | Arena day — no temple tickets |
-| Pickup | Chosen area · south shuttle **550,000** | **400,000** or self-meet |
+| Pickup | Chosen area · south shuttle **650,000** | **400,000** or self-meet |
 | Skill | IDP recommended, or pillion | Briefing; no bike license |
 | Best when | You want a **full sightseeing day** | You want **mud photos in one morning** |
 
@@ -79,7 +79,7 @@ Want clutch and lava instead? That is the [Kintamani dirt bike](/tours/dirt-bike
 | Bike | 125–160cc automatic | KLX/CRF 150 to KTM 350 · kids 75cc |
 | Skill | Street comfort, or pillion | Geared enduro months |
 | Tickets | Extra | Track day · lunch + fuel included |
-| Pickup | Chosen area · south **550,000** | Shuttle **650,000** / booking or self-meet |
+| Pickup | Chosen area · south **650,000** | Shuttle **650,000** / booking or self-meet |
 
 Bali Dirt Bikes (2026 price page) lists Kintamani full days from **IDR 1,800,000–5,400,000** by bike class. TrailX lists Kintamani from **IDR 1,800,000**. Those are **enduro** quotes. A **USD 32–37** motorbike listing from a Kuta scooter shop is a sightseeing day, not a KLX.
 
@@ -100,32 +100,32 @@ Book **Kintamani** if you already ride a geared bike and want lava dunes. That i
   },
   {
     slug: 'ubud-waterfall-scooter-tour-2026',
-    title: 'Ubud Waterfall Scooter Tour 2026: Five Falls from IDR 500K',
-    seoTitle: 'Ubud Waterfall Scooter Tour | IDR 500K',
+    title: 'Ubud Waterfall Scooter Tour 2026: Five Falls from IDR 550K',
+    seoTitle: 'Ubud Waterfall Scooter Tour | IDR 550K',
     excerpt:
-      'Guided Ubud waterfall scooter day IDR 500,000 per bike — Kanto Lampo, Tibumana, Suwat, Tukad Cepung, Tegenungan. Tickets extra. WhatsApp.',
+      'Guided Ubud waterfall scooter day IDR 550,000 per bike — Kanto Lampo, Tibumana, Suwat, Tukad Cepung, Tegenungan. Tickets extra. WhatsApp.',
     publishedAt: '2026-09-28',
     author: 'Sekar Bali Activity',
     image: '/images/adventures/motorbike-tour-group.jpg',
     content: `
-**How much is an Ubud waterfall scooter tour in 2026?** Sekar Bali Activity’s waterfall day is **IDR 500,000** promo per **125–160cc automatic** (was **IDR 600,000**). You ride public roads to **Kanto Lampo, Tibumana, Suwat, Tukad Cepung, and Tegenungan**. Entrance tickets are **paid on site**. Lunch is your own. Pickup is at the **area you choose**. Shuttle from **Canggu, Jimbaran, or Nusa Dua is IDR 550,000 once per booking**. Ride yourself (IDP recommended) or pillion. This is **not** a private-car waterfall circuit and **not** Sedang ATV. Book the [motorbike money page](/tours/bali-motorbike-traveling-trip).
+**How much is an Ubud waterfall scooter tour in 2026?** Sekar Bali Activity’s waterfall day is **IDR 550,000** promo per **125–160cc automatic** (was **IDR 650,000**). You ride public roads to **Kanto Lampo, Tibumana, Suwat, Tukad Cepung, and Tegenungan**. Entrance tickets are **paid on site**. Lunch is your own. Pickup is at the **area you choose**. Shuttle from **Canggu, Jimbaran, or Nusa Dua is IDR 650,000 once per booking**. Ride yourself (IDP recommended) or pillion. This is **not** a private-car waterfall circuit and **not** Sedang ATV. Book the [motorbike money page](/tours/bali-motorbike-traveling-trip).
 
 > **Key Takeaways**
-> - Promo **IDR 500,000** / scooter · was 600,000
+> - Promo **IDR 550,000** / scooter · was 650,000
 > - Five falls · tickets **not** in the scooter price
 > - 8–10 hours · English-speaking guide
-> - Chosen-area pickup in the promo · south shuttle **550,000**
+> - Chosen-area pickup in the promo · south shuttle **650,000**
 > - Pillion if you do not want Bali traffic
 
-## What the 500,000 includes
+## What the 550,000 includes
 
 | Included | Not included |
 | --- | --- |
 | Automatic scooter, fuel, helmet | Kanto Lampo / Tibumana / Suwat / Tukad Cepung / Tegenungan tickets |
 | Bottled water + English guide | Lunch and tips |
-| Pickup at your chosen ride-area pin | Canggu / Jimbaran / Nusa Dua shuttle (**550,000**) |
+| Pickup at your chosen ride-area pin | Canggu / Jimbaran / Nusa Dua shuttle (**650,000**) |
 
-Aggregator listings for “Ubud scooter + waterfalls” often show **USD 35–37** (~IDR 550,000–600,000) **per person**, then add tickets. Our rate is **per scooter**. Two people on one bike (ride + pillion) share **one** 500,000 line. Two riders who each want a throttle pay **two** scooters.
+Aggregator listings for “Ubud scooter + waterfalls” often show **USD 35–37** (~IDR 550,000–600,000) **per person**, then add tickets. Our rate is **per scooter**. Two people on one bike (ride + pillion) share **one** 550,000 line. Two riders who each want a throttle pay **two** scooters.
 
 ## Five falls, one road day
 
@@ -146,7 +146,7 @@ Want temples instead of five tickets? The [Ubud traveling trip](/tours/bali-moto
 1. Open [Bali Motorbike Traveling Trip](/tours/bali-motorbike-traveling-trip)
 2. Pick **Ubud Waterfall Trip**
 3. WhatsApp **date, pin, ride or pillion, which falls matter**
-4. We confirm **IDR 500,000** plus any **550,000** shuttle — **no deposit to ask**
+4. We confirm **IDR 550,000** plus any **650,000** shuttle — **no deposit to ask**
 
 **Ready?** Book the [waterfall scooter day](/tours/bali-motorbike-traveling-trip) or compare [scooter vs ATV](/blog/bali-scooter-tour-vs-atv-2026).
 `,
@@ -210,7 +210,7 @@ Compare machines: [scooter vs ATV](/blog/bali-scooter-tour-vs-atv-2026) · [moto
     author: 'Sekar Bali Activity',
     image: '/images/adventures/motorbike-tour-road.jpg',
     content: `
-**East Bali or South Bali on a scooter — which day should you book?** Sekar Bali Activity prices both **per 125–160cc automatic**. The [South Bali traveling trip](/tours/bali-motorbike-traveling-trip) is **IDR 750,000** promo (was 850,000): **Tanah Lot, Uluwatu, GWK, Melasti**, optional Kedonganan dinner paid separately. The **East Bali** day is **IDR 800,000** promo (was 900,000): **Tukad Cepung, Besakih, Tirta Gangga, Taman Ujung, Virgin Beach**. Tickets extra. Pickup at your chosen area. Canggu / Jimbaran / Nusa Dua shuttle **IDR 550,000** once per booking. WhatsApp — **no payment to inquire**.
+**East Bali or South Bali on a scooter — which day should you book?** Sekar Bali Activity prices both **per 125–160cc automatic**. The [South Bali traveling trip](/tours/bali-motorbike-traveling-trip) is **IDR 750,000** promo (was 850,000): **Tanah Lot, Uluwatu, GWK, Melasti**, optional Kedonganan dinner paid separately. The **East Bali** day is **IDR 800,000** promo (was 900,000): **Tukad Cepung, Besakih, Tirta Gangga, Taman Ujung, Virgin Beach**. Tickets extra. Pickup at your chosen area. Canggu / Jimbaran / Nusa Dua shuttle **IDR 650,000** once per booking. WhatsApp — **no payment to inquire**.
 
 > **Key Takeaways**
 > - South: **750,000** / scooter · cliff temples + Melasti
@@ -229,7 +229,7 @@ Compare machines: [scooter vs ATV](/blog/bali-scooter-tour-vs-atv-2026) · [moto
 
 Bali Bike Driver (Kuta, 2026 site) lists South from **USD 32** and Ubud from **USD 37** with no IDR destination ladder. Pelago-style “Wonders of Bali by motorbike” listings sit near **USD 124** for a shorter clock. We publish **six IDR routes** and say tickets are extra.
 
-Want a **car** to Tanah Lot instead? The [half-day Ubud + Tanah Lot](/tours/half-day-ubud-tanah-lot-tour) is **IDR 850,000** for one guest, **550,000** each for 4+ (private shuttle, tickets not included), not the scooter. Want waterfalls only? [Ubud waterfall scooter](/blog/ubud-waterfall-scooter-tour-2026) is **IDR 500,000**.
+Want a **car** to Tanah Lot instead? The [half-day Ubud + Tanah Lot](/tours/half-day-ubud-tanah-lot-tour) is **IDR 850,000** for one guest, **550,000** each for 4+ (private shuttle, tickets not included), not the scooter. Want waterfalls only? [Ubud waterfall scooter](/blog/ubud-waterfall-scooter-tour-2026) is **IDR 550,000**.
 
 ## South vs East in one screen
 
@@ -244,7 +244,7 @@ Want a **car** to Tanah Lot instead? The [half-day Ubud + Tanah Lot](/tours/half
 1. Open [Bali Motorbike Traveling Trip](/tours/bali-motorbike-traveling-trip)
 2. Pick **South**, **North**, or **East**
 3. WhatsApp **date, pin, ride or pillion**
-4. We confirm promo + any **550,000** shuttle — **no deposit to ask**
+4. We confirm promo + any **650,000** shuttle — **no deposit to ask**
 
 **Ready?** Book the [motorbike tour](/tours/bali-motorbike-traveling-trip) or keep the [Tanah Lot car](/tours/half-day-ubud-tanah-lot-tour) if you want a driver.
 `,
@@ -276,7 +276,7 @@ Want a **car** to Tanah Lot instead? The [half-day Ubud + Tanah Lot](/tours/half
 | You sit or ride? | Ride or pillion | Sit in a 4×4 | Ride a KTM enduro |
 | Clock | Full day, public roads | Pre-dawn start, 4–7 hours | ~8 hours on lava |
 | Breakfast | Your own | Included after the viewpoint | Operator day |
-| Pickup | Chosen area · south **550,000** | Island-wide included | Shuttle **650,000** / booking |
+| Pickup | Chosen area · south **650,000** | Island-wide included | Shuttle **650,000** / booking |
 
 The scooter **sunrise peak view** is a roadside / terrace viewpoint on the way, not the jeep’s crater-rim pin. If the photo you saved is a 4×4 on a ridge at 1,350 m, book the jeep. Full jeep rules: [jeep vs sunrise trek](/blog/mount-batur-jeep-vs-sunrise-trek).
 
@@ -372,7 +372,7 @@ Want **public roads** instead of any ATV? [Bali motorbike tour](/tours/bali-moto
 
 | Machine | From (IDR) | You do | Pickup | Book |
 | --- | --- | --- | --- | --- |
-| Scooter tour | **450,000** / bike | Ride or pillion on public roads | Chosen area · south **550,000** | [Motorbike](/tours/bali-motorbike-traveling-trip) |
+| Scooter tour | **450,000** / bike | Ride or pillion on public roads | Chosen area · south **650,000** | [Motorbike](/tours/bali-motorbike-traveling-trip) |
 | Private Ubud car | **600,000** (1 guest) · **350,000** each (4+) | Sit; English driver | Hotel start | [Full-day car](/tours/full-day-ubud-tour) |
 | Sedang ATV | **750,000** / rider | Quad on jungle mud | **400,000** or self-meet | [ATV](/tours/bali-atv-adventure) |
 | Batur jeep | **950,000** (3+ sit-in) | Sit in a private 4×4 | Island-wide included | [Jeep](/tours/batur-sunrise-jeep-tour) |

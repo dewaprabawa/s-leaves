@@ -318,7 +318,7 @@ Stack the river the same day: [ATV + rafting](/tours/atv-rafting-combo) from **1
 | [ATV](/tours/bali-atv-adventure) | **750K** · 725K (2) · **700K** (3+) | Lunch, helmet, boots, insurance, Sedang mud | **400K** or self-meet | [ATV money page](/tours/bali-atv-adventure) |
 | [Ayung rafting](/tours/whitewater-rafting) | **500K** · **450K** for 2+ | Class II–III, lunch, gear, crew | **400K** or self-meet | [Rafting money page](/tours/whitewater-rafting) |
 | [Pejeng cycling](/tours/ubud-ricefield-cycling-tour) | **Promo 550K** (was 650K) · 525K (2) · 500K (3+) | Bike, helmet, lunch, 2 hours | **Free Ubud** | [Cycling money page](/tours/ubud-ricefield-cycling-tour) |
-| [Scooter tour](/tours/bali-motorbike-traveling-trip) | Promo **450K** (Ubud, was 550K) | 125–160cc, fuel, helmet, guide · **tickets extra** | Chosen area · Canggu/Jimbaran/Nusa Dua **550K** | [Scooter money page](/tours/bali-motorbike-traveling-trip) |
+| [Scooter tour](/tours/bali-motorbike-traveling-trip) | Promo **450K** (Ubud, was 550K) | 125–160cc, fuel, helmet, guide · **tickets extra** | Chosen area · Canggu/Jimbaran/Nusa Dua **650K** | [Scooter money page](/tours/bali-motorbike-traveling-trip) |
 
 Want mud **and** rapids the same day? **[ATV + Ayung rafting](/tours/atv-rafting-combo)** from **1,250,000** at ticket floors. Checkout takes **10%** off the two lines. Couple example: two **725,000** ATV singles + two **450,000** rafting seats = **1,175,000** each before mix → **1,057,500** each after **10%**. Pickup **400,000 once** if you want the van.
 
@@ -348,7 +348,7 @@ Free Ubud pickup is the value other “cheap cycling” listings hide as a van u
 
 ## Best price scooter tour Bali
 
-Our best scooter rate is the **Ubud promo: IDR 450,000** per 125–160cc automatic (was 550,000) on the [Bali motorbike tour](/tours/bali-motorbike-traveling-trip). Waterfall day **500,000**. Kintamani **650,000**. South **750,000**. East **800,000**. **Attraction tickets are not included.** Pickup is at the ride area. Shuttle from **Canggu, Jimbaran, or Nusa Dua is IDR 550,000 once**. Ride (IDP recommended) or sit pillion.
+Our best scooter rate is the **Ubud promo: IDR 450,000** per 125–160cc automatic (was 550,000) on the [Bali motorbike tour](/tours/bali-motorbike-traveling-trip). Waterfall day **550,000**. Kintamani **650,000**. South **750,000**. East **800,000**. **Attraction tickets are not included.** Pickup is at the ride area. Shuttle from **Canggu, Jimbaran, or Nusa Dua is IDR 650,000 once**. Ride (IDP recommended) or sit pillion.
 
 A “cheap Bali scooter rental” is not this product — that is a shop bike with no guide. Full table: [motorbike tour price 2026](/blog/bali-motorbike-tour-price-2026). Different machine: [scooter vs ATV](/blog/bali-scooter-tour-vs-atv-2026).
 
@@ -361,7 +361,7 @@ A “cheap Bali scooter rental” is not this product — that is a shop bike wi
 | [ATV](/tours/bali-atv-adventure) | **No** — **IDR 400,000 once** or free self-meet at Sedang |
 | [Ayung rafting](/tours/whitewater-rafting) | **No** — **IDR 400,000 once** or self-meet |
 | [Pejeng cycling](/tours/ubud-ricefield-cycling-tour) | **Yes — free Ubud hotel pickup** |
-| [Scooter tour](/tours/bali-motorbike-traveling-trip) | Meet at the ride area · Canggu / Jimbaran / Nusa Dua shuttle **IDR 550,000 once** |
+| [Scooter tour](/tours/bali-motorbike-traveling-trip) | Meet at the ride area · Canggu / Jimbaran / Nusa Dua shuttle **IDR 650,000 once** |
 
 A **235K–350K** ATV or rafting sticker plus a hidden van often lands near our lunch-in rate. We print the car as a separate line so WhatsApp matches the page.
 
@@ -547,12 +547,9 @@ Want mud and rapids the same day? [ATV + Ayung rafting](/tours/atv-rafting-combo
 | Full day Ubud tour | **600,000** (1) · **350,000** each (4+) | 10 hrs | Private car | [Full day](/tours/full-day-ubud-tour) |
 | Half day + Tanah Lot | **850,000** (1) · **550,000** each (4+) | 6 hrs | Private shuttle · tickets not included | [Sunset tour](/tours/half-day-ubud-tanah-lot-tour) |
 | DPS → Ubud transfer | **700,000** / car | One way | Flight tracking | [Transfers](/transfers) |
-| Bali Bird Park | **585,000** | 1 day | Quoted | [Bird Park](/tours/bali-bird-park) |
-| Bali Safari packages | **1,000,000–2,300,000** | 1 day / evening | Quoted | [Bali Safari](/tours/bali-safari-and-marine-park) |
-| Bali Zoo mud fun | **1,850,000** | Half day | Quoted | [Zoo mud fun](/tours/elephant-mud-fun-at-bali-zoo-park) |
 | Bali canyoning | **1,850,000** | Half / full day | Quoted | [Canyoning](/tours/canyoning) |
 | UTV Buggy Bali Adventure | **1,200,000** single · **1,500,000** tandem | 1 hr / 7 km | Quoted | [UTV](/tours/utv-buggy-bali-adventure) |
-| Bali motorbike tour | **450,000–800,000** promo / scooter | 8–10 hrs | Chosen area · Canggu/Jimbaran/Nusa Dua 550K | [Motorbike tour](/tours/bali-motorbike-traveling-trip) |
+| Bali motorbike tour | **450,000–800,000** promo / scooter | 8–10 hrs | Chosen area · Canggu/Jimbaran/Nusa Dua 650K | [Motorbike tour](/tours/bali-motorbike-traveling-trip) |
 | Ubud batik / silver class | **650,000** | 3 hrs | Quoted | [Workshops](/blog/ubud-workshop-classes-2026) |
 | Kintamani dirt bike | **1,850,000** | ~8 hrs | Shuttle 650K / booking | [Dirt bike](/tours/dirt-bike-kintamani-black-lava) |
 
@@ -594,15 +591,13 @@ Same-day combo: morning ride + afternoon kitchen. [Cycling + cooking itinerary](
 
 **[Full day Ubud tour](/tours/full-day-ubud-tour)** — **IDR 600,000** for one guest, **350,000** each for 4+ — private car, English-speaking driver, typically palace, market, Tegalalang. Entrance fees and lunch not included. **[Half day + Tanah Lot](/tours/half-day-ubud-tanah-lot-tour)** — **IDR 850,000** for one guest, **550,000** each for 4+ — private shuttle for the coastal sunset — temple tickets not included. Guides: [full-day Ubud tour](/blog/full-day-ubud-tour-guide-2026) · [Tanah Lot half day](/blog/half-day-ubud-tanah-lot-sunset-tour-2026).
 
-**[Bali Motorbike Tour](/tours/bali-motorbike-traveling-trip)** is a guided **125–160cc automatic** scooter day. Promo from **IDR 450,000** per bike (Ubud, was 550,000) to **IDR 800,000** (East Bali, was 900,000). Attraction tickets are **not** included. Pickup is at the area you choose. Shuttle from **Canggu, Jimbaran, or Nusa Dua is IDR 550,000 once per booking**. Ride yourself (IDP recommended) or pillion. Prices: [motorbike tour price 2026](/blog/bali-motorbike-tour-price-2026) · compare: [motorbike vs private driver](/blog/bali-motorbike-tour-vs-private-driver-2026) · [scooter vs ATV](/blog/bali-scooter-tour-vs-atv-2026) · [motorbike vs dirt bike](/blog/bali-motorbike-tour-vs-dirt-bike-2026) · [waterfall scooter](/blog/ubud-waterfall-scooter-tour-2026) · [which wheels](/blog/which-bali-wheels-2026).
+**[Bali Motorbike Tour](/tours/bali-motorbike-traveling-trip)** is a guided **125–160cc automatic** scooter day. Promo from **IDR 450,000** per bike (Ubud, was 550,000) to **IDR 800,000** (East Bali, was 900,000). Attraction tickets are **not** included. Pickup is at the area you choose. Shuttle from **Canggu, Jimbaran, or Nusa Dua is IDR 650,000 once per booking**. Ride yourself (IDP recommended) or pillion. Prices: [motorbike tour price 2026](/blog/bali-motorbike-tour-price-2026) · compare: [motorbike vs private driver](/blog/bali-motorbike-tour-vs-private-driver-2026) · [scooter vs ATV](/blog/bali-scooter-tour-vs-atv-2026) · [motorbike vs dirt bike](/blog/bali-motorbike-tour-vs-dirt-bike-2026) · [waterfall scooter](/blog/ubud-waterfall-scooter-tour-2026) · [which wheels](/blog/which-bali-wheels-2026).
 
 Landing late? [DPS → Ubud private transfer](/transfers) from **IDR 700,000** per vehicle.
 
-## Parks, workshops & dirt bikes (tickets we book)
+## Workshops, canyoning & dirt bikes (tickets we book)
 
-These are **park or workshop tickets we confirm on WhatsApp** — not our Sedang ATV arena. Pickup is **quoted** (Safari sometimes has a venue shuttle).
-
-**[Bali Bird Park](/tours/bali-bird-park)** in Batubulan from **IDR 585,000**. **[Bali Zoo mud fun](/tours/elephant-mud-fun-at-bali-zoo-park)** from **IDR 1,850,000**. **[Bali Safari](/tours/bali-safari-and-marine-park)** from **IDR 1,000,000** (Jungle Hopper) to **IDR 2,300,000** (Rhino). **[Taro lodge](/tours/jungle-safari-ride-and-lunch-elephant-safari-park-lodge)** ride + lunch from **IDR 1,665,000**. Comparisons: [Safari packages](/blog/bali-safari-packages-compared-2026) · [Zoo vs Safari vs Taro](/blog/bali-zoo-vs-bali-safari-vs-taro) · [Bird Park from Ubud](/blog/bali-bird-park-from-ubud-2026).
+These are **workshop and adventure tickets we confirm on WhatsApp** — not our Sedang ATV arena. Pickup is **quoted**.
 
 **[Canyoning](/tours/canyoning)** from **IDR 1,850,000** is a gorge descent — not tubing, not a boat. **[UTV Buggy Bali Adventure](/tours/utv-buggy-bali-adventure)** is a 1-hour sit-in UTV — single **IDR 1,200,000**, tandem **IDR 1,500,000**. Guides: [ATV vs UTV](/blog/bali-atv-vs-utv-buggy-2026) · [canyoning vs tubing vs buggies](/blog/bali-canyoning-vs-tubing-vs-buggies).
 
@@ -629,8 +624,6 @@ These are **park or workshop tickets we confirm on WhatsApp** — not our Sedang
 | Ride a scooter with a guide | [Motorbike trip](/tours/bali-motorbike-traveling-trip) |
 | 1-hour sit-in UTV (not ATV) | [UTV buggy](/tours/utv-buggy-bali-adventure) |
 | Sunset at the sea temple | [Tanah Lot half day](/tours/half-day-ubud-tanah-lot-tour) |
-| Family bird-park day | [Bali Bird Park](/tours/bali-bird-park) |
-| Safari without an elephant ride | [Jungle Hopper](/tours/bali-safari-and-marine-park) |
 | Gorge rappel / jump / slide | [Canyoning](/tours/canyoning) |
 | 3-hour batik or silver | [Ubud workshops](/blog/ubud-workshop-classes-2026) |
 
@@ -650,18 +643,18 @@ Free cancellation up to **24 hours** before start time. Full rules: [cancellatio
     title: 'Bali Motorbike Tour Price 2026: Promo Rates & Canggu Shuttle',
     seoTitle: 'Bali Motorbike Tour Price 2026 | Promo 450K',
     excerpt:
-      '2026 Bali scooter promo from IDR 450,000 (was 550,000) per bike. East Bali 800,000 (was 900,000). Canggu, Jimbaran, Nusa Dua shuttle IDR 550,000 once per booking. WhatsApp.',
+      '2026 Bali scooter promo from IDR 450,000 (was 550,000) per bike. East Bali 800,000 (was 900,000). Canggu, Jimbaran, Nusa Dua shuttle IDR 650,000 once per booking. WhatsApp.',
     publishedAt: '2026-09-28',
     author: 'Sekar Bali Activity',
     image: '/images/adventures/motorbike-tour-hero.jpg',
     content: `
-**How much is a Bali motorbike tour in 2026?** Sekar Bali Activity’s [Bali motorbike tour](/tours/bali-motorbike-traveling-trip) is a guided **125–160cc automatic** scooter day. **Promo from IDR 450,000** per bike for Ubud (was **IDR 550,000**). East Bali is **IDR 800,000** promo (was **IDR 900,000**). The promo is the bookable charge — we did not cut the old rates. Attraction tickets and lunch stay on you. Pickup at your chosen area sits in that promo. **Shuttle from Canggu, Jimbaran, or Nusa Dua is IDR 550,000 once per booking** — not the IDR 400,000 ATV/rafting surcharge.
+**How much is a Bali motorbike tour in 2026?** Sekar Bali Activity’s [Bali motorbike tour](/tours/bali-motorbike-traveling-trip) is a guided **125–160cc automatic** scooter day. **Promo from IDR 450,000** per bike for Ubud (was **IDR 550,000**). East Bali is **IDR 800,000** promo (was **IDR 900,000**). The promo is the bookable charge — we did not cut the old rates. Attraction tickets and lunch stay on you. Pickup at your chosen area sits in that promo. **Shuttle from Canggu, Jimbaran, or Nusa Dua is IDR 650,000 once per booking** — not the IDR 400,000 ATV/rafting surcharge.
 
 > **Key Takeaways**
 > - Promo **IDR 450,000–800,000 per scooter** · list is IDR 100,000 higher on every destination
 > - Bookable charge did **not** drop — Ubud still 450K, East still 800K
 > - Chosen-area pickup is in the promo · **not** free Ubud cycling pickup · **not** the IDR 400,000 adventure fee
-> - **Canggu / Jimbaran / Nusa Dua shuttle: IDR 550,000 once per booking**
+> - **Canggu / Jimbaran / Nusa Dua shuttle: IDR 650,000 once per booking**
 > - Ride yourself (IDP recommended) or pillion · tickets extra
 
 ## 2026 promo vs list (per scooter)
@@ -669,7 +662,7 @@ Free cancellation up to **24 hours** before start time. Full rules: [cancellatio
 | Destination | Promo (you pay) | Was (list) | Typical stops |
 | --- | --- | --- | --- |
 | Ubud | **450,000** | 550,000 | Rice terrace, Ulun Petanu, Gunung Kawi, Umah Kuno, Monkey Forest |
-| Ubud waterfalls | **500,000** | 600,000 | Kanto Lampo, Tibumana, Suwat, Tukad Cepung, Tegenungan |
+| Ubud waterfalls | **550,000** | 650,000 | Kanto Lampo, Tibumana, Suwat, Tukad Cepung, Tegenungan |
 | Kintamani | **650,000** | 750,000 | Sunrise view, Pura Jati Segara, optional hot spring, Penglipuran |
 | South Bali | **750,000** | 850,000 | Tanah Lot, Uluwatu, GWK, Melasti, optional Kedonganan dinner |
 | North Bali | **750,000** | 850,000 | Sangeh, Leke-Leke, Beratan Lake, Jatiluwih |
@@ -677,14 +670,14 @@ Free cancellation up to **24 hours** before start time. Full rules: [cancellatio
 
 Included: automatic scooter, fuel, helmet, bottled water, English-speaking guide, pickup at your chosen area. **Not included:** temple / waterfall tickets, lunch, gratuities, the Canggu / Jimbaran / Nusa Dua shuttle.
 
-## Canggu, Jimbaran & Nusa Dua shuttle — IDR 550,000
+## Canggu, Jimbaran & Nusa Dua shuttle — IDR 650,000
 
-If we collect you from **Canggu, Jimbaran, or Nusa Dua**, add **IDR 550,000 once per booking**. That is a flat shuttle upsell for those three areas only.
+If we collect you from **Canggu, Jimbaran, or Nusa Dua**, add **IDR 650,000 once per booking**. That is a flat shuttle upsell for those three areas only.
 
 | Pickup | Charge |
 | --- | --- |
 | Chosen area already on the ride (Ubud and other ride-area pins) | In the scooter promo |
-| **Canggu, Jimbaran, or Nusa Dua shuttle** | **IDR 550,000** once per booking |
+| **Canggu, Jimbaran, or Nusa Dua shuttle** | **IDR 650,000** once per booking |
 | ATV / rafting / tubing / Griya Beji hotel pickup | Different product — IDR 400,000 or self-meet |
 | Swing Heaven hotel driver | Included in the ticket — required, no self-meet |
 | Private Mount Batur jeep | Island-wide pickup already in the jeep price |
@@ -698,7 +691,7 @@ Tick **Canggu / Jimbaran / Nusa Dua shuttle** in the booking form, or skip it if
 | From price | **450,000 promo** / scooter (was 550,000) | **600,000** (1 guest) · **350,000** each (4+) | **750,000** / rider |
 | You ride? | Yes, or pillion | No — driver | Yes, on a jungle-mud quad |
 | Tickets | Extra | Extra | Arena day — lunch included |
-| Pickup | Chosen area · Canggu / Jimbaran / Nusa Dua **550,000** | Hotel start | IDR 400,000 or self-meet |
+| Pickup | Chosen area · Canggu / Jimbaran / Nusa Dua **650,000** | Hotel start | IDR 400,000 or self-meet |
 | Best when | You want the road and photos | Kids, heat, or no license | You want mud, not public roads |
 
 An International Driving Permit is **recommended** if you ride. Say pillion on WhatsApp if you do not want to drive. Side-by-side: [motorbike vs private driver](/blog/bali-motorbike-tour-vs-private-driver-2026). The [Kintamani dirt bike](/tours/dirt-bike-kintamani-black-lava) from IDR 1,850,000 is a guided enduro on lava — a different machine.
@@ -708,7 +701,7 @@ An International Driving Permit is **recommended** if you ride. Say pillion on W
 1. Open [Bali Motorbike Traveling Trip](/tours/bali-motorbike-traveling-trip)
 2. Pick the destination · tick the Canggu / Jimbaran / Nusa Dua shuttle only if you need it
 3. WhatsApp **date, pickup pin, destination, ride or pillion, guest count**
-4. We confirm the scooter promo plus any 550K shuttle — **no payment to inquire**
+4. We confirm the scooter promo plus any 650K shuttle — **no payment to inquire**
 
 **Ready?** Book the [motorbike money page](/tours/bali-motorbike-traveling-trip) or keep the [private car](/tours/full-day-ubud-tour) if you want air-con.
 `,
@@ -731,7 +724,7 @@ An International Driving Permit is **recommended** if you ride. Say pillion on W
 > - Japan and Korea: Google English queries + English ads geo-targeted to those countries
 > - China: English pages help HK / Taiwan / Singapore and guests who already book in English; mainland Baidu needs Chinese later
 > - Middle East (UAE, Saudi Arabia, Qatar): English ads + this English site — Nusa Dua / Jimbaran stays use the motorbike shuttle
-> - Motorbike promo from **IDR 450,000** · Canggu / Jimbaran / Nusa Dua shuttle **IDR 550,000** once per booking
+> - Motorbike promo from **IDR 450,000** · Canggu / Jimbaran / Nusa Dua shuttle **IDR 650,000** once per booking
 
 ## What stays the same
 
@@ -740,7 +733,7 @@ An International Driving Permit is **recommended** if you ride. Say pillion on W
 | English pages | The URL you open is the same English tour page |
 | IDR prices | Ubud scooter promo **IDR 450,000** (was 550,000) — not a yen, won, yuan, or dirham checkout |
 | English WhatsApp | Write in English; guides reply in English |
-| Same pickup rules | Chosen-area pickup in the promo · Canggu / Jimbaran / Nusa Dua shuttle **IDR 550,000** |
+| Same pickup rules | Chosen-area pickup in the promo · Canggu / Jimbaran / Nusa Dua shuttle **IDR 650,000** |
 
 We do **not** publish Japanese, Korean, Chinese, or Arabic copies of this site. If you need a translated page later, that is a separate project — not a language tag on the English HTML.
 
@@ -751,7 +744,7 @@ We do **not** publish Japanese, Korean, Chinese, or Arabic copies of this site. 
 3. We confirm the **IDR** total in English
 4. Pay when we confirm — **no deposit to ask**
 
-If you stay in **Canggu, Jimbaran, or Nusa Dua**, the motorbike shuttle is **IDR 550,000 once per booking**. Price table: [motorbike tour price 2026](/blog/bali-motorbike-tour-price-2026).
+If you stay in **Canggu, Jimbaran, or Nusa Dua**, the motorbike shuttle is **IDR 650,000 once per booking**. Price table: [motorbike tour price 2026](/blog/bali-motorbike-tour-price-2026).
 
 An International Driving Permit is recommended if you ride. Say **pillion** if you do not want to drive Bali traffic. Prefer air-con? The [Full Day Ubud Tour](/tours/full-day-ubud-tour) is a private car priced per person: **IDR 600,000** for one guest, **350,000** each for 4+.
 
@@ -783,7 +776,7 @@ Mainland China search is mostly **Baidu**, which wants Chinese pages. That is a 
 > - Private car: **IDR 600,000** (1 guest) · **350,000** each (4+) · ~10 hours · English-speaking driver
 > - Tickets and lunch stay on you for both
 > - Motorbike pickup is at the **area you choose** — not the IDR 400,000 ATV surcharge
-> - **Canggu / Jimbaran / Nusa Dua shuttle: IDR 550,000 once per booking**
+> - **Canggu / Jimbaran / Nusa Dua shuttle: IDR 650,000 once per booking**
 > - Not Sedang ATV and not a dirt-bike enduro
 
 ## 2026 scooter prices (per bike)
@@ -791,13 +784,13 @@ Mainland China search is mostly **Baidu**, which wants Chinese pages. That is a 
 | Destination | IDR / scooter | Typical stops |
 | --- | --- | --- |
 | Ubud | **450,000** | Rice terrace, Ulun Petanu, Gunung Kawi, Umah Kuno, Monkey Forest |
-| Ubud waterfalls | **500,000** | Kanto Lampo, Tibumana, Suwat, Tukad Cepung, Tegenungan |
+| Ubud waterfalls | **550,000** | Kanto Lampo, Tibumana, Suwat, Tukad Cepung, Tegenungan |
 | Kintamani | **650,000** | Sunrise view, Pura Jati Segara, optional hot spring, Penglipuran |
 | South Bali | **750,000** | Tanah Lot, Uluwatu, GWK, Melasti, optional Kedonganan dinner |
 | North Bali | **750,000** | Sangeh, Leke-Leke, Beratan Lake, Jatiluwih |
 | East Bali | **800,000** | Tukad Cepung, Besakih, Tirta Gangga, Taman Ujung, Virgin Beach |
 
-Included: automatic scooter, fuel, helmet, bottled water, English-speaking guide, pickup at your chosen area. **Not included:** temple / waterfall tickets, lunch, gratuities, Canggu / Jimbaran / Nusa Dua shuttle (IDR 550,000 once per booking).
+Included: automatic scooter, fuel, helmet, bottled water, English-speaking guide, pickup at your chosen area. **Not included:** temple / waterfall tickets, lunch, gratuities, Canggu / Jimbaran / Nusa Dua shuttle (IDR 650,000 once per booking).
 
 ## Scooter vs private car vs ATV
 
@@ -806,7 +799,7 @@ Included: automatic scooter, fuel, helmet, bottled water, English-speaking guide
 | From price | **450,000** / scooter | **600,000** (1 guest) · **350,000** each (4+) | **750,000** / rider |
 | You ride? | Yes, or pillion | No — driver | Yes, on a jungle-mud quad |
 | Tickets | Extra | Extra | Arena day — lunch included |
-| Pickup | Chosen area · Canggu / Jimbaran / Nusa Dua **550,000** | Hotel start | IDR 400,000 or self-meet |
+| Pickup | Chosen area · Canggu / Jimbaran / Nusa Dua **650,000** | Hotel start | IDR 400,000 or self-meet |
 | Best when | You want the road and photos | Kids, heat, or no license | You want mud, not public roads |
 
 An International Driving Permit is **recommended** if you ride. Say pillion on WhatsApp if you do not want to drive. The [Kintamani dirt bike](/tours/dirt-bike-kintamani-black-lava) from IDR 1,850,000 is a guided enduro on lava — a different machine from this scooter day. Promo table + Canggu shuttle: [motorbike tour price 2026](/blog/bali-motorbike-tour-price-2026).

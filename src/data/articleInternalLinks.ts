@@ -242,14 +242,6 @@ export const ACTIVITY_ARTICLE_CLUSTERS = {
     { title: 'Book Swing Heaven photo day', href: '/tours/swing-heaven-bali' },
     { title: 'Book the Batur sunrise jeep', href: '/tours/batur-sunrise-jeep-tour' },
   ],
-  parks: [
-    { title: 'Bali Safari packages compared', href: '/blog/bali-safari-packages-compared-2026' },
-    { title: 'Bali Zoo vs Safari vs Taro', href: '/blog/bali-zoo-vs-bali-safari-vs-taro' },
-    { title: 'Bali Bird Park from Ubud', href: '/blog/bali-bird-park-from-ubud-2026' },
-    { title: 'Book Bali Bird Park', href: '/tours/bali-bird-park' },
-    { title: 'Book Bali Safari', href: '/tours/bali-safari-and-marine-park' },
-    { title: 'Book Bali Zoo mud fun', href: '/tours/elephant-mud-fun-at-bali-zoo-park' },
-  ],
   canyonBuggy: [
     { title: 'Canyoning vs tubing vs buggies', href: '/blog/bali-canyoning-vs-tubing-vs-buggies' },
     { title: 'ATV vs UTV buggy', href: '/blog/bali-atv-vs-utv-buggy-2026' },
@@ -434,9 +426,6 @@ const SLUG_TO_CLUSTER: Record<string, ClusterId> = {
   'bali-private-itinerary-what-we-book-vs-you-book': 'girlsTrip',
   'what-to-skip-on-a-6-day-bali-itinerary': 'girlsTrip',
   'long-private-driver-day-ubud-2026': 'girlsTrip',
-  'bali-safari-packages-compared-2026': 'parks',
-  'bali-zoo-vs-bali-safari-vs-taro': 'parks',
-  'bali-bird-park-from-ubud-2026': 'parks',
   'bali-canyoning-vs-tubing-vs-buggies': 'canyonBuggy',
   'ubud-workshop-classes-2026': 'workshops',
   'kintamani-dirt-bike-vs-batur-jeep': 'dirtBike',
@@ -572,11 +561,6 @@ const CROSS_CLUSTER: Record<ClusterId, ArticleLink[]> = {
     { title: 'Tumang cooking class', href: '/tours/balinese-cooking-class' },
     HUB,
   ],
-  parks: [
-    { title: 'Ubud workshop classes', href: '/blog/ubud-workshop-classes-2026' },
-    { title: 'Private Bali itinerary', href: '/tours/bali-private-itinerary' },
-    HUB,
-  ],
   canyonBuggy: [
     { title: 'Ayung River rafting', href: '/tours/whitewater-rafting' },
     { title: 'Kintamani dirt bike vs jeep', href: '/blog/kintamani-dirt-bike-vs-batur-jeep' },
@@ -607,8 +591,7 @@ const CROSS_CLUSTER: Record<ClusterId, ArticleLink[]> = {
     { title: 'Swing Heaven vs Tegallalang', href: '/blog/swing-heaven-vs-tegallalang-bali-swing' },
     { title: 'Griya Beji vs Tirta Empul', href: '/blog/griya-beji-vs-tirta-empul-melukat' },
     { title: 'Private Bali itinerary', href: '/tours/bali-private-itinerary' },
-    { title: 'Bali Safari packages compared', href: '/blog/bali-safari-packages-compared-2026' },
-    { title: 'Ubud workshop classes', href: '/blog/ubud-workshop-classes-2026' },
+        { title: 'Ubud workshop classes', href: '/blog/ubud-workshop-classes-2026' },
   ],
 }
 

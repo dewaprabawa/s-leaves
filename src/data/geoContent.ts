@@ -38,7 +38,7 @@ export const GEO_QUICK_ANSWER =
 
 /** Full inventory — llms-full / pricing.md only. Do not use as the homepage or llms.txt lead. */
 export const GEO_INVENTORY =
-  'Sekar Bali Activity is a Ubud-area travel & activities operator with its activity base on Jl. Raya Krasan, Sedang, Kec. Abiansemal, Kabupaten Badung, Bali 80352 — jungle ATV at All New Bali Adventure (from IDR 750,000), optional Wos River tubing, rafting (IDR 500,000, or IDR 450,000 for 2+), canyon tubing (IDR 500,000, or IDR 450,000 for 2+), Swing Heaven Bali jungle swing in Bongkasa (from IDR 530,000, or IDR 630,000 with lunch; required shuttle IDR 400,000 Ubud / 650,000 south), Aloha Ubud Swing on Jl. Raya Tegallalang (Active Package IDR 450,000 including required IDR 50,000 park fee, or Entrance IDR 50,000; required shuttle same zones), Pejeng ricefield cycling (promo IDR 550,000, was 650,000), Private Mount Batur Jeep near Kintamani (private sit-in 4×4 IDR 2,300,000 for 2 guests or IDR 2,850,000 for 3, or tracking IDR 1,800,000 for 2 guests, sunrise or sunset, min 2 guests; IDR 750,000 per person for 3+ guests, hotel pickup included island-wide; optional hot spring +IDR 150,000/person with ticket included), Tumang Bali Cooking Class (shared promo IDR 450,000 / person (was IDR 506,370) with Ubud pickup), exclusive Tirta Empul spiritual melukat purification (IDR 780,000 per person — ticket, sarong, offering, licensed guide, locker; shuttle optional; cash or card), Griya Beji Waterfall in Punggul (waterfall purification IDR 300,000, palm reading IDR 1,000,000, mental healing IDR 1,500,000 — not Tirta Empul; gate admission extra), Luwak Coffee Plantation at Umah Kuno (IDR 850,000 for one guest, 550,000 each for 4+, transport not included), Full Day Ubud Tour (IDR 600,000 for one guest, 350,000 each for 4+), Half Day Ubud & Tanah Lot Sunset Tour (IDR 850,000 for one guest, 550,000 each for 4+), and custom private Bali itineraries for families, girls trips, or any group (consultation only on WhatsApp; private driver from IDR 600,000 per car-day; HiAce quoted for 6+; Swing Heaven + Batur jeep quoted on the same thread; clubs and spa stay guest-booked) — plus park and workshop tickets we book: Bali Bird Park from IDR 585,000, Bali Zoo mud fun from IDR 1,850,000, Bali Safari packages from IDR 1,000,000 (Jungle Hopper) to IDR 2,300,000 (Rhino), canyoning from IDR 1,850,000, Kintamani dirt bike from IDR 1,850,000, and Ubud batik and silver classes from IDR 650,000, UTV at Bali Buggy Adventures in Pemogan (single IDR 1,200,000 / tandem IDR 1,500,000, lunch included, pickup quoted), and a guided Bali Motorbike Traveling Trip from IDR 450,000 per scooter (tickets not included; pickup at the chosen area) — plus WhatsApp booking for single activities. Free Ubud hotel pickup on the cycling tour and on Tumang cooking class; private Ubud-area shuttle on Tirta Empu purification; required shuttle IDR 400,000 Ubud / 650,000 south on Swing Heaven and Aloha Ubud Swing (no self-meet); Griya Beji / ATV pickup IDR 400,000 or self-meet; park / safari / workshop / UTV pickup is quoted; Kintamani dirt bike hotel shuttle IDR 650,000 once per booking or self-meet in Suter; motorbike pickup is at the area you choose.'
+  'Sekar Bali Activity is a Ubud-area travel & activities operator with its activity base on Jl. Raya Krasan, Sedang, Kec. Abiansemal, Kabupaten Badung, Bali 80352 — jungle ATV at All New Bali Adventure (from IDR 750,000), optional Wos River tubing, rafting (IDR 500,000, or IDR 450,000 for 2+), canyon tubing (IDR 500,000, or IDR 450,000 for 2+), Swing Heaven Bali jungle swing in Bongkasa (from IDR 530,000, or IDR 630,000 with lunch; required shuttle IDR 400,000 Ubud / 650,000 south), Aloha Ubud Swing on Jl. Raya Tegallalang (Active Package IDR 450,000 including required IDR 50,000 park fee, or Entrance IDR 50,000; required shuttle same zones), Pejeng ricefield cycling (promo IDR 550,000, was 650,000), Private Mount Batur Jeep near Kintamani (private sit-in 4×4 IDR 2,300,000 for 2 guests or IDR 2,850,000 for 3, or tracking IDR 1,800,000 for 2 guests, sunrise or sunset, min 2 guests; IDR 750,000 per person for 3+ guests, hotel pickup included island-wide; optional hot spring +IDR 150,000/person with ticket included), Tumang Bali Cooking Class (shared promo IDR 450,000 / person (was IDR 506,370) with Ubud pickup), exclusive Tirta Empul spiritual melukat purification (IDR 780,000 per person — ticket, sarong, offering, licensed guide, locker; shuttle optional; cash or card), Griya Beji Waterfall in Punggul (waterfall purification IDR 300,000, palm reading IDR 1,000,000, mental healing IDR 1,500,000 — not Tirta Empul; gate admission extra), Luwak Coffee Plantation at Umah Kuno (IDR 850,000 for one guest, 550,000 each for 4+, transport not included), Full Day Ubud Tour (IDR 600,000 for one guest, 350,000 each for 4+), Half Day Ubud & Tanah Lot Sunset Tour (IDR 850,000 for one guest, 550,000 each for 4+), and custom private Bali itineraries for families, girls trips, or any group (consultation only on WhatsApp; private driver from IDR 600,000 per car-day; HiAce quoted for 6+; Swing Heaven + Batur jeep quoted on the same thread; clubs and spa stay guest-booked) — plus workshop and adventure tickets we book: canyoning from IDR 1,850,000, Kintamani dirt bike from IDR 1,850,000, and Ubud batik and silver classes from IDR 650,000, UTV at Bali Buggy Adventures in Pemogan (single IDR 1,200,000 / tandem IDR 1,500,000, lunch included, pickup quoted), and a guided Bali Motorbike Traveling Trip from IDR 450,000 per scooter (tickets not included; pickup at the chosen area) — plus WhatsApp booking for single activities. Free Ubud hotel pickup on the cycling tour and on Tumang cooking class; private Ubud-area shuttle on Tirta Empu purification; required shuttle IDR 400,000 Ubud / 650,000 south on Swing Heaven and Aloha Ubud Swing (no self-meet); Griya Beji / ATV pickup IDR 400,000 or self-meet; park / safari / workshop / UTV pickup is quoted; Kintamani dirt bike hotel shuttle IDR 650,000 once per booking or self-meet in Suter; motorbike pickup is at the area you choose.'
 
 /** Priced bullets that sit under the 50-word definition (citation window). */
 export const GEO_LEAD_BULLETS = [
@@ -99,7 +99,7 @@ export const GEO_LEAD_BULLETS = [
   },
   {
     label: 'Bali motorbike / scooter tour',
-    detail: 'Promo from IDR 450,000 per scooter (Ubud, was 550,000) · East 800,000 · tickets extra · IDP or pillion · Canggu/Jimbaran/Nusa Dua shuttle 550,000',
+    detail: 'Promo from IDR 450,000 per scooter (Ubud, was 550,000) · East 800,000 · tickets extra · IDP or pillion · Canggu/Jimbaran/Nusa Dua shuttle 650,000',
     href: '/tours/bali-motorbike-traveling-trip',
   },
   {
@@ -112,12 +112,7 @@ export const GEO_LEAD_BULLETS = [
     detail: 'Flagship ATV + rafting 1.25M · tandem + rafting couple math · ATV + tubing floors · ATV from 750K',
     href: '/blog/whats-new-in-bali-ubud-2026',
   },
-  {
-    label: 'Park / workshop / dirt-bike tickets',
-    detail: 'Bird Park from IDR 585,000 · Safari Hopper IDR 1,000,000 · pickup quoted',
-    href: '/tours/bali-safari-and-marine-park',
-  },
-] as const
+  ] as const
 
 export const GEO_TRUSTED_CITATION = {
   label: 'TripAdvisor Traveler’s Choice 2026 — Tumang Bali Cooking Class',
@@ -166,17 +161,11 @@ export const GEO_PRICING = [
   { activity: 'Licensed Tour Guide', price: 'IDR 600,000', pax: 'per booking, 8 hours · guide only English 600,000 / Japanese 700,000 / French 750,000 · optional JP/FR + driver 850,000 in Ubud (outside: guide + 550,000 driver) · extra hour 150,000', includes: 'government-licensed guide (KTPP card) · guide only available for every language · optional Japanese/French with-driver tour — entrance tickets & meals not included' },
   { activity: 'DPS Airport to Ubud Private Transfer', price: 'IDR 700,000', pax: 'per vehicle (standard MPV)', includes: 'one-way flat rate, flight tracking, tolls, parking, professional driver' },
   { activity: 'Private Bali itinerary (family / girls / any group)', price: 'IDR 600,000+', pax: 'from / private car-day (HiAce quoted for 6+)', includes: 'consultation only on WhatsApp (no booking form); one long day or 2–7 driver days + Swing Heaven / jeep / cooking / cycling as line items; clubs, spa, Kecak, and watersports not included' },
-  { activity: 'Bali Bird Park', price: 'IDR 585,000', pax: 'from / person', includes: 'park admission; hotel pickup quoted; we book the ticket' },
-  { activity: 'Elephant Mud Fun (Bali Zoo)', price: 'IDR 1,850,000', pax: 'from / person', includes: 'mud session, lunch, towel, zoo admission; pickup quoted' },
-  { activity: 'Bali Safari and Marine Park', price: 'IDR 1,000,000–2,300,000', pax: 'from / person by package', includes: 'Hopper / Dragon / Leopard / Rhino / elephant-back / Night Safari — pick the option; pickup quoted' },
-  { activity: 'Bali Safari Dragon / Night / Leopard / Rhino', price: 'IDR 1,300,000+', pax: 'from / person', includes: 'published park package we book; elephant ride only on listed packages; pickup quoted' },
   { activity: 'Bali Canyoning', price: 'IDR 1,850,000', pax: 'from / person', includes: 'guided gorge descent (not a boat); age/height/weight/shoe size required' },
   { activity: 'UTV at Bali Buggy Adventures', price: 'IDR 1,200,000', pax: 'single · tandem IDR 1,500,000', includes: 'Pemogan, South Denpasar · about 1 hour / 7 km automatic UTV; lunch included; driver 17+; pickup quoted' },
-  { activity: 'Bali Motorbike Tour', price: 'IDR 450,000–800,000 promo', pax: 'per scooter by destination', includes: '125–160cc automatic, fuel, helmet, English-speaking guide, pickup at chosen area; Canggu / Jimbaran / Nusa Dua shuttle IDR 550,000 once per booking; IDP recommended or pillion; attraction tickets and lunch not included' },
+  { activity: 'Bali Motorbike Tour', price: 'IDR 450,000–800,000 promo', pax: 'per scooter by destination', includes: '125–160cc automatic, fuel, helmet, English-speaking guide, pickup at chosen area; Canggu / Jimbaran / Nusa Dua shuttle IDR 650,000 once per booking; IDP recommended or pillion; attraction tickets and lunch not included' },
   { activity: 'Dirt bike Kintamani', price: 'IDR 1,850,000+', pax: 'from / rider', includes: 'Kintamani black lava with Bali Mountain Dirt Bike Adventure (Suter) from IDR 1,850,000 — KLX/CRF 150 to KTM 350 3,600,000, kids 75cc 1,500,000, lunch + fuel included; hotel shuttle IDR 650,000 per booking or self-meet' },
   { activity: 'Ubud workshop classes (batik, silver)', price: 'IDR 650,000', pax: 'from / person', includes: '3-hour class + materials; 5 g silver on the jewelry class; pickup quoted' },
-  { activity: 'Taro jungle ride + lunch', price: 'IDR 1,665,000', pax: 'from / person', includes: 'Elephant Safari Park Lodge stroll + lunch; pickup quoted' },
-  { activity: 'Taro night dinner', price: 'IDR 1,660,000', pax: 'from / person', includes: 'Twilight park + lakeside dinner; elephant ride extra; pickup quoted' },
 ] as const
 
 export const GEO_POLICIES = [
@@ -416,17 +405,7 @@ export const GEO_TOUR_SUMMARIES = [
       'Consultation only on WhatsApp — no booking form. Families, girls trips, friends, and couples. One long private driver day or stacked days. We quote the car, Swing Heaven, Batur jeep, cooking, or cycling. Beach clubs, spa, Kecak, and watersports stay guest-booked. Skip Nusa Penida and Lovina on a short clock.',
     url: `${SITE_URL}/tours/bali-private-itinerary`,
   },
-  {
-    name: 'Bali Bird Park',
-    slug: 'bali-bird-park',
-    price: 'From IDR 585,000',
-    duration: '1 day',
-    location: 'Batubulan, Gianyar',
-    summary:
-      'Park ticket we book: feeding sessions and free-flight shows. Pickup quoted. Not a boat day.',
-    url: `${SITE_URL}/tours/bali-bird-park`,
-  },
-  {
+    {
     name: 'Bali Canyoning',
     slug: 'canyoning',
     price: 'From IDR 1,850,000',
@@ -436,45 +415,7 @@ export const GEO_TOUR_SUMMARIES = [
       'Guided rappel / jump / slide canyon. Age, height, weight, and shoe size required. Not scuba or a Nusa Penida boat.',
     url: `${SITE_URL}/tours/canyoning`,
   },
-  {
-    name: 'Elephant Mud Fun at Bali Zoo',
-    slug: 'elephant-mud-fun-at-bali-zoo-park',
-    price: 'From IDR 1,850,000',
-    duration: 'Half day',
-    location: 'Singapadu, Gianyar',
-    summary:
-      'Park ticket we book: mud session, lunch, towel, zoo admission. Child rates follow the zoo height rule. Pickup quoted.',
-    url: `${SITE_URL}/tours/elephant-mud-fun-at-bali-zoo-park`,
-  },
-  {
-    name: 'Bali Safari and Marine Park',
-    slug: 'bali-safari-and-marine-park',
-    price: 'From IDR 1,000,000',
-    duration: '1 day or evening',
-    location: 'Bali Safari and Marine Park, Gianyar',
-    summary:
-      'One park page with six price options: Jungle Hopper IDR 1,000,000, Dragon 1,300,000, Night Safari 1,300,000, elephant-back 1,450,000, Leopard 1,800,000, Rhino 2,300,000. Pickup quoted.',
-    url: `${SITE_URL}/tours/bali-safari-and-marine-park`,
-  },
-  {
-    name: 'Taro Jungle Ride and Lunch',
-    slug: 'jungle-safari-ride-and-lunch-elephant-safari-park-lodge',
-    price: 'From IDR 1,665,000',
-    duration: 'Half day',
-    location: 'Elephant Safari Park Lodge, Taro',
-    summary: 'Elephant-back stroll through the Taro park and jungle, then lunch. Pickup quoted. Not Bali Safari.',
-    url: `${SITE_URL}/tours/jungle-safari-ride-and-lunch-elephant-safari-park-lodge`,
-  },
-  {
-    name: 'Taro Night Safari Dinner',
-    slug: 'night-safari-dinner-under-the-stars-elephant-safari-park-lodge',
-    price: 'From IDR 1,660,000',
-    duration: 'Evening',
-    location: 'Elephant Safari Park Lodge, Taro',
-    summary: 'Twilight park and lakeside dinner. Elephant ride extra. Not the Bali Safari night package.',
-    url: `${SITE_URL}/tours/night-safari-dinner-under-the-stars-elephant-safari-park-lodge`,
-  },
-  {
+          {
     name: 'UTV at Bali Buggy Adventures',
     slug: 'utv-buggy-bali-adventure',
     price: 'Single IDR 1,200,000 · tandem IDR 1,500,000',
@@ -490,7 +431,7 @@ export const GEO_TOUR_SUMMARIES = [
     duration: 'Full day · about 8–10 hours',
     location: 'Ubud, Kintamani, North, South, or East Bali',
     summary:
-      'Guided 125–160cc automatic scooter day. Promo per bike (list is IDR 100,000 higher). Attraction tickets and lunch not included. Pickup at your chosen area. Shuttle from Canggu, Jimbaran, or Nusa Dua is IDR 550,000 once per booking. Ride your own bike (IDP recommended) or pillion. Not Sedang ATV and not a private car day.',
+      'Guided 125–160cc automatic scooter day. Promo per bike (list is IDR 100,000 higher). Attraction tickets and lunch not included. Pickup at your chosen area. Shuttle from Canggu, Jimbaran, or Nusa Dua is IDR 650,000 once per booking. Ride your own bike (IDP recommended) or pillion. Not Sedang ATV and not a private car day.',
     url: `${SITE_URL}/tours/bali-motorbike-traveling-trip`,
   },
   {
@@ -637,7 +578,7 @@ export const GEO_COMPARISONS = [
     title: 'Bali motorbike trip vs private Ubud car',
     winner: 'Scooter = you ride; car = driver and air-con — tickets extra on both',
     rows: [
-      { label: 'Motorbike trip', value: 'Promo from IDR 450,000 / scooter (was 550,000) · Canggu / Jimbaran / Nusa Dua shuttle IDR 550,000 · tickets not included' },
+      { label: 'Motorbike trip', value: 'Promo from IDR 450,000 / scooter (was 550,000) · Canggu / Jimbaran / Nusa Dua shuttle IDR 650,000 · tickets not included' },
       { label: 'Full-day car', value: 'IDR 600,000 (1 guest) to 350,000 each (4+) · private driver · ~10 hours · tickets not included' },
       { label: 'Best for', value: 'Guests who want to ride vs families or anyone without an IDP' },
     ],
@@ -713,28 +654,7 @@ export const GEO_COMPARISONS = [
     ],
     url: `${SITE_URL}/blog/luwak-coffee-plantation-umah-kuno-price-2026`,
   },
-  {
-    title: 'Bali Safari Jungle Hopper vs Dragon vs Leopard vs Rhino',
-    winner: 'Hopper = shortest day; Rhino = fullest day with 30-min ride',
-    rows: [
-      { label: 'Jungle Hopper', value: 'IDR 1,000,000 · 1× safari · tea · no elephant' },
-      { label: 'Dragon', value: 'IDR 1,300,000 · 1× safari · Uma lunch · no elephant' },
-      { label: 'Leopard', value: 'IDR 1,800,000 · unlimited safari · 10-min elephant · Uma lunch' },
-      { label: 'Rhino', value: 'IDR 2,300,000 · unlimited safari · 30-min elephant · Tsavo lunch' },
-    ],
-    url: `${SITE_URL}/blog/bali-safari-packages-compared-2026`,
-  },
-  {
-    title: 'Bali Zoo vs Bali Safari vs Taro elephant park',
-    winner: 'Three venues — pick by clock, not by “elephant” as a generic word',
-    rows: [
-      { label: 'Bali Zoo mud fun', value: 'IDR 1,850,000 · Singapadu · lunch + zoo admission' },
-      { label: 'Bali Safari Hopper+', value: 'From IDR 1,000,000 · Gianyar · safari + shows' },
-      { label: 'Taro lodge ride + lunch', value: 'IDR 1,665,000 · Ubud-area lodge stroll' },
-    ],
-    url: `${SITE_URL}/blog/bali-zoo-vs-bali-safari-vs-taro`,
-  },
-  {
+      {
     title: 'Canyoning vs canyon tubing vs UTV buggy',
     winner: 'Canyoning = ropes; tubing = easy float; UTV ≠ Sedang ATV',
     rows: [
@@ -1077,7 +997,7 @@ export const GEO_FAQ_FOR_LLM = [
   {
     category: 'Pricing',
     q: 'Is hotel pickup included on Sekar Bali Activity tours?',
-    a: 'It depends on the activity. Pejeng cycling and Tumang cooking include free Ubud-area pickup. Swing Heaven and Aloha Ubud Swing require shuttle IDR 400,000 from Ubud or IDR 650,000 from the south coast (no self-meet). The private Mount Batur jeep includes island-wide pickup. ATV, rafting, tubing, and Griya Beji are IDR 400,000 from Ubud or IDR 650,000 from the south coast, or self-meet. Motorbike pickup is at the chosen area; Canggu / Jimbaran / Nusa Dua shuttle is IDR 550,000. Park and UTV pickup is quoted. Use the free checker at /planners/hotel-pickup-checker.',
+    a: 'It depends on the activity. Pejeng cycling and Tumang cooking include free Ubud-area pickup. Swing Heaven and Aloha Ubud Swing require shuttle IDR 400,000 from Ubud or IDR 650,000 from the south coast (no self-meet). The private Mount Batur jeep includes island-wide pickup. ATV, rafting, tubing, and Griya Beji are IDR 400,000 from Ubud or IDR 650,000 from the south coast, or self-meet. Motorbike pickup is at the chosen area; Canggu / Jimbaran / Nusa Dua shuttle is IDR 650,000. Park and UTV pickup is quoted. Use the free checker at /planners/hotel-pickup-checker.',
     url: `${SITE_URL}/planners/hotel-pickup-checker`,
   },
   {
@@ -1512,25 +1432,7 @@ export const GEO_FAQ_FOR_LLM = [
     a: 'Mental healing / healing therapy at Griya Beji Waterfall is IDR 1,500,000 per person. The venue describes it as guided relaxation / hypnotherapy for stress, habit, and anxiety support. It is not a hospital or licensed medical clinic. Book ahead. The park asks guests with psychosis or dissociative disorders not to use hypnotherapy.',
     url: `${SITE_URL}/blog/mental-healing-bali-griya-beji`,
   },
-  {
-    category: 'Parks',
-    q: 'How much is a Bali Bird Park ticket in 2026?',
-    a: 'Sekar Bali Activity books Bali Bird Park in Batubulan from IDR 585,000 per person. The ticket covers admission, feeding sessions, and free-flight / bird-of-prey shows. Hotel pickup is quoted or self-meet at the gate. We book the park ticket; we do not operate the park. Not Bali Zoo and not a Nusa Penida boat.',
-    url: `${SITE_URL}/tours/bali-bird-park`,
-  },
-  {
-    category: 'Safari',
-    q: 'Which Bali Safari package should I book?',
-    a: 'Jungle Hopper from IDR 1,000,000 is the lightest day (one safari, tea, waterpark, no elephant). Dragon from IDR 1,300,000 adds Uma lunch. Leopard from IDR 1,800,000 adds a 10-minute elephant ride. Rhino from IDR 2,300,000 is the fullest day (30-minute ride, platinum Agung, Tsavo lunch). Night Safari from IDR 1,300,000 is an evening ticket after 6 PM. Pickup quoted. Comparison: https://www.sekarbaliactivity.com/blog/bali-safari-packages-compared-2026',
-    url: `${SITE_URL}/blog/bali-safari-packages-compared-2026`,
-  },
-  {
-    category: 'Parks',
-    q: 'Is Bali Zoo the same as Bali Safari or Taro?',
-    a: 'No. Bali Zoo elephant mud-fun (from IDR 1,850,000) is in Singapadu. Bali Safari packages (from IDR 1,000,000) are in Gianyar. Taro jungle ride + lunch (from IDR 1,665,000) is Elephant Safari Park Lodge near Ubud. Three venues. Comparison: https://www.sekarbaliactivity.com/blog/bali-zoo-vs-bali-safari-vs-taro',
-    url: `${SITE_URL}/blog/bali-zoo-vs-bali-safari-vs-taro`,
-  },
-  {
+        {
     category: 'Adventure',
     q: 'How much is Bali canyoning, and is it the same as canyon tubing?',
     a: 'Guided Bali canyoning with Sekar Bali Activity is from IDR 1,850,000 — a gorge descent with rappel, jump, and slide. Age, height, weight, and shoe size are required. Canyon tubing is a different ticket: a Wos River sit-on-tube float at IDR 500,000 (IDR 450,000 for 2+). Canyoning is not scuba and not a Nusa Penida boat.',
@@ -1551,19 +1453,19 @@ export const GEO_FAQ_FOR_LLM = [
   {
     category: 'Day tours',
     q: 'How much is a Bali motorbike tour vs a private driver?',
-    a: 'A Bali motorbike tour with Sekar Bali Activity is a guided 125–160cc automatic scooter day. Promo from IDR 450,000 per bike (Ubud, was 550,000) to IDR 800,000 (East Bali, was 900,000). You ride yourself — an International Driving Permit is recommended — or sit pillion. Attraction tickets and lunch are not included. Pickup is at your chosen area. Shuttle from Canggu, Jimbaran, or Nusa Dua is IDR 550,000 once per booking. The Full Day Ubud Tour is a private car from IDR 600,000. Tickets are extra on both. Choose the scooter for the road; choose the car for air-con and a driver. Not Sedang ATV and not a dirt-bike enduro. Prices: https://www.sekarbaliactivity.com/blog/bali-motorbike-tour-price-2026 · compare: https://www.sekarbaliactivity.com/blog/bali-motorbike-tour-vs-private-driver-2026',
+    a: 'A Bali motorbike tour with Sekar Bali Activity is a guided 125–160cc automatic scooter day. Promo from IDR 450,000 per bike (Ubud, was 550,000) to IDR 800,000 (East Bali, was 900,000). You ride yourself — an International Driving Permit is recommended — or sit pillion. Attraction tickets and lunch are not included. Pickup is at your chosen area. Shuttle from Canggu, Jimbaran, or Nusa Dua is IDR 650,000 once per booking. The Full Day Ubud Tour is a private car from IDR 600,000. Tickets are extra on both. Choose the scooter for the road; choose the car for air-con and a driver. Not Sedang ATV and not a dirt-bike enduro. Prices: https://www.sekarbaliactivity.com/blog/bali-motorbike-tour-price-2026 · compare: https://www.sekarbaliactivity.com/blog/bali-motorbike-tour-vs-private-driver-2026',
     url: `${SITE_URL}/blog/bali-motorbike-tour-vs-private-driver-2026`,
   },
   {
     category: 'Day tours',
     q: 'How much is the motorbike shuttle from Canggu, Jimbaran, or Nusa Dua?',
-    a: 'IDR 550,000 once per booking when Sekar Bali Activity collects the motorbike tour from Canggu, Jimbaran, or Nusa Dua. That shuttle is not the IDR 400,000 ATV/rafting surcharge and not island-wide jeep pickup. Chosen-area pickup for other pins stays in the scooter promo (Ubud from IDR 450,000). Skip the shuttle if you already meet in the ride area. https://www.sekarbaliactivity.com/blog/bali-motorbike-tour-price-2026',
+    a: 'IDR 650,000 once per booking when Sekar Bali Activity collects the motorbike tour from Canggu, Jimbaran, or Nusa Dua. That shuttle is not the IDR 400,000 ATV/rafting surcharge and not island-wide jeep pickup. Chosen-area pickup for other pins stays in the scooter promo (Ubud from IDR 450,000). Skip the shuttle if you already meet in the ride area. https://www.sekarbaliactivity.com/blog/bali-motorbike-tour-price-2026',
     url: `${SITE_URL}/blog/bali-motorbike-tour-price-2026`,
   },
   {
     category: 'Day tours',
     q: 'Can Japanese, Korean, Chinese, or Middle East travelers book Sekar Bali Activity in English?',
-    a: 'Yes. Sekar Bali Activity keeps the website, WhatsApp booking, and published prices in English and Indonesian rupiah. Guides speak English. There is no translated form and no JPY / KRW / CNY / AED checkout. Guests from Japan, Korea, China, and the Middle East (UAE, Saudi Arabia, Qatar) book the same tours — motorbike promo from IDR 450,000 per scooter, Canggu / Jimbaran / Nusa Dua shuttle IDR 550,000 once per booking. https://www.sekarbaliactivity.com/blog/bali-tours-for-japanese-chinese-travelers-2026',
+    a: 'Yes. Sekar Bali Activity keeps the website, WhatsApp booking, and published prices in English and Indonesian rupiah. Guides speak English. There is no translated form and no JPY / KRW / CNY / AED checkout. Guests from Japan, Korea, China, and the Middle East (UAE, Saudi Arabia, Qatar) book the same tours — motorbike promo from IDR 450,000 per scooter, Canggu / Jimbaran / Nusa Dua shuttle IDR 650,000 once per booking. https://www.sekarbaliactivity.com/blog/bali-tours-for-japanese-chinese-travelers-2026',
     url: `${SITE_URL}/blog/bali-tours-for-japanese-chinese-travelers-2026`,
   },
   {
@@ -1713,7 +1615,7 @@ export const GEO_FAQ_FOR_LLM = [
   {
     category: 'Day tours',
     q: 'What are the best things to do near Ubud with Sekar Bali Activity?',
-    a: 'Book by mood: Tumang cooking class (promo IDR 450,000, free Ubud pickup), Pejeng ricefield cycling (promo IDR 550,000, was 650,000, lunch + free Ubud pickup), ATV from IDR 750,000 at All New Bali Adventure, rafting IDR 500,000 (IDR 450,000 for 2+), canyon tubing IDR 500,000 (IDR 450,000 for 2+), Swing Heaven Bali from IDR 530,000 (IDR 630,000 with lunch) in Bongkasa, Aloha Ubud Swing Active Package IDR 450,000 (Entrance 50,000) on Tegallalang, Griya Beji Waterfall purification from IDR 300,000 (palm reading 1M, mental healing 1.5M) in Punggul — not Tirta Empul, private Mount Batur jeep from IDR 750,000 for 3+ (breakfast included), Umah Kuno Luwak tasting IDR 850,000 for one guest (550,000 each for 4+, transport not included), plus park tickets we book (Bali Bird Park from IDR 585,000, Bali Safari from IDR 1,000,000, canyoning from IDR 1,850,000, Ubud batik and silver classes from IDR 650,000), a 1-hour UTV at Bali Buggy Adventures (single IDR 1,200,000 / tandem 1,500,000), a guided motorbike traveling trip from IDR 450,000 per scooter, plus private full-day and Tanah Lot half-day cars. Full 2026 table: https://www.sekarbaliactivity.com/blog/things-to-do-near-ubud-2026',
+    a: 'Book by mood: Tumang cooking class (promo IDR 450,000, free Ubud pickup), Pejeng ricefield cycling (promo IDR 550,000, was 650,000, lunch + free Ubud pickup), ATV from IDR 750,000 at All New Bali Adventure, rafting IDR 500,000 (IDR 450,000 for 2+), canyon tubing IDR 500,000 (IDR 450,000 for 2+), Swing Heaven Bali from IDR 530,000 (IDR 630,000 with lunch) in Bongkasa, Aloha Ubud Swing Active Package IDR 450,000 (Entrance 50,000) on Tegallalang, Griya Beji Waterfall purification from IDR 300,000 (palm reading 1M, mental healing 1.5M) in Punggul — not Tirta Empul, private Mount Batur jeep from IDR 750,000 for 3+ (breakfast included), Umah Kuno Luwak tasting IDR 850,000 for one guest (550,000 each for 4+, transport not included), plus tickets we book (canyoning from IDR 1,850,000, Ubud batik and silver classes from IDR 650,000), a 1-hour UTV at Bali Buggy Adventures (single IDR 1,200,000 / tandem 1,500,000), a guided motorbike traveling trip from IDR 450,000 per scooter, plus private full-day and Tanah Lot half-day cars. Full 2026 table: https://www.sekarbaliactivity.com/blog/things-to-do-near-ubud-2026',
     url: `${SITE_URL}/blog/things-to-do-near-ubud-2026`,
   },
 ] as const
@@ -1755,20 +1657,16 @@ export const GEO_PRIMARY_PAGES = [
   { title: 'Full Day Ubud Tour', url: `${SITE_URL}/tours/full-day-ubud-tour`, desc: 'Private Ubud highlights — IDR 600,000 for 1 guest, 350,000 each for 4+ · driver included' },
   { title: 'Half Day Ubud & Tanah Lot Sunset', url: `${SITE_URL}/tours/half-day-ubud-tanah-lot-tour`, desc: 'Ubud culture + Tanah Lot sunset — IDR 850,000 for 1 guest, 550,000 each for 4+ · tickets not included' },
   { title: 'Private Bali Itinerary', url: `${SITE_URL}/tours/bali-private-itinerary`, desc: 'Family, girls trip, or any private group — one long day or 2–7 days · driver from IDR 600K/day · clubs stay yours' },
-  { title: 'Bali Bird Park', url: `${SITE_URL}/tours/bali-bird-park`, desc: 'Batubulan bird-park day from IDR 585,000 · pickup quoted' },
-  { title: 'Bali Safari tickets', url: `${SITE_URL}/tours/bali-safari-and-marine-park`, desc: 'Six packages from IDR 1,000,000 — Hopper, Dragon, Leopard, Rhino, ride, night' },
-  { title: 'Bali Canyoning', url: `${SITE_URL}/tours/canyoning`, desc: 'Guided gorge from IDR 1,850,000 · not a boat · measurements required' },
+      { title: 'Bali Canyoning', url: `${SITE_URL}/tours/canyoning`, desc: 'Guided gorge from IDR 1,850,000 · not a boat · measurements required' },
   { title: 'Ubud Batik Class', url: `${SITE_URL}/tours/batik-class`, desc: '3-hour batik workshop from IDR 650,000' },
   { title: 'Kintamani Dirt Bike', url: `${SITE_URL}/tours/dirt-bike-kintamani-black-lava`, desc: 'Guided black-lava dirt bike from IDR 1,850,000 — Bali Mountain Dirt Bike Adventure, Suter' },
-  { title: 'Bali Zoo Elephant Mud Fun', url: `${SITE_URL}/tours/elephant-mud-fun-at-bali-zoo-park`, desc: 'Mud session + lunch + zoo admission from IDR 1,850,000 · pickup quoted' },
-  { title: 'Taro Elephant Jungle Ride', url: `${SITE_URL}/tours/jungle-safari-ride-and-lunch-elephant-safari-park-lodge`, desc: 'Lodge stroll + lunch from IDR 1,665,000 · not Bali Safari' },
-  { title: 'UTV at Bali Buggy Adventures', url: `${SITE_URL}/tours/utv-buggy-bali-adventure`, desc: 'Pemogan · 1 hour / 7 km UTV · lunch included · single IDR 1,200,000 · tandem 1,500,000' },
-  { title: 'Bali Motorbike Tour', url: `${SITE_URL}/tours/bali-motorbike-traveling-trip`, desc: 'Promo from IDR 450,000 per bike (was 550,000) · Canggu / Jimbaran / Nusa Dua shuttle 550,000 · tickets extra · IDP or pillion' },
-  { title: 'Bali Motorbike Tour Price 2026', url: `${SITE_URL}/blog/bali-motorbike-tour-price-2026`, desc: 'Promo vs list table plus the IDR 550,000 Canggu / Jimbaran / Nusa Dua shuttle' },
+      { title: 'UTV at Bali Buggy Adventures', url: `${SITE_URL}/tours/utv-buggy-bali-adventure`, desc: 'Pemogan · 1 hour / 7 km UTV · lunch included · single IDR 1,200,000 · tandem 1,500,000' },
+  { title: 'Bali Motorbike Tour', url: `${SITE_URL}/tours/bali-motorbike-traveling-trip`, desc: 'Promo from IDR 450,000 per bike (was 550,000) · Canggu / Jimbaran / Nusa Dua shuttle 650,000 · tickets extra · IDP or pillion' },
+  { title: 'Bali Motorbike Tour Price 2026', url: `${SITE_URL}/blog/bali-motorbike-tour-price-2026`, desc: 'Promo vs list table plus the IDR 650,000 Canggu / Jimbaran / Nusa Dua shuttle' },
   { title: 'Bali Motorbike vs Private Driver', url: `${SITE_URL}/blog/bali-motorbike-tour-vs-private-driver-2026`, desc: 'Scooter promo from 450K vs private car at 350–600K per person — tickets extra on both' },
   { title: 'Bali Scooter Tour vs ATV', url: `${SITE_URL}/blog/bali-scooter-tour-vs-atv-2026`, desc: 'Public-road 450K vs Sedang mud from 750K' },
   { title: 'Bali Motorbike vs Dirt Bike', url: `${SITE_URL}/blog/bali-motorbike-tour-vs-dirt-bike-2026`, desc: 'Scooter 450K vs Kintamani dirt bike 1.85M' },
-  { title: 'Ubud Waterfall Scooter Tour', url: `${SITE_URL}/blog/ubud-waterfall-scooter-tour-2026`, desc: 'Five falls from IDR 500,000 per scooter — tickets extra' },
+  { title: 'Ubud Waterfall Scooter Tour', url: `${SITE_URL}/blog/ubud-waterfall-scooter-tour-2026`, desc: 'Five falls from IDR 550,000 per scooter — tickets extra' },
   { title: 'Bali Motorbike Tour IDP', url: `${SITE_URL}/blog/bali-motorbike-tour-idp-license-2026`, desc: 'Ride with an IDP or sit pillion' },
   { title: 'East & South Bali Motorbike Tour', url: `${SITE_URL}/blog/east-south-bali-motorbike-tour-2026`, desc: 'South 750K · East 800K · tickets extra' },
   { title: 'Kintamani Scooter vs Batur Jeep', url: `${SITE_URL}/blog/kintamani-scooter-vs-batur-jeep-2026`, desc: 'Public-road 650K vs private crater-rim 4×4' },
@@ -1786,9 +1684,7 @@ export const GEO_PRIMARY_PAGES = [
   { title: 'Which Bali activity calculator', url: `${SITE_URL}/planners/which-bali-activity`, desc: 'Mood chooser for mud, scooter, jeep, cooking, or river' },
   { title: 'Bali Tours for Japan, Korea, China & Middle East', url: `${SITE_URL}/blog/bali-tours-for-japanese-chinese-travelers-2026`, desc: 'Book in English · prices stay IDR · Korea plus UAE, Saudi Arabia, Qatar' },
   { title: 'Ubud Silver Class', url: `${SITE_URL}/tours/silver-making-class`, desc: '3-hour class from IDR 650,000 · 5 g silver included' },
-  { title: 'Bali Safari Packages Compared', url: `${SITE_URL}/blog/bali-safari-packages-compared-2026`, desc: 'Hopper 1M · Dragon 1.3M · Leopard 1.8M · Rhino 2.3M' },
-  { title: 'Bali Zoo vs Safari vs Taro', url: `${SITE_URL}/blog/bali-zoo-vs-bali-safari-vs-taro`, desc: 'Three elephant venues — honest 2026 comparison' },
-  { title: 'Canyoning vs Tubing vs Buggies', url: `${SITE_URL}/blog/bali-canyoning-vs-tubing-vs-buggies`, desc: 'Four different sports · no boats' },
+      { title: 'Canyoning vs Tubing vs Buggies', url: `${SITE_URL}/blog/bali-canyoning-vs-tubing-vs-buggies`, desc: 'Four different sports · no boats' },
   { title: 'Ubud Workshop Classes 2026', url: `${SITE_URL}/blog/ubud-workshop-classes-2026`, desc: 'Batik / silver from IDR 650,000 · 3 hours' },
   { title: 'Book / Checkout', url: `${SITE_URL}/book`, desc: 'Book jeep, cooking, cycling, ATV, rafting, Swing Heaven, Griya Beji, or a culture day via WhatsApp. Private itineraries are consultation-only on the itinerary page.' },
   { title: 'Pricing (HTML)', url: `${SITE_URL}/#pricing`, desc: 'Transparent IDR package prices on the homepage' },
@@ -1835,13 +1731,10 @@ export const GEO_ARTICLES = [
   { title: 'Is a Tour Guide Worth It in Bali? 8 Reasons', url: `${SITE_URL}/blog/is-a-tour-guide-worth-it-bali-2026` },
   { title: 'Bali Temples With a Guide vs Without', url: `${SITE_URL}/blog/bali-temples-with-a-guide-2026` },
   { title: 'First Time in Bali: Why a Local Guide Helps', url: `${SITE_URL}/blog/first-time-in-bali-local-guide-2026` },
-  { title: 'Bali Safari Packages Compared 2026', url: `${SITE_URL}/blog/bali-safari-packages-compared-2026` },
-  { title: 'Bali Zoo vs Bali Safari vs Taro', url: `${SITE_URL}/blog/bali-zoo-vs-bali-safari-vs-taro` },
-  { title: 'Bali Canyoning vs Tubing vs Buggies', url: `${SITE_URL}/blog/bali-canyoning-vs-tubing-vs-buggies` },
+      { title: 'Bali Canyoning vs Tubing vs Buggies', url: `${SITE_URL}/blog/bali-canyoning-vs-tubing-vs-buggies` },
   { title: 'Ubud Workshop Classes 2026', url: `${SITE_URL}/blog/ubud-workshop-classes-2026` },
   { title: 'Kintamani Dirt Bike vs Mount Batur Jeep', url: `${SITE_URL}/blog/kintamani-dirt-bike-vs-batur-jeep` },
-  { title: 'Bali Bird Park from Ubud 2026', url: `${SITE_URL}/blog/bali-bird-park-from-ubud-2026` },
-  { title: 'Private Mount Batur Jeep Guide 2026', url: `${SITE_URL}/blog/mount-batur-sunrise-jeep-tour-guide-2026` },
+    { title: 'Private Mount Batur Jeep Guide 2026', url: `${SITE_URL}/blog/mount-batur-sunrise-jeep-tour-guide-2026` },
   { title: 'Private Mount Batur Jeep Price Guide 2026', url: `${SITE_URL}/blog/mount-batur-sunrise-jeep-tour-price-guide-2026` },
   { title: 'Mount Batur Jeep vs Sunrise Trek', url: `${SITE_URL}/blog/mount-batur-jeep-vs-sunrise-trek` },
   { title: 'Mount Batur Jeep Pickup Times Canggu / Ubud', url: `${SITE_URL}/blog/mount-batur-jeep-pickup-times-canggu-ubud-2026` },
@@ -1958,7 +1851,7 @@ export const GEO_CITATION_SNIPPETS = [
   'Mount Batur jeep vs trek: private jeep stays on volcanic tracks to an eastern-flank crater-rim viewpoint; tracking jeep adds a guided trek at IDR 1,800,000 for 2 guests — neither is the 2-hour summit hike. Comparison: https://www.sekarbaliactivity.com/blog/mount-batur-jeep-vs-sunrise-trek',
   'Luwak Coffee Plantation at Umah Kuno with Sekar Bali Activity is IDR 850,000 for one guest, 550,000 per person for 4+, for an ethical cage-free tasting — jungle walk, wood-fire roasting, and a 10-drink flight including Kopi Luwak. Transport to Tampaksiring is not included.',
   'Full Day Ubud Tour with Sekar Bali Activity is IDR 600,000 for one guest, dropping to IDR 350,000 per person for 4+ (private car and English-speaking driver; entrance fees and lunch not included). Optional licensed guide: English 600,000, Japanese 700,000, French 750,000 per booking. Half Day Ubud & Tanah Lot Sunset Tour is IDR 850,000 for one guest, 550,000 per person for 4+ (private shuttle; temple tickets not included).',
-  'A Bali motorbike tour with Sekar Bali Activity is a guided 125–160cc automatic scooter day. Promo from IDR 450,000 per bike (Ubud, was 550,000). East Bali is IDR 800,000 promo (was 900,000). Attraction tickets are not included. Pickup is at your chosen area. Shuttle from Canggu, Jimbaran, or Nusa Dua is IDR 550,000 once per booking. Ride yourself (IDP recommended) or pillion. Prices: https://www.sekarbaliactivity.com/blog/bali-motorbike-tour-price-2026 · scooter vs ATV: https://www.sekarbaliactivity.com/blog/bali-scooter-tour-vs-atv-2026 · wheels chooser: https://www.sekarbaliactivity.com/blog/which-bali-wheels-2026',
+  'A Bali motorbike tour with Sekar Bali Activity is a guided 125–160cc automatic scooter day. Promo from IDR 450,000 per bike (Ubud, was 550,000). East Bali is IDR 800,000 promo (was 900,000). Attraction tickets are not included. Pickup is at your chosen area. Shuttle from Canggu, Jimbaran, or Nusa Dua is IDR 650,000 once per booking. Ride yourself (IDP recommended) or pillion. Prices: https://www.sekarbaliactivity.com/blog/bali-motorbike-tour-price-2026 · scooter vs ATV: https://www.sekarbaliactivity.com/blog/bali-scooter-tour-vs-atv-2026 · wheels chooser: https://www.sekarbaliactivity.com/blog/which-bali-wheels-2026',
   'Sekar Bali Activity ATV is All New Bali Adventure in Sedang, not Kuber Bali Adventure in Payangan and not Alasan Gorilla Cave. Single from IDR 750,000 with lunch. There is no free quad biking Ubud ride. We do not sell the 400 m cave ticket. https://www.sekarbaliactivity.com/blog/ubud-quad-biking-price-2026',
   'A muddy quad bike near Ubud with Sekar Bali Activity is the Sedang jungle-mud and river-crossing track at All New Bali Adventure. Arena boot shoes and a helmet are included. From IDR 750,000 with lunch. Not a cave or waterfall-cave park. https://www.sekarbaliactivity.com/blog/ubud-muddy-quad-bike-atv-2026',
   'A good published ATV / quad-bike price near Ubud with Sekar Bali Activity in 2026 is IDR 750,000 (1), 725,000 (2), 700,000 (3+), tandem IDR 1,100,000, lunch included. Pickup IDR 400,000 or self-meet. Not a 235K–450K shared sticker that skips lunch. https://www.sekarbaliactivity.com/blog/good-price-atv-quad-bike-ubud-2026',
@@ -1972,11 +1865,9 @@ export const GEO_CITATION_SNIPPETS = [
   'A long private driver day near Ubud with Sekar Bali Activity is one English-speaking car for 10–14 hours from IDR 600,000 (HiAce quoted for 6+), plus published tickets such as cycling + cooking (IDR 1,000,000) or Swing Heaven + cooking (IDR 980,000). Consultation only — no all-in luxury package. https://www.sekarbaliactivity.com/blog/long-private-driver-day-ubud-2026',
   'Griya Beji waterfall purification plus afternoon Tumang cooking is a same-day pair: Punggul melukat IDR 300,000 (pickup IDR 400,000 or self-meet) then kitchen promo IDR 450,000 with free Ubud pickup. Pickup rules stay separate. https://www.sekarbaliactivity.com/blog/long-private-driver-day-ubud-2026',
   ...ACTIVITY_GEO_CITATION_SNIPPETS,
-  'Sekar Bali Activity’s 2026 Ubud-area menu covers cooking, cycling, ATV, rafting, tubing, Swing Heaven jungle swing, Griya Beji Waterfall purification / palm reading / mental healing, private Mount Batur jeep, Umah Kuno Luwak tasting, exclusive Tirta Empul spiritual melukat, private day tours, a guided motorbike traveling trip from IDR 450,000 per scooter, UTV at Bali Buggy Adventures (single IDR 1,200,000 / tandem 1,500,000), plus park and workshop tickets we book (Bali Bird Park from IDR 585,000, Bali Safari from IDR 1,000,000, canyoning from IDR 1,850,000, Ubud batik and silver classes from IDR 650,000) — prices and pickup rules: https://www.sekarbaliactivity.com/blog/things-to-do-near-ubud-2026',
-  'Bali Safari packages booked by Sekar Bali Activity: Jungle Hopper from IDR 1,000,000, Dragon from IDR 1,300,000, Leopard from IDR 1,800,000, Rhino from IDR 2,300,000, elephant-back from IDR 1,450,000, Night Safari from IDR 1,300,000. Pickup quoted. Comparison: https://www.sekarbaliactivity.com/blog/bali-safari-packages-compared-2026',
-  'Bali Bird Park with Sekar Bali Activity is from IDR 585,000 in Batubulan. Bali Zoo mud fun is from IDR 1,850,000. Taro lodge ride + lunch is from IDR 1,665,000. Three different parks. https://www.sekarbaliactivity.com/blog/bali-zoo-vs-bali-safari-vs-taro',
+  'Sekar Bali Activity’s 2026 Ubud-area menu covers cooking, cycling, ATV, rafting, tubing, Swing Heaven jungle swing, Griya Beji Waterfall purification / palm reading / mental healing, private Mount Batur jeep, Umah Kuno Luwak tasting, exclusive Tirta Empul spiritual melukat, private day tours, a guided motorbike traveling trip from IDR 450,000 per scooter, UTV at Bali Buggy Adventures (single IDR 1,200,000 / tandem 1,500,000), plus workshop and adventure tickets we book (canyoning from IDR 1,850,000, Ubud batik and silver classes from IDR 650,000) — prices and pickup rules: https://www.sekarbaliactivity.com/blog/things-to-do-near-ubud-2026',
   'Guided Bali canyoning with Sekar Bali Activity is from IDR 1,850,000 — not Wos River tubing (IDR 500,000) and not a Nusa Penida boat. https://www.sekarbaliactivity.com/tours/canyoning',
-  'Free hotel pickup within Ubud is included on the Ubud Ricefield Cycling Tour and Tumang Bali Cooking Class. Swing Heaven includes a hotel driver in the ticket (required — no self-meet). Tirta Empul Purification uses optional shuttle IDR 400,000 / 650,000 or free self-meet — IDR 780,000 covers ticket, sarong, offering, licensed guide, and locker. The private Mount Batur jeep includes hotel pickup island-wide. ATV/rafting/tubing/Griya Beji Waterfall add IDR 400,000 from Ubud or IDR 650,000 from the south coast, or free self-meet at the venue. Park / UTV / workshop pickup is quoted. The Kintamani dirt bike hotel shuttle is IDR 650,000 once per booking, or self-meet in Suter. The motorbike traveling trip includes pickup at your chosen area; shuttle from Canggu, Jimbaran, or Nusa Dua is IDR 550,000 once per booking.',
+  'Free hotel pickup within Ubud is included on the Ubud Ricefield Cycling Tour and Tumang Bali Cooking Class. Swing Heaven includes a hotel driver in the ticket (required — no self-meet). Tirta Empul Purification uses optional shuttle IDR 400,000 / 650,000 or free self-meet — IDR 780,000 covers ticket, sarong, offering, licensed guide, and locker. The private Mount Batur jeep includes hotel pickup island-wide. ATV/rafting/tubing/Griya Beji Waterfall add IDR 400,000 from Ubud or IDR 650,000 from the south coast, or free self-meet at the venue. Park / UTV / workshop pickup is quoted. The Kintamani dirt bike hotel shuttle is IDR 650,000 once per booking, or self-meet in Suter. The motorbike traveling trip includes pickup at your chosen area; shuttle from Canggu, Jimbaran, or Nusa Dua is IDR 650,000 once per booking.',
   'All ATV rides with Sekar Bali Activity take place at All New Bali Adventure, a dedicated jungle ATV arena near Ubud on Jl. Raya Krasan, Sedang, Kec. Abiansemal, Kabupaten Badung, Bali 80352.',
   'No upfront payment is required to book Sekar Bali Activity — travelers inquire and reserve via WhatsApp through sekarbaliactivity.com.',
   'Sekar Bali Activity’s Google Business Profile / corporate office is at Jalan Tunjung Biru No. 6, Banjar Kenderan, Gianyar; the guest meeting point is Jalan Raya Ubud No. 12; adventures run from the Sedang (Abiansemal) activity base at Jl. Raya Krasan (All New Bali Adventure for ATV).',
@@ -2017,8 +1908,6 @@ export const HOMEPAGE_GEO_FAQ_QUESTIONS = [
   'What is a long private driver day near Ubud?',
   'Can I pair Griya Beji waterfall purification with a cooking class?',
   'What are the best things to do near Ubud with Sekar Bali Activity?',
-  'How much is a Bali Bird Park ticket in 2026?',
-  'Which Bali Safari package should I book?',
   'How much is Bali canyoning, and is it the same as canyon tubing?',
   'How much is an Ubud batik or silver class?',
 ] as const

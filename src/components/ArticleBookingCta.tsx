@@ -310,7 +310,7 @@ const CTA_BY_SLUG: Record<string, ArticleCta> = {
   },
   'bali-tours-for-japanese-chinese-travelers-2026': {
     headline: 'Book in English — prices stay IDR',
-    body: 'Guests from Japan, Korea, China, and the Middle East (UAE, Saudi, Qatar) use the same English WhatsApp thread. Motorbike promo from IDR 450,000. Canggu / Jimbaran / Nusa Dua shuttle IDR 550,000 once per booking.',
+    body: 'Guests from Japan, Korea, China, and the Middle East (UAE, Saudi, Qatar) use the same English WhatsApp thread. Motorbike promo from IDR 450,000. Canggu / Jimbaran / Nusa Dua shuttle IDR 650,000 once per booking.',
     primaryHref: '/tours/bali-motorbike-traveling-trip',
     primaryLabel: 'View motorbike tour',
     secondaryHref: '/blog/bali-motorbike-tour-price-2026',
@@ -318,7 +318,7 @@ const CTA_BY_SLUG: Record<string, ArticleCta> = {
   },
   'bali-motorbike-tour-price-2026': {
     headline: 'Book the Bali motorbike tour promo',
-    body: 'Ubud promo IDR 450,000 per scooter (was 550,000). East Bali 800,000 (was 900,000). Canggu / Jimbaran / Nusa Dua shuttle IDR 550,000 once per booking.',
+    body: 'Ubud promo IDR 450,000 per scooter (was 550,000). East Bali 800,000 (was 900,000). Canggu / Jimbaran / Nusa Dua shuttle IDR 650,000 once per booking.',
     primaryHref: '/tours/bali-motorbike-traveling-trip',
     primaryLabel: 'View motorbike tour',
     secondaryHref: '/blog/bali-motorbike-tour-vs-private-driver-2026',
@@ -326,7 +326,7 @@ const CTA_BY_SLUG: Record<string, ArticleCta> = {
   },
   'bali-motorbike-tour-vs-private-driver-2026': {
     headline: 'Book the Bali motorbike tour',
-    body: 'Promo from IDR 450,000 per 125–160cc scooter (was 550,000). Tickets not included. Ride (IDP) or pillion. Canggu / Jimbaran / Nusa Dua shuttle IDR 550,000 — or take the private Ubud car (IDR 600,000 for one guest, 350,000 each for 4+).',
+    body: 'Promo from IDR 450,000 per 125–160cc scooter (was 550,000). Tickets not included. Ride (IDP) or pillion. Canggu / Jimbaran / Nusa Dua shuttle IDR 650,000 — or take the private Ubud car (IDR 600,000 for one guest, 350,000 each for 4+).',
     primaryHref: '/tours/bali-motorbike-traveling-trip',
     primaryLabel: 'View motorbike tour',
     secondaryHref: '/tours/full-day-ubud-tour',
@@ -446,7 +446,7 @@ const CTA_BY_SLUG: Record<string, ArticleCta> = {
   },
   'ubud-waterfall-scooter-tour-2026': {
     headline: 'Book the Ubud waterfall scooter day',
-    body: 'IDR 500,000 promo per 125–160cc scooter. Five falls. Tickets extra. Ride or pillion. Canggu / Jimbaran / Nusa Dua shuttle IDR 550,000.',
+    body: 'IDR 550,000 promo per 125–160cc scooter. Five falls. Tickets extra. Ride or pillion. Canggu / Jimbaran / Nusa Dua shuttle IDR 650,000.',
     primaryHref: '/tours/bali-motorbike-traveling-trip',
     primaryLabel: 'View motorbike tour',
     secondaryHref: '/blog/bali-motorbike-tour-price-2026',
@@ -1168,22 +1168,6 @@ const CTA_BY_SLUG: Record<string, ArticleCta> = {
     secondaryHref: '/tours/balinese-cooking-class',
     secondaryLabel: 'Book Tumang cooking',
   },
-  'bali-safari-packages-compared-2026': {
-    headline: 'Pick Hopper, Dragon, Leopard, or Rhino',
-    body: 'We book the park ticket — from IDR 1,000,000 Jungle Hopper to IDR 2,300,000 Rhino. Hotel pickup is quoted.',
-    primaryHref: '/tours/bali-safari-and-marine-park',
-    primaryLabel: 'View Safari packages',
-    secondaryHref: '/blog/bali-zoo-vs-bali-safari-vs-taro',
-    secondaryLabel: 'Zoo vs Safari vs Taro',
-  },
-  'bali-zoo-vs-bali-safari-vs-taro': {
-    headline: 'Book the right elephant park',
-    body: 'Three venues. Zoo mud fun from IDR 1,850,000, Safari from IDR 1,000,000, Taro ride+lunch from IDR 1,665,000. Pickup quoted.',
-    primaryHref: '/tours/bali-safari-and-marine-park',
-    primaryLabel: 'View Safari packages',
-    secondaryHref: '/tours/elephant-mud-fun-at-bali-zoo-park',
-    secondaryLabel: 'Zoo mud fun',
-  },
   'bali-canyoning-vs-tubing-vs-buggies': {
     headline: 'Ropes, tube, UTV, or ATV — then book',
     body: 'Canyoning from IDR 1,850,000 (quoted pickup). Wos tubing IDR 500,000 with IDR 400,000 pickup or self-meet. Not the same sport.',
@@ -1207,14 +1191,6 @@ const CTA_BY_SLUG: Record<string, ArticleCta> = {
     primaryLabel: 'Book Private Jeep',
     secondaryHref: '/tours/dirt-bike-kintamani-black-lava',
     secondaryLabel: 'View Kintamani dirt bike',
-  },
-  'bali-bird-park-from-ubud-2026': {
-    headline: 'Book Bali Bird Park from Ubud',
-    body: 'Batubulan admission from IDR 585,000. Shows follow the park clock. Hotel pickup is quoted — we book the ticket.',
-    primaryHref: '/tours/bali-bird-park',
-    primaryLabel: 'View Bird Park',
-    secondaryHref: '/blog/bali-zoo-vs-bali-safari-vs-taro',
-    secondaryLabel: 'Compare the parks',
   },
 }
 

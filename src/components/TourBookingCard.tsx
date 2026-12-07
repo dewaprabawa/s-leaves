@@ -58,8 +58,6 @@ import {
   MELUKAT_PRICE_IDR,
 } from "@/data/cultureSales"
 import {
-  BALI_SAFARI_PRICES,
-  BALI_SAFARI_SLUG,
   KINTAMANI_DIRT_BIKE_ADDRESS,
   KINTAMANI_DIRT_BIKE_HOST,
   KINTAMANI_DIRT_BIKE_MAP_URL,
@@ -355,7 +353,6 @@ function buildTourConfigs(props: TourBookingCardProps): TourConfig[] {
       const isMorning = /morning/i.test(opt.name)
       const isPrivate = /private/i.test(opt.name)
       const isNight = /night/i.test(opt.name)
-      const isSafari = props.tourSlug === BALI_SAFARI_SLUG
       return {
         id: `${props.tourId}-opt-${index}`,
         title: opt.name,
@@ -365,8 +362,6 @@ function buildTourConfigs(props: TourBookingCardProps): TourConfig[] {
           ? ["08:00", "09:00"]
           : isNight
             ? ["17:00", "18:00"]
-            : isSafari
-              ? ["08:00", "09:00"]
             : isMorning
               ? ["08:30"]
               : isPrivate
@@ -398,7 +393,7 @@ function buildTourConfigs(props: TourBookingCardProps): TourConfig[] {
           ? {
               optionalAddons: [MOTORBIKE_SOUTH_SHUTTLE_ADDON],
               optionalAddonsIntro:
-                "Tick this if we collect you from Canggu, Jimbaran, or Nusa Dua. IDR 550,000 once per booking — not the IDR 400,000 ATV/rafting surcharge. Skip it when your pin is already in the ride area.",
+                "Tick this if we collect you from Canggu, Jimbaran, or Nusa Dua. IDR 650,000 once per booking — not the IDR 400,000 ATV/rafting surcharge. Skip it when your pin is already in the ride area.",
             }
           : {}),
       }
@@ -599,6 +594,15 @@ export default function TourBookingCard(props: TourBookingCardProps) {
             </p>
           ) : null}
           {props.tourSlug === "bali-atv-adventure" ? (
+            <p className="mt-2 text-sm font-semibold text-brand-green">Lunch included</p>
+          ) : null}
+          {props.tourSlug === "whitewater-rafting" ? (
+            <p className="mt-2 text-sm font-semibold text-brand-green">Lunch included</p>
+          ) : null}
+          {props.tourSlug === "atv-rafting-combo" ? (
+            <p className="mt-2 text-sm font-semibold text-brand-green">Lunch included on the ATV ticket and the rafting ticket</p>
+          ) : null}
+          {props.tourSlug === "bali-atv-adventure" ? (
             <p className="text-sm text-brand-green-light mt-1">
               Order <span className="font-semibold text-brand-green">single bikes, tandem bikes, or both</span> in one booking ·
               tandem {formatIdr(getListPrice("tandem-atv"))} for two sharing ·{" "}
@@ -688,11 +692,6 @@ export default function TourBookingCard(props: TourBookingCardProps) {
               Palm reading IDR 1,000,000 · mental healing IDR 1,500,000 · admission extra
             </p>
           ) : null}
-          {props.tourSlug === BALI_SAFARI_SLUG ? (
-            <p className="text-sm text-brand-green-light mt-1">
-              Hopper to Rhino · Night Safari {formatIdr(BALI_SAFARI_PRICES.night)} · pick a package
-            </p>
-          ) : null}
           {props.tourSlug === "balinese-cooking-class" ? (
             <p className="text-sm text-brand-green-light mt-1">
               Shared {formatIdr(COOKING_CLASS_PRICE_IDR)} (1–5) /{" "}
@@ -764,7 +763,11 @@ export default function TourBookingCard(props: TourBookingCardProps) {
                 >
                   <span className="text-sm font-semibold leading-snug text-brand-green">{option.title}</span>
                   <span className="shrink-0 whitespace-nowrap text-xs font-bold text-brand-green-light">
-                    {formatIdr(option.adultPrice)}
+                    {formatIdr(
+                      option.requiredDriverFeesIdr
+                        ? option.adultPrice + option.requiredDriverFeesIdr.ubud
+                        : option.adultPrice,
+                    )}
                   </span>
                 </button>
               ))}

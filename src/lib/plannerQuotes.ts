@@ -464,7 +464,7 @@ export function checkPickupRule(input: {
         feeIdr: 0,
         headline: 'Pickup at your chosen area is in the scooter promo',
         detail:
-          'Share the pin when you book. Attraction tickets stay extra. Add the IDR 550,000 shuttle only for Canggu, Jimbaran, or Nusa Dua collection.',
+          'Share the pin when you book. Attraction tickets stay extra. Add the IDR 650,000 shuttle only for Canggu, Jimbaran, or Nusa Dua collection.',
         tourHref: '/tours/bali-motorbike-traveling-trip',
         tourLabel: 'Motorbike money page',
         whatsappActivity: 'Bali motorbike tour — pickup at chosen area',
@@ -516,8 +516,8 @@ export function checkPickupRule(input: {
         headline: 'Pickup is quoted on WhatsApp',
         detail:
           'Park, workshop, and UTV tickets do not use free Ubud pickup or the IDR 400,000 adventure surcharge. We quote the transfer when you share the hotel pin. Kintamani dirt bike shuttle is IDR 650,000 once per booking.',
-        tourHref: input.activity === 'utv' ? '/tours/utv-buggy-bali-adventure' : '/tours/bali-bird-park',
-        tourLabel: input.activity === 'utv' ? 'UTV money page' : 'Bird Park money page',
+        tourHref: input.activity === 'utv' ? '/tours/utv-buggy-bali-adventure' : '/tours/canyoning',
+        tourLabel: input.activity === 'utv' ? 'UTV money page' : 'Canyoning money page',
         whatsappActivity:
           input.activity === 'utv' ? 'UTV at Bali Buggy Adventures — quote pickup' : 'Park ticket — quote pickup',
       }
@@ -569,7 +569,7 @@ export function chooseActivity(mood: ActivityMoodId): ActivityChoice {
         moodLabel,
         title: 'Bali motorbike traveling trip',
         fromPrice: MOTORBIKE_DESTINATIONS[0].priceIdr,
-        pickup: 'Pickup at your chosen area · south shuttle IDR 550,000',
+        pickup: 'Pickup at your chosen area · south shuttle IDR 650,000',
         why: 'Guided 125–160cc automatic on public roads. Tickets extra. Not ATV mud and not a private car.',
         tourHref: '/tours/bali-motorbike-traveling-trip',
         blogHref: '/blog/bali-motorbike-tour-price-2026',

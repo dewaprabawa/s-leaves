@@ -547,7 +547,7 @@ export default function TourBookingCard(props: TourBookingCardProps) {
         </div>
       </div>
 
-      <div className="space-y-6 rounded-2xl border border-[#ececec] bg-white p-6 shadow-sm md:p-7">
+      <div className="flex flex-col gap-6 rounded-2xl border border-[#ececec] bg-white p-6 shadow-sm md:p-7">
         {props.getYourGuideUrl && (
           <a
             href={props.getYourGuideUrl}
@@ -775,6 +775,7 @@ export default function TourBookingCard(props: TourBookingCardProps) {
           </div>
         ) : null}
 
+        <div className="space-y-3 lg:order-first">
         <p className="text-xs text-brand-green-light leading-relaxed">
           {isPrivateItinerary
             ? "Consultation only — there is no booking form or checkout for this itinerary. WhatsApp group type, dates, villa area, guest count, and your day list. We reply with a driver + activity quote. No payment to inquire."
@@ -828,6 +829,7 @@ export default function TourBookingCard(props: TourBookingCardProps) {
               />
             </>
           )}
+        </div>
         </div>
       </div>
 

@@ -70,9 +70,11 @@ import {
   UTV_BUGGY_GUEST_VIDEOS,
   UTV_BUGGY_MAP_URL,
   UTV_BUGGY_SINGLE_IDR,
+  UTV_BUGGY_SINGLE_LIST_IDR,
   UTV_BUGGY_SITE,
   UTV_BUGGY_SLUG,
   UTV_BUGGY_TANDEM_IDR,
+  UTV_BUGGY_TANDEM_LIST_IDR,
   UTV_BUGGY_VENUE,
 } from "@/data/utvBuggy"
 import {
@@ -4009,9 +4011,9 @@ Message WhatsApp with your **date, pickup pin, destination, ride or pillion**, a
     duration: UTV_BUGGY_DURATION,
     basePrice: UTV_BUGGY_SINGLE_IDR,
     recommendedByTravelersPercent: 96,
-    seoTitle: "UTV Buggy Bali | Single 1.2M · Tandem 1.5M",
+    seoTitle: "UTV Buggy Bali | Promo 850K · Tandem 1.1M",
     seoDescription:
-      "Bali Buggy Adventures in Pemogan: 1-hour 7 km UTV. Lunch included. Single IDR 1,200,000 · tandem 1,500,000. WhatsApp.",
+      "Bali Buggy Adventures in Pemogan: 1-hour 7 km UTV. Lunch included. Promo single IDR 850,000 · tandem 1,100,000. WhatsApp.",
     heroImage: {
       url: "/images/adventures/utv-buggy-ricefield.jpg",
       alt: "Two UTV buggies splashing through a muddy ricefield track in Bali",
@@ -4033,14 +4035,14 @@ Message WhatsApp with your **date, pickup pin, destination, ride or pillion**, a
       },
     ],
     shortDescription:
-      "Bali Buggy Adventures in Pemogan, South Denpasar. About 1 hour / 7 km automatic UTV. Lunch included. Single IDR 1,200,000 · tandem IDR 1,500,000.",
+      "Bali Buggy Adventures in Pemogan, South Denpasar. About 1 hour / 7 km automatic UTV. Lunch included. Promo single IDR 850,000 · tandem IDR 1,100,000.",
     heroVideos: [...UTV_BUGGY_GUEST_VIDEOS],
-    fullDescription: `**Want a 1-hour UTV, not a quad?** A **UTV buggy in Bali** with Sekar Bali Activity is a **sit-in automatic** ride at **[${UTV_BUGGY_VENUE}](${UTV_BUGGY_SITE})** in **Pemogan, South Denpasar** — about **1 hour on a 7 km** line: Crocodile Cave (Goa Buaya), water pits, rice fields, mud, circuit, fun speed, and jungle. Single **IDR ${UTV_BUGGY_SINGLE_IDR.toLocaleString("id-ID")}** (driver 17+). Tandem **IDR ${UTV_BUGGY_TANDEM_IDR.toLocaleString("id-ID")}** (passenger 6+). Lunch included. Guest ride clip sits under the hero photos.
+    fullDescription: `**Want a 1-hour UTV, not a quad?** A **UTV buggy in Bali** with Sekar Bali Activity is a **sit-in automatic** ride at **[${UTV_BUGGY_VENUE}](${UTV_BUGGY_SITE})** in **Pemogan, South Denpasar** — about **1 hour on a 7 km** line: Crocodile Cave (Goa Buaya), water pits, rice fields, mud, circuit, fun speed, and jungle. Promo single **IDR ${UTV_BUGGY_SINGLE_IDR.toLocaleString("id-ID")}** (was ${UTV_BUGGY_SINGLE_LIST_IDR.toLocaleString("id-ID")}; driver 17+). Tandem **IDR ${UTV_BUGGY_TANDEM_IDR.toLocaleString("id-ID")}** (was ${UTV_BUGGY_TANDEM_LIST_IDR.toLocaleString("id-ID")}; passenger 6+). Lunch included. Guest ride clip sits under the hero photos.
 
 > **Key Takeaways**
 > - **Machine:** sit-in **automatic UTV** (steering wheel + cabin) — **not** a Sedang sit-on ATV quad
 > - **Clock / distance:** about **1 hour** · **7 km** · Crocodile Cave water-gate, rice fields, mud, circuit, jungle
-> - **2026 price:** single **IDR ${UTV_BUGGY_SINGLE_IDR.toLocaleString("id-ID")}** · tandem **IDR ${UTV_BUGGY_TANDEM_IDR.toLocaleString("id-ID")}** · lunch in the ticket
+> - **2026 promo:** single **IDR ${UTV_BUGGY_SINGLE_IDR.toLocaleString("id-ID")}** (was ${UTV_BUGGY_SINGLE_LIST_IDR.toLocaleString("id-ID")}) · tandem **IDR ${UTV_BUGGY_TANDEM_IDR.toLocaleString("id-ID")}** (was ${UTV_BUGGY_TANDEM_LIST_IDR.toLocaleString("id-ID")}) · lunch in the ticket
 > - **Ages:** driver **17+** and able to drive · tandem passenger **6+**
 > - **Where:** ${UTV_BUGGY_ADDRESS} · hotel pickup **quoted** or self-meet
 
@@ -4052,11 +4054,11 @@ This is **not** [Sedang ATV](/tours/bali-atv-adventure) at All New Bali Adventur
 
 The published **7 km** line at Bali Buggy Adventures runs **Crocodile Cave (Goa Buaya)**, water pits, rice fields, mud, a speed circuit, and jungle. Crocodile Cave here is a **water-gate on the track**, not Kuber’s 400 m Payangan tunnel. Play the **guest ride clip** under the hero for real mud and ricefield pace before you WhatsApp.
 
-### 2026 prices
-| Rig | Price | Who |
-|-----|-------|-----|
-| **Single UTV** | **IDR ${UTV_BUGGY_SINGLE_IDR.toLocaleString("id-ID")}** | One rider (driver, 17+) |
-| **Tandem UTV** | **IDR ${UTV_BUGGY_TANDEM_IDR.toLocaleString("id-ID")}** | Two guests on one buggy (passenger 6+) |
+### 2026 promo prices
+| Rig | Promo | Was | Who |
+|-----|-------|-----|-----|
+| **Single UTV** | **IDR ${UTV_BUGGY_SINGLE_IDR.toLocaleString("id-ID")}** | ${UTV_BUGGY_SINGLE_LIST_IDR.toLocaleString("id-ID")} | One rider (driver, 17+) |
+| **Tandem UTV** | **IDR ${UTV_BUGGY_TANDEM_IDR.toLocaleString("id-ID")}** | ${UTV_BUGGY_TANDEM_LIST_IDR.toLocaleString("id-ID")} | Two guests on one buggy (passenger 6+) |
 
 ### Already included
 - Welcome drink
@@ -4135,7 +4137,7 @@ WhatsApp **date, guest count, and single or tandem**. No payment to inquire.`,
         id: "faq-utv-1",
         question: "How much is the UTV buggy?",
         answer:
-          "Single UTV is IDR 1,200,000 (one rider). Tandem is IDR 1,500,000 for two guests sharing one buggy. About 1 hour on a 7 km automatic track. Lunch (fried rice or fried noodles) is included. Pickup is quoted. WhatsApp — no payment to inquire.",
+          `Promo single UTV is IDR ${UTV_BUGGY_SINGLE_IDR.toLocaleString("id-ID")} (was ${UTV_BUGGY_SINGLE_LIST_IDR.toLocaleString("id-ID")}, one rider). Tandem is IDR ${UTV_BUGGY_TANDEM_IDR.toLocaleString("id-ID")} (was ${UTV_BUGGY_TANDEM_LIST_IDR.toLocaleString("id-ID")}) for two guests sharing one buggy. About 1 hour on a 7 km automatic track. Lunch (fried rice or fried noodles) is included. Pickup is quoted. WhatsApp — no payment to inquire.`,
       },
       {
         id: "faq-utv-2",

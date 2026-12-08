@@ -88,7 +88,7 @@ export const PLANNERS: Planner[] = [
       {
         question: 'Is a UTV the same as the Ubud ATV?',
         answer:
-          'No. Sedang ATV is a sit-on quad from IDR 750,000. Pemogan UTV is a sit-in hour from IDR 1,200,000. Full table: ATV vs UTV 2026.',
+          'No. Sedang ATV is a sit-on quad from IDR 750,000. Pemogan UTV is a sit-in hour from promo IDR 850,000. Full table: ATV vs UTV 2026.',
       },
       {
         question: 'What is the flagship adventure combo?',

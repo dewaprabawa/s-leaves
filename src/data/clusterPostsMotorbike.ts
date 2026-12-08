@@ -338,7 +338,7 @@ Book **Sedang ATV** when you want a **beginner mud morning**, lunch on the card,
 
 Book **Kuber directly** if the cave is the only reason you searched. We will not invent a tunnel on our tour page.
 
-Want **public roads** instead of any ATV? [Bali motorbike tour](/tours/bali-motorbike-traveling-trip) from **IDR 450,000**. [Scooter vs ATV](/blog/bali-scooter-tour-vs-atv-2026). Want a **south Denpasar UTV**? [Bali Buggy Adventures](/tours/utv-buggy-bali-adventure) — 1 hour / 7 km, single **IDR 1,200,000**. Machine compare: [ATV vs UTV](/blog/bali-atv-vs-utv-buggy-2026).
+Want **public roads** instead of any ATV? [Bali motorbike tour](/tours/bali-motorbike-traveling-trip) from **IDR 450,000**. [Scooter vs ATV](/blog/bali-scooter-tour-vs-atv-2026). Want a **south Denpasar UTV**? [Bali Buggy Adventures](/tours/utv-buggy-bali-adventure) — 1 hour / 7 km, promo single **IDR 850,000**. Machine compare: [ATV vs UTV](/blog/bali-atv-vs-utv-buggy-2026).
 
 ## How to book
 
@@ -354,17 +354,17 @@ Want **public roads** instead of any ATV? [Bali motorbike tour](/tours/bali-moto
     title: 'Which Bali Wheels to Book 2026: Scooter, ATV, UTV, Dirt Bike, Jeep',
     seoTitle: 'Which Bali Wheels 2026 | Scooter to Jeep',
     excerpt:
-      'Chooser for Bali scooter (from 450K), Sedang ATV (750K), UTV (1.2M), Kintamani dirt bike (1.85M), Batur jeep (from 750K). WhatsApp.',
+      'Chooser for Bali scooter (from 450K), Sedang ATV (750K), UTV promo (850K), Kintamani dirt bike (1.85M), Batur jeep (from 750K). WhatsApp.',
     publishedAt: '2026-09-28',
     author: 'Sekar Bali Activity',
     image: '/images/adventures/og-cover.jpg',
     content: `
-**Which Bali wheels should you book in 2026?** Sekar Bali Activity sells **five different machines**. A [motorbike tour](/tours/bali-motorbike-traveling-trip) is a **125–160cc scooter** on public roads from **IDR 450,000**. [ATV](/tours/bali-atv-adventure) is a **quad** on Sedang mud from **IDR 750,000**. [UTV](/tours/utv-buggy-bali-adventure) is a **1-hour / 7 km** automatic buggy in Pemogan — single **IDR 1,200,000**, tandem **IDR 1,500,000**. [Kintamani dirt bike](/tours/dirt-bike-kintamani-black-lava) from **IDR 1,850,000**. The [Batur jeep](/tours/batur-sunrise-jeep-tour) is a **private 4×4** you sit in — from **IDR 750,000** at 3+. WhatsApp — **no payment to inquire**.
+**Which Bali wheels should you book in 2026?** Sekar Bali Activity sells **five different machines**. A [motorbike tour](/tours/bali-motorbike-traveling-trip) is a **125–160cc scooter** on public roads from **IDR 450,000**. [ATV](/tours/bali-atv-adventure) is a **quad** on Sedang mud from **IDR 750,000**. [UTV](/tours/utv-buggy-bali-adventure) is a **1-hour / 7 km** automatic buggy in Pemogan — promo single **IDR 850,000**, tandem **IDR 1,100,000**. [Kintamani dirt bike](/tours/dirt-bike-kintamani-black-lava) from **IDR 1,850,000**. The [Batur jeep](/tours/batur-sunrise-jeep-tour) is a **private 4×4** you sit in — from **IDR 750,000** at 3+. WhatsApp — **no payment to inquire**.
 
 > **Key Takeaways**
 > - **Sightseeing:** scooter 450–800K or private car 350–600K per person
 > - **Mud morning:** Sedang ATV from 750K · lunch included
-> - **South Denpasar hour:** UTV 1.2–1.5M · not Sedang
+> - **South Denpasar hour:** UTV promo 850K–1.1M · not Sedang
 > - **Enduro:** Kintamani dirt bike from 1.85M · lunch included
 > - **Sunrise, no hike:** private jeep · breakfast included
 
@@ -376,7 +376,7 @@ Want **public roads** instead of any ATV? [Bali motorbike tour](/tours/bali-moto
 | Private Ubud car | **600,000** (1 guest) · **350,000** each (4+) | Sit; English driver | Hotel start | [Full-day car](/tours/full-day-ubud-tour) |
 | Sedang ATV | **750,000** / rider | Quad on jungle mud | **400,000** or self-meet | [ATV](/tours/bali-atv-adventure) |
 | Batur jeep | **950,000** (3+ sit-in) | Sit in a private 4×4 | Island-wide included | [Jeep](/tours/batur-sunrise-jeep-tour) |
-| UTV buggy | **1,200,000** single | 1 hr / 7 km automatic | Quoted | [UTV](/tours/utv-buggy-bali-adventure) |
+| UTV buggy | promo **850,000** single | 1 hr / 7 km automatic | Quoted | [UTV](/tours/utv-buggy-bali-adventure) |
 | Kintamani dirt bike | **1,850,000** | KLX 150–KTM 350 on lava | Shuttle **650,000** / booking | [Kintamani](/tours/dirt-bike-kintamani-black-lava) |
 
 Culture days without engines: [Tumang cooking](/tours/balinese-cooking-class) promo **IDR 450,000** (free Ubud pickup), [Pejeng cycling](/tours/ubud-ricefield-cycling-tour) promo **IDR 550,000** (was 650,000). Water: [rafting](/tours/whitewater-rafting) and [tubing](/tours/canyon-tubing) **IDR 500,000** (**450,000** for 2+). Full menu: [things to do near Ubud 2026](/blog/things-to-do-near-ubud-2026).

@@ -1,8 +1,13 @@
 /** Bali Buggy Adventures — 1-hour UTV, not Sedang ATV. */
 export const UTV_BUGGY_SLUG = "utv-buggy-bali-adventure"
 
-export const UTV_BUGGY_SINGLE_IDR = 1_200_000
-export const UTV_BUGGY_TANDEM_IDR = 1_500_000
+/** Previous published rates — show as compare-at / “was”. */
+export const UTV_BUGGY_SINGLE_LIST_IDR = 1_200_000
+export const UTV_BUGGY_TANDEM_LIST_IDR = 1_500_000
+
+/** Bookable promo rates. */
+export const UTV_BUGGY_SINGLE_IDR = 850_000
+export const UTV_BUGGY_TANDEM_IDR = 1_100_000
 
 export const UTV_BUGGY_VENUE = "Bali Buggy Adventures"
 export const UTV_BUGGY_AREA = "Pemogan · South Denpasar"

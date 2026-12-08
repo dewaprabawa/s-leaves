@@ -486,7 +486,7 @@ const CTA_BY_SLUG: Record<string, ArticleCta> = {
   },
   'bali-atv-vs-utv-buggy-2026': {
     headline: 'Book the quad or the sit-in hour',
-    body: 'Sedang ATV from IDR 750,000 (1.5-hour ride, pickup IDR 400,000 or self-meet). Pemogan UTV 1.2M single / 1.5M tandem (1 hour / 7 km, pickup quoted).',
+    body: 'Sedang ATV from IDR 750,000 (1.5-hour ride, pickup IDR 400,000 or self-meet). Pemogan UTV promo 850K single / 1.1M tandem (1 hour / 7 km, pickup quoted).',
     primaryHref: '/tours/bali-atv-adventure',
     primaryLabel: 'View Sedang ATV',
     secondaryHref: '/tours/utv-buggy-bali-adventure',
@@ -518,7 +518,7 @@ const CTA_BY_SLUG: Record<string, ArticleCta> = {
   },
   'which-bali-wheels-2026': {
     headline: 'Book the machine you actually want',
-    body: 'Scooter from IDR 450,000. ATV from 750,000. UTV 1.2M. Dirt bike from 1.85M. Jeep from 750,000 at 3+. One WhatsApp inbox.',
+    body: 'Scooter from IDR 450,000. ATV from 750,000. UTV promo 850K. Dirt bike from 1.85M. Jeep from 750,000 at 3+. One WhatsApp inbox.',
     primaryHref: '/tours/bali-motorbike-traveling-trip',
     primaryLabel: 'View motorbike tour',
     secondaryHref: '/tours/bali-atv-adventure',

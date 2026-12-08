@@ -11,7 +11,7 @@
 | Guest language | Machine | Our money URL | 2026 from-price |
 | --- | --- | --- | --- |
 | ATV / quad / muddy ATV | 4-wheel, Sedang jungle | `/tours/bali-atv-adventure` | IDR 750,000 single · 1,100,000 tandem |
-| UTV / buggy | 1 hr / 7 km, Pemogan | `/tours/utv-buggy-bali-adventure` | IDR 1,200,000 / 1,500,000 |
+| UTV / buggy | 1 hr / 7 km, Pemogan | `/tours/utv-buggy-bali-adventure` | promo IDR 850,000 / 1,100,000 |
 | Dirt bike / enduro | Off-road clutch | `/tours/dirt-bike-tabanan-day-night` · Kintamani | IDR 2,100,000 · 4,100,000 |
 | Motorbike / scooter tour | Public-road automatic | `/tours/bali-motorbike-traveling-trip` | IDR 450,000–800,000 / scooter |
 | Private car day | Driver, air-con | `/tours/full-day-ubud-tour` | IDR 600,000 / car |

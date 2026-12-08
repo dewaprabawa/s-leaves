@@ -313,7 +313,7 @@ export const TOUR_RELATED_GUIDES: Record<string, TourRelatedGuide[]> = {
     {
       title: 'ATV vs UTV buggy',
       href: '/blog/bali-atv-vs-utv-buggy-2026',
-      blurb: 'Sedang sit-on quad from 750K versus Pemogan sit-in hour from 1.2M.',
+      blurb: 'Sedang sit-on quad from 750K versus Pemogan sit-in hour promo from 850K.',
     },
     {
       title: 'Which Bali wheels',
@@ -1117,7 +1117,7 @@ export const TOUR_HOST_NOTES: Record<
   },
   'utv-buggy-bali-adventure': {
     title: 'From our booking desk',
-    body: 'Say single or tandem on WhatsApp — single is one rider at IDR 1,200,000, tandem is two on one buggy at IDR 1,500,000. The track is Bali Buggy Adventures in Pemogan, South Denpasar (Gg. Merta Shanti No.20 A). The driver must be 17+ and able to drive; a passenger can be 6+. About 1 hour on a 7 km automatic track, lunch included. Pickup is quoted.',
+    body: 'Say single or tandem on WhatsApp — promo single is one rider at IDR 850,000 (was 1,200,000), tandem is two on one buggy at IDR 1,100,000 (was 1,500,000). The track is Bali Buggy Adventures in Pemogan, South Denpasar (Gg. Merta Shanti No.20 A). The driver must be 17+ and able to drive; a passenger can be 6+. About 1 hour on a 7 km automatic track, lunch included. Pickup is quoted.',
   },
   'bali-motorbike-traveling-trip': {
     title: 'From our scooter guides',

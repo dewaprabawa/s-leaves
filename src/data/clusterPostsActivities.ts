@@ -256,7 +256,7 @@ Full menu: [things to do near Ubud 2026](/blog/things-to-do-near-ubud-2026).
 4. **[Private Batur jeep](/tours/batur-sunrise-jeep-tour)** — sunrise without the 2-hour summit hike · **2.3M for 2** sit-in · **2.85M for 3**
 5. **[Wos tubing](/tours/canyon-tubing)** — sit-on-tube · **500K** / **450K** for 2+
 6. **[Scooter tour](/tours/bali-motorbike-traveling-trip)** — promo from **450K** / bike · tickets extra
-7. **[UTV](/tours/utv-buggy-bali-adventure)** — Pemogan sit-in hour · **1.2M** / **1.5M** tandem
+7. **[UTV](/tours/utv-buggy-bali-adventure)** — Pemogan sit-in hour · promo **850K** / **1.1M** tandem
 
 This is **not** a “best adventures in all of Bali” list. Nusa Penida is a separate Sanur fast-boat day, not one of these Ubud rides. We do not run scuba or FINNS. We do not claim cheapest vs 235K–350K shared SERP stickers. The Penida prices are on [Nusa Penida day trip from Sanur](/tours/nusa-penida-day-trip).
 
@@ -548,7 +548,7 @@ Want mud and rapids the same day? [ATV + Ayung rafting](/tours/atv-rafting-combo
 | Half day + Tanah Lot | **850,000** (1) · **550,000** each (4+) | 6 hrs | Private shuttle · tickets not included | [Sunset tour](/tours/half-day-ubud-tanah-lot-tour) |
 | DPS → Ubud transfer | **700,000** / car | One way | Flight tracking | [Transfers](/transfers) |
 | Bali canyoning | **1,850,000** | Half / full day | Quoted | [Canyoning](/tours/canyoning) |
-| UTV Buggy Bali Adventure | **1,200,000** single · **1,500,000** tandem | 1 hr / 7 km | Quoted | [UTV](/tours/utv-buggy-bali-adventure) |
+| UTV Buggy Bali Adventure | promo **850,000** single · **1,100,000** tandem | 1 hr / 7 km | Quoted | [UTV](/tours/utv-buggy-bali-adventure) |
 | Bali motorbike tour | **450,000–800,000** promo / scooter | 8–10 hrs | Chosen area · Canggu/Jimbaran/Nusa Dua 650K | [Motorbike tour](/tours/bali-motorbike-traveling-trip) |
 | Ubud batik / silver class | **650,000** | 3 hrs | Quoted | [Workshops](/blog/ubud-workshop-classes-2026) |
 | Kintamani dirt bike | **1,850,000** | ~8 hrs | Shuttle 650K / booking | [Dirt bike](/tours/dirt-bike-kintamani-black-lava) |
@@ -599,7 +599,7 @@ Landing late? [DPS → Ubud private transfer](/transfers) from **IDR 700,000** p
 
 These are **workshop and adventure tickets we confirm on WhatsApp** — not our Sedang ATV arena. Pickup is **quoted**.
 
-**[Canyoning](/tours/canyoning)** from **IDR 1,850,000** is a gorge descent — not tubing, not a boat. **[UTV Buggy Bali Adventure](/tours/utv-buggy-bali-adventure)** is a 1-hour sit-in UTV — single **IDR 1,200,000**, tandem **IDR 1,500,000**. Guides: [ATV vs UTV](/blog/bali-atv-vs-utv-buggy-2026) · [canyoning vs tubing vs buggies](/blog/bali-canyoning-vs-tubing-vs-buggies).
+**[Canyoning](/tours/canyoning)** from **IDR 1,850,000** is a gorge descent — not tubing, not a boat. **[UTV Buggy Bali Adventure](/tours/utv-buggy-bali-adventure)** is a 1-hour sit-in UTV — promo single **IDR 850,000**, tandem **IDR 1,100,000**. Guides: [ATV vs UTV](/blog/bali-atv-vs-utv-buggy-2026) · [canyoning vs tubing vs buggies](/blog/bali-canyoning-vs-tubing-vs-buggies).
 
 **[Ubud workshops](/blog/ubud-workshop-classes-2026)** — **[batik](/tours/batik-class)** and **[silver making](/tours/silver-making-class)** from **IDR 650,000** (3 hours).
 

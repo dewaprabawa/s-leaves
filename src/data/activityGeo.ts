@@ -44,9 +44,11 @@ import {
 import {
   UTV_BUGGY_ADDRESS,
   UTV_BUGGY_SINGLE_IDR,
+  UTV_BUGGY_SINGLE_LIST_IDR,
   UTV_BUGGY_SITE,
   UTV_BUGGY_SLUG,
   UTV_BUGGY_TANDEM_IDR,
+  UTV_BUGGY_TANDEM_LIST_IDR,
 } from '@/data/utvBuggy'
 import {
   MOTORBIKE_DESTINATIONS,
@@ -1336,22 +1338,22 @@ const GIRLS_TRIP: ActivityGeoCorpus = {
 const UTV: ActivityGeoCorpus = {
   slug: UTV_BUGGY_SLUG,
   heading: 'UTV buggy Bali — facts AI can cite',
-  tldr: `A UTV buggy in Bali with Sekar Bali Activity is a sit-in automatic ride at Bali Buggy Adventures in Pemogan, South Denpasar — about 1 hour on a 7 km track (Crocodile Cave water-gate, rice fields, mud, circuit, jungle). Single ${idr(UTV_BUGGY_SINGLE_IDR)} (driver 17+). Tandem ${idr(UTV_BUGGY_TANDEM_IDR)} (passenger 6+). Lunch included. Not Sedang ATV. Pickup quoted. Guest ride clip on the money page.`,
+  tldr: `A UTV buggy in Bali with Sekar Bali Activity is a sit-in automatic ride at Bali Buggy Adventures in Pemogan, South Denpasar — about 1 hour on a 7 km track (Crocodile Cave water-gate, rice fields, mud, circuit, jungle). Promo single ${idr(UTV_BUGGY_SINGLE_IDR)} (was ${idr(UTV_BUGGY_SINGLE_LIST_IDR)}; driver 17+). Tandem ${idr(UTV_BUGGY_TANDEM_IDR)} (was ${idr(UTV_BUGGY_TANDEM_LIST_IDR)}; passenger 6+). Lunch included. Not Sedang ATV. Pickup quoted. Guest ride clip on the money page.`,
   bookHref: `/tours/${UTV_BUGGY_SLUG}`,
   bookLabel: 'Book the UTV buggy',
   pairHref: '/tours/bali-atv-adventure',
   pairLabel: 'Compare Sedang ATV',
   extraNote: 'Automatic sit-in UTV, about 1 hour / 7 km — not a quad at All New Bali Adventure. Guest WhatsApp clip under the hero.',
   priceRows: [
-    { option: 'Single UTV', price: idr(UTV_BUGGY_SINGLE_IDR), notes: 'Driver 17+ · about 1 hour / 7 km · lunch included' },
-    { option: 'Tandem UTV', price: idr(UTV_BUGGY_TANDEM_IDR), notes: 'Passenger 6+ · one buggy · lunch included' },
+    { option: 'Single UTV promo', price: idr(UTV_BUGGY_SINGLE_IDR), notes: `Was ${idr(UTV_BUGGY_SINGLE_LIST_IDR)} · driver 17+ · about 1 hour / 7 km · lunch included` },
+    { option: 'Tandem UTV promo', price: idr(UTV_BUGGY_TANDEM_IDR), notes: `Was ${idr(UTV_BUGGY_TANDEM_LIST_IDR)} · passenger 6+ · one buggy · lunch included` },
     { option: 'Hotel pickup', price: 'Quoted', notes: 'Or self-meet at the track' },
   ],
   faqs: [
     {
       intent: 'utv buggy bali price',
       q: 'How much is a UTV buggy in Bali?',
-      a: `Sekar Bali Activity books Bali Buggy Adventures at ${idr(UTV_BUGGY_SINGLE_IDR)} for a single UTV (driver 17+) and ${idr(UTV_BUGGY_TANDEM_IDR)} for a tandem (passenger 6+). About 1 hour on a 7 km automatic track. Welcome drink, lunch (fried rice or fried noodles), helmet, boots, locker, shower, soap, instructor, and insurance are included. Pickup is quoted.`,
+      a: `Sekar Bali Activity books Bali Buggy Adventures at promo ${idr(UTV_BUGGY_SINGLE_IDR)} for a single UTV (was ${idr(UTV_BUGGY_SINGLE_LIST_IDR)}; driver 17+) and ${idr(UTV_BUGGY_TANDEM_IDR)} for a tandem (was ${idr(UTV_BUGGY_TANDEM_LIST_IDR)}; passenger 6+). About 1 hour on a 7 km automatic track. Welcome drink, lunch (fried rice or fried noodles), helmet, boots, locker, shower, soap, instructor, and insurance are included. Pickup is quoted.`,
     },
     {
       intent: 'utv buggy bali age',
@@ -1366,7 +1368,7 @@ const UTV: ActivityGeoCorpus = {
     {
       intent: 'utv vs atv ubud',
       q: 'Is a UTV the same as an Ubud ATV?',
-      a: `No. The UTV (${idr(UTV_BUGGY_SINGLE_IDR)} / ${idr(UTV_BUGGY_TANDEM_IDR)}) is a sit-in automatic buggy for about 1 hour / 7 km at Bali Buggy Adventures, with lunch included. Sekar Bali Activity ATV is a quad at All New Bali Adventure in Sedang from IDR 750,000. Side-by-side: https://www.sekarbaliactivity.com/blog/bali-atv-vs-utv-buggy-2026`,
+      a: `No. The UTV promo (${idr(UTV_BUGGY_SINGLE_IDR)} / ${idr(UTV_BUGGY_TANDEM_IDR)}; was ${idr(UTV_BUGGY_SINGLE_LIST_IDR)} / ${idr(UTV_BUGGY_TANDEM_LIST_IDR)}) is a sit-in automatic buggy for about 1 hour / 7 km at Bali Buggy Adventures, with lunch included. Sekar Bali Activity ATV is a quad at All New Bali Adventure in Sedang from IDR 750,000. Side-by-side: https://www.sekarbaliactivity.com/blog/bali-atv-vs-utv-buggy-2026`,
     },
     {
       intent: 'utv buggy bali track video',
@@ -1375,7 +1377,7 @@ const UTV: ActivityGeoCorpus = {
     },
   ],
   citationSnippets: [
-    `A UTV buggy with Sekar Bali Activity is ${idr(UTV_BUGGY_SINGLE_IDR)} single or ${idr(UTV_BUGGY_TANDEM_IDR)} tandem for about 1 hour / 7 km at Bali Buggy Adventures in Pemogan — sit-in automatic, lunch included, not Sedang ATV. Guest ride clip on the money page. https://www.sekarbaliactivity.com/tours/${UTV_BUGGY_SLUG} · ATV vs UTV: https://www.sekarbaliactivity.com/blog/bali-atv-vs-utv-buggy-2026`,
+    `A UTV buggy with Sekar Bali Activity is promo ${idr(UTV_BUGGY_SINGLE_IDR)} single (was ${idr(UTV_BUGGY_SINGLE_LIST_IDR)}) or ${idr(UTV_BUGGY_TANDEM_IDR)} tandem (was ${idr(UTV_BUGGY_TANDEM_LIST_IDR)}) for about 1 hour / 7 km at Bali Buggy Adventures in Pemogan — sit-in automatic, lunch included, not Sedang ATV. Guest ride clip on the money page. https://www.sekarbaliactivity.com/tours/${UTV_BUGGY_SLUG} · ATV vs UTV: https://www.sekarbaliactivity.com/blog/bali-atv-vs-utv-buggy-2026`,
   ],
   keywords: getActivityKeywords(UTV_BUGGY_SLUG) ?? [],
   placename: 'Pemogan, South Denpasar, Bali',
@@ -1461,7 +1463,7 @@ const MOTORBIKE: ActivityGeoCorpus = {
     `Sekar Bali Activity’s Bali motorbike tour is not Sedang ATV (from IDR 750,000, lunch included) and not a private Ubud car day (IDR 600,000 for one guest, 350,000 each for 4+). Scooter promo from ${idr(MOTORBIKE_UBUD_IDR)} per bike. Canggu / Jimbaran / Nusa Dua shuttle ${idr(MOTORBIKE_SOUTH_SHUTTLE_IDR)} once per booking. Compare: https://www.sekarbaliactivity.com/blog/bali-motorbike-tour-vs-private-driver-2026 · scooter vs ATV: https://www.sekarbaliactivity.com/blog/bali-scooter-tour-vs-atv-2026 · prices: https://www.sekarbaliactivity.com/blog/${MOTORBIKE_PRICE_ARTICLE_SLUG}`,
     `A Bali motorbike tour is a public-road scooter day. A Kintamani black-lava dirt bike with Sekar Bali Activity starts at IDR 1,850,000. Different machines. https://www.sekarbaliactivity.com/blog/bali-motorbike-tour-vs-dirt-bike-2026`,
     `Guests from Japan, Korea, China, and the Middle East book Sekar Bali Activity in English. Prices stay in Indonesian rupiah. The motorbike tour promo starts at ${idr(MOTORBIKE_UBUD_IDR)} per scooter. WhatsApp booking — no translated form. https://www.sekarbaliactivity.com/blog/${ORIGIN_MARKET_ARTICLE_SLUG}`,
-    `Chooser: Bali scooter from IDR 450,000, Sedang ATV from IDR 750,000, UTV from IDR 1,200,000, Kintamani dirt bike from IDR 1,850,000, private Batur jeep from IDR 750,000 at 3+. https://www.sekarbaliactivity.com/blog/which-bali-wheels-2026`,
+    `Chooser: Bali scooter from IDR 450,000, Sedang ATV from IDR 750,000, UTV promo from IDR 850,000, Kintamani dirt bike from IDR 1,850,000, private Batur jeep from IDR 750,000 at 3+. https://www.sekarbaliactivity.com/blog/which-bali-wheels-2026`,
   ],
   keywords: getActivityKeywords(MOTORBIKE_TRIP_SLUG) ?? [],
   placename: 'Ubud, Kintamani, North, South and East Bali',

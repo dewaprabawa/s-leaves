@@ -4,19 +4,19 @@ export const PARK_WORKSHOP_CLUSTER_POSTS = [
   {
     slug: 'bali-atv-vs-utv-buggy-2026',
     title: 'Bali ATV vs UTV 2026: Sedang Quad or Pemogan Buggy?',
-    seoTitle: 'ATV vs UTV Bali 2026 | 750K or 1.2M',
+    seoTitle: 'ATV vs UTV Bali 2026 | 750K or 850K',
     excerpt:
-      'Sedang ATV from IDR 750,000 (sit-on quad, 1.5-hr ride) vs Pemogan UTV 1.2M single / 1.5M tandem (sit-in, 1 hr / 7 km). Honest 2026 compare.',
+      'Sedang ATV from IDR 750,000 (sit-on quad, 1.5-hr ride) vs Pemogan UTV promo 850K single / 1.1M tandem (sit-in, 1 hr / 7 km). Honest 2026 compare.',
     publishedAt: '2026-09-30',
     author: 'Sekar Bali Activity',
     image: '/images/adventures/atv-adventure.jpg',
     content: `
-**Should you book a Bali ATV or a UTV buggy?** They are different machines at different pins. [ATV at All New Bali Adventure](/tours/bali-atv-adventure) is a **sit-on quad** on **jungle mud and river crossings** in **Sedang, Abiansemal** — single from **IDR 750,000**, tandem **IDR 1,100,000**, **1.5-hour ride**, lunch included. Hotel pickup is **IDR 400,000** or free self-meet. [UTV at Bali Buggy Adventures](/tours/utv-buggy-bali-adventure) is a **sit-in automatic buggy** in **Pemogan, South Denpasar** — about **1 hour / 7 km**, single **IDR 1,200,000** (driver 17+), tandem **IDR 1,500,000** (passenger 6+), lunch included. Pickup is **quoted**. WhatsApp — **no payment to inquire**.
+**Should you book a Bali ATV or a UTV buggy?** They are different machines at different pins. [ATV at All New Bali Adventure](/tours/bali-atv-adventure) is a **sit-on quad** on **jungle mud and river crossings** in **Sedang, Abiansemal** — single from **IDR 750,000**, tandem **IDR 1,100,000**, **1.5-hour ride**, lunch included. Hotel pickup is **IDR 400,000** or free self-meet. [UTV at Bali Buggy Adventures](/tours/utv-buggy-bali-adventure) is a **sit-in automatic buggy** in **Pemogan, South Denpasar** — about **1 hour / 7 km**, promo single **IDR 850,000** (was 1,200,000; driver 17+), tandem **IDR 1,100,000** (was 1,500,000; passenger 6+), lunch included. Pickup is **quoted**. WhatsApp — **no payment to inquire**.
 
 > **Key Takeaways**
 > - **ATV:** sit-on quad · Sedang (near Ubud) · **1.5-hour ride** · from **750,000** · pickup **400,000** or self-meet
-> - **UTV:** sit-in automatic · Pemogan (south Denpasar) · **1 hour / 7 km** · **1,200,000** / **1,500,000** · pickup quoted
-> - Two ATV singles at the 2-rider tier: **1,450,000**. ATV tandem: **1,100,000**. Two UTV singles: **2,400,000**. UTV tandem: **1,500,000**
+> - **UTV:** sit-in automatic · Pemogan (south Denpasar) · **1 hour / 7 km** · promo **850,000** / **1,100,000** (was 1,200,000 / 1,500,000) · pickup quoted
+> - Two ATV singles at the 2-rider tier: **1,450,000**. ATV tandem: **1,100,000**. Two UTV singles: **1,700,000**. UTV tandem: **1,100,000**
 > - UTV **Crocodile Cave (Goa Buaya)** is a water-gate on the 7 km line — **not** Kuber’s 400 m Payangan cave
 > - Stay in Ubud → ATV. Stay south / near DPS → UTV
 
@@ -24,7 +24,7 @@ export const PARK_WORKSHOP_CLUSTER_POSTS = [
 
 | | [Sedang ATV](/tours/bali-atv-adventure) | [Pemogan UTV](/tours/utv-buggy-bali-adventure) |
 | --- | --- | --- |
-| From price | **750,000** / rider · tandem **1,100,000** / bike | **1,200,000** single · **1,500,000** tandem |
+| From price | **750,000** / rider · tandem **1,100,000** / bike | promo **850,000** single · **1,100,000** tandem |
 | What you ride | Sit-on four-wheel **quad** | Sit-in **automatic UTV** |
 | Where | All New Bali Adventure, Sedang | Bali Buggy Adventures, Pemogan |
 | Clock | **1.5-hour ride** (plus briefing and lunch) | About **1 hour** on **7 km** |
@@ -34,7 +34,7 @@ export const PARK_WORKSHOP_CLUSTER_POSTS = [
 | We operate? | Yes — Sedang arena | We book the seat |
 | Best when | Ubud stay · mud morning · river photos | South stay · one hour · sit-in cabin |
 
-Two guests who each want a throttle: two ATV singles are **IDR 1,450,000** at the 2-rider tier. Two UTV singles are **IDR 2,400,000**. Share one bike: ATV tandem **IDR 1,100,000** vs UTV tandem **IDR 1,500,000**. The ATV is the cheaper Ubud mud morning. The UTV is the shorter south-Denpasar hour.
+Two guests who each want a throttle: two ATV singles are **IDR 1,450,000** at the 2-rider tier. Two UTV singles are **IDR 1,700,000**. Share one bike: ATV tandem **IDR 1,100,000** vs UTV tandem **IDR 1,100,000**. The ATV is the cheaper Ubud mud morning. The UTV is the shorter south-Denpasar hour.
 
 ## Sit-on quad vs sit-in buggy
 
@@ -72,12 +72,12 @@ Do not book the UTV if you wanted a long jungle-quad morning near Ubud. Do not b
     title: 'Bali Canyoning vs Canyon Tubing vs UTV Buggy (2026)',
     seoTitle: 'Canyoning vs Tubing vs UTV | 2026',
     excerpt:
-      'Canyoning from IDR 1.85M, Wos tubing 500K, UTV 1.2M single / 1.5M tandem, Sedang ATV from 750K. Four different sports. WhatsApp booking.',
+      'Canyoning from IDR 1.85M, Wos tubing 500K, UTV promo 850K single / 1.1M tandem, Sedang ATV from 750K. Four different sports. WhatsApp booking.',
     publishedAt: '2026-09-23',
     author: 'Sekar Bali Activity',
     image: '/images/adventures/canyoning-waterfall.jpg',
     content: `
-**Canyoning, tubing, UTV, or ATV — which water or land day?** They are **four tickets**. **[Bali canyoning](/tours/canyoning)** from **IDR 1,850,000** is a **gorge descent** (rappel, jump, slide). **[Canyon tubing](/tours/canyon-tubing)** is **IDR 500,000** (**IDR 450,000** for 2+) — a sit-on-tube float on the **Wos River**. **[UTV Buggy Bali Adventure](/tours/utv-buggy-bali-adventure)** is a **1-hour sit-in UTV** — single **IDR 1,200,000**, tandem **IDR 1,500,000**. **[Sedang ATV](/tours/bali-atv-adventure)** starts at **IDR 750,000** at All New Bali Adventure. None of these is a Nusa Penida boat. WhatsApp — **no payment to inquire**.
+**Canyoning, tubing, UTV, or ATV — which water or land day?** They are **four tickets**. **[Bali canyoning](/tours/canyoning)** from **IDR 1,850,000** is a **gorge descent** (rappel, jump, slide). **[Canyon tubing](/tours/canyon-tubing)** is **IDR 500,000** (**IDR 450,000** for 2+) — a sit-on-tube float on the **Wos River**. **[UTV Buggy Bali Adventure](/tours/utv-buggy-bali-adventure)** is a **1-hour sit-in UTV** — promo single **IDR 850,000**, tandem **IDR 1,100,000**. **[Sedang ATV](/tours/bali-atv-adventure)** starts at **IDR 750,000** at All New Bali Adventure. None of these is a Nusa Penida boat. WhatsApp — **no payment to inquire**.
 
 > **Key Takeaways**
 > - Canyoning = ropes + water in a gorge · measurements required · age 8+
@@ -90,7 +90,7 @@ Do not book the UTV if you wanted a long jungle-quad morning near Ubud. Do not b
 
 | | Canyoning | Canyon tubing | UTV buggy | Sedang ATV |
 | --- | --- | --- | --- | --- |
-| From (IDR) | **1,850,000** | **500,000** · **450,000** for 2+ | **1,200,000** single · **1,500,000** tandem | **750,000** single |
+| From (IDR) | **1,850,000** | **500,000** · **450,000** for 2+ | promo **850,000** single · **1,100,000** tandem | **750,000** single |
 | What you do | Rappel / jump / slide | Sit on a tube | 7 km automatic UTV · lunch | Quad mud track |
 | Pickup | Quoted | **IDR 400,000** or self-meet | Quoted | **IDR 400,000** or self-meet |
 | We operate? | We book the seat | Yes (Wos River) | We book the seat | Yes (Sedang arena) |

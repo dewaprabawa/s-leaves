@@ -42,20 +42,24 @@ export default function JeepGeoBlock() {
           </h3>
         </div>
         <div className="overflow-x-auto">
-          <table className="w-full text-sm text-left">
+          <table className="w-full table-fixed text-sm text-left">
             <thead>
               <tr className="border-b border-brand-green/10 text-brand-green-light">
-                <th className="px-4 py-2.5 font-semibold">Option</th>
-                <th className="px-4 py-2.5 font-semibold">Price</th>
-                <th className="px-4 py-2.5 font-semibold hidden sm:table-cell">Notes</th>
+                <th className="w-1/2 px-3 py-2.5 font-semibold sm:w-[38%] sm:px-4">Option</th>
+                <th className="w-1/2 px-3 py-2.5 font-semibold sm:w-[32%] sm:px-4">Price</th>
+                <th className="hidden px-4 py-2.5 font-semibold sm:table-cell sm:w-[30%]">Notes</th>
               </tr>
             </thead>
             <tbody>
               {JEEP_PRICE_ROWS.map((row) => (
                 <tr key={row.option} className="border-b border-brand-green/5 last:border-0">
-                  <td className="px-4 py-2.5 font-semibold text-brand-green">{row.option}</td>
-                  <td className="px-4 py-2.5 text-brand-green whitespace-nowrap">{row.price}</td>
-                  <td className="px-4 py-2.5 text-brand-green-light hidden sm:table-cell">
+                  <td className="break-words px-3 py-2.5 font-semibold text-brand-green sm:px-4">
+                    {row.option}
+                  </td>
+                  <td className="break-words px-3 py-2.5 text-brand-green sm:px-4 sm:whitespace-nowrap">
+                    {row.price}
+                  </td>
+                  <td className="hidden px-4 py-2.5 text-brand-green-light sm:table-cell">
                     {row.notes}
                   </td>
                 </tr>

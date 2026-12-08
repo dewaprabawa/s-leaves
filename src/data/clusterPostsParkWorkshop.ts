@@ -40,7 +40,7 @@ Two guests who each want a throttle: two ATV singles are **IDR 1,450,000** at th
 
 An **ATV** is a quad you straddle. You feel every rut. Guides brief on flat ground, then you hit jungle mud and river crossings. No bike licence. First-timer notes: [Bali ATV for beginners](/blog/bali-atv-for-beginners-first-time-guide). Single vs share: [tandem ATV price](/blog/tandem-atv-ubud-price).
 
-A **UTV** is a sit-in automatic with a steering wheel and a cabin. You drive (17+) or ride as passenger (6+). The published 7 km line is Crocodile Cave (Goa Buaya), water pits, rice fields, mud, circuit, fun speed, and jungle. That cave is a **water-gate on the track**, not a 400 m tunnel in Payangan.
+A **UTV** is a sit-in automatic with a steering wheel and a cabin. You drive (17+) or ride as passenger (6+). The published 7 km line is Crocodile Cave (Goa Buaya), water pits, rice fields, mud, circuit, fun speed, and jungle. That cave is a **water-gate on the track**, not a 400 m tunnel in Payangan. A **guest ride clip** sits under the hero on the [UTV money page](/tours/utv-buggy-bali-adventure) if you want to see the pace before WhatsApp.
 
 ## Sedang vs Pemogan
 

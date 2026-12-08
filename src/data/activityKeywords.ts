@@ -778,8 +778,10 @@ export const PARK_WORKSHOP_KEYWORD_CLUSTERS: Record<string, KeywordCluster> = {
       'UTV buggy Bali price',
       'single UTV buggy Bali',
       'tandem UTV buggy Bali',
+      'UTV buggy Bali track',
+      'Bali Buggy Adventures Pemogan',
     ],
-    compare: ['UTV vs ATV Ubud'],
+    compare: ['UTV vs ATV Ubud', 'UTV vs ATV Bali'],
   },
   'dirt-bike-kintamani-black-lava': {
     head: ['Kintamani dirt bike', 'Bali enduro Kintamani', 'black lava dirt bike Bali'],

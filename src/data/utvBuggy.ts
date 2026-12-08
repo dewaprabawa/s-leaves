@@ -18,3 +18,12 @@ export const UTV_BUGGY_PASSENGER_MIN_AGE = 6
 
 export const UTV_BUGGY_TRACK =
   "Crocodile Cave, water pits, rice fields, mud, circuit, fun speed, and jungle"
+
+/** Guest WhatsApp clip of the Pemogan UTV line — shown under the tour hero. */
+export const UTV_BUGGY_GUEST_VIDEOS = [
+  {
+    url: "https://ozlaogfktmmzyjml.public.blob.vercel-storage.com/WhatsApp%20Video%202026-12-08%20at%2011.34.45.mp4",
+    label: "Bali Buggy Adventures UTV — guest ride clip (Pemogan 7 km track)",
+    poster: "/images/adventures/utv-buggy-ricefield.jpg",
+  },
+] as const

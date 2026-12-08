@@ -67,6 +67,7 @@ import {
   UTV_BUGGY_ADDRESS,
   UTV_BUGGY_AREA,
   UTV_BUGGY_DURATION,
+  UTV_BUGGY_GUEST_VIDEOS,
   UTV_BUGGY_MAP_URL,
   UTV_BUGGY_SINGLE_IDR,
   UTV_BUGGY_SITE,
@@ -4033,11 +4034,23 @@ Message WhatsApp with your **date, pickup pin, destination, ride or pillion**, a
     ],
     shortDescription:
       "Bali Buggy Adventures in Pemogan, South Denpasar. About 1 hour / 7 km automatic UTV. Lunch included. Single IDR 1,200,000 · tandem IDR 1,500,000.",
-    fullDescription: `**Want a 1-hour UTV, not a quad?** We book **[${UTV_BUGGY_VENUE}](${UTV_BUGGY_SITE})** in **Pemogan, South Denpasar** — an **automatic** sit-in UTV on a **7 km** line: Crocodile Cave (Goa Buaya), water pits, rice fields, mud, circuit, fun speed, and jungle.
+    heroVideos: [...UTV_BUGGY_GUEST_VIDEOS],
+    fullDescription: `**Want a 1-hour UTV, not a quad?** A **UTV buggy in Bali** with Sekar Bali Activity is a **sit-in automatic** ride at **[${UTV_BUGGY_VENUE}](${UTV_BUGGY_SITE})** in **Pemogan, South Denpasar** — about **1 hour on a 7 km** line: Crocodile Cave (Goa Buaya), water pits, rice fields, mud, circuit, fun speed, and jungle. Single **IDR ${UTV_BUGGY_SINGLE_IDR.toLocaleString("id-ID")}** (driver 17+). Tandem **IDR ${UTV_BUGGY_TANDEM_IDR.toLocaleString("id-ID")}** (passenger 6+). Lunch included. Guest ride clip sits under the hero photos.
+
+> **Key Takeaways**
+> - **Machine:** sit-in **automatic UTV** (steering wheel + cabin) — **not** a Sedang sit-on ATV quad
+> - **Clock / distance:** about **1 hour** · **7 km** · Crocodile Cave water-gate, rice fields, mud, circuit, jungle
+> - **2026 price:** single **IDR ${UTV_BUGGY_SINGLE_IDR.toLocaleString("id-ID")}** · tandem **IDR ${UTV_BUGGY_TANDEM_IDR.toLocaleString("id-ID")}** · lunch in the ticket
+> - **Ages:** driver **17+** and able to drive · tandem passenger **6+**
+> - **Where:** ${UTV_BUGGY_ADDRESS} · hotel pickup **quoted** or self-meet
 
 **Track / self-meet:** ${UTV_BUGGY_ADDRESS}. [Open in Maps](${UTV_BUGGY_MAP_URL}). Hotel pickup is **quoted** — do not assume it is in the from-price.
 
 This is **not** [Sedang ATV](/tours/bali-atv-adventure) at All New Bali Adventure. Side-by-side: [ATV vs UTV](/blog/bali-atv-vs-utv-buggy-2026).
+
+### What does the UTV track look like?
+
+The published **7 km** line at Bali Buggy Adventures runs **Crocodile Cave (Goa Buaya)**, water pits, rice fields, mud, a speed circuit, and jungle. Crocodile Cave here is a **water-gate on the track**, not Kuber’s 400 m Payangan tunnel. Play the **guest ride clip** under the hero for real mud and ricefield pace before you WhatsApp.
 
 ### 2026 prices
 | Rig | Price | Who |
@@ -4069,6 +4082,7 @@ WhatsApp **date, guest count, and single or tandem**. No payment to inquire.`,
       "Crocodile Cave, rice fields, mud, circuit, fun speed, jungle",
       "Lunch (fried rice / fried noodles) plus welcome drink, locker, shower",
       "Driver 17+ · passenger 6+ · not Sedang ATV",
+      "Guest ride clip on this page",
     ],
     included: [
       "Welcome drink",
@@ -4152,6 +4166,12 @@ WhatsApp **date, guest count, and single or tandem**. No payment to inquire.`,
         question: "Is hotel pickup included?",
         answer:
           "Usually not in the from-price. We quote a private driver or you self-meet. Say your hotel area on WhatsApp.",
+      },
+      {
+        id: "faq-utv-7",
+        question: "What does the UTV ride look like?",
+        answer:
+          "About 1 hour on a 7 km automatic track at Bali Buggy Adventures in Pemogan: Crocodile Cave water-gate, water pits, rice fields, mud, circuit, fun speed, and jungle. A guest WhatsApp ride clip plays under the hero photos on this page so you can see the pace before you book.",
       },
     ],
     reviews: [],

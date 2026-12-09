@@ -247,7 +247,6 @@ export function BookingPopup({
   const [mounted, setMounted] = useState(false);
   const [guestName, setGuestName] = useState("");
   const [guestEmail, setGuestEmail] = useState("");
-  const [guestType, setGuestType] = useState<"Adult" | "Child">("Adult");
   const [adults, setAdults] = useState(2);
   const [kids, setKids] = useState(0);
   const [childrenAges, setChildrenAges] = useState("");
@@ -293,7 +292,6 @@ export function BookingPopup({
       setSelectedTourId(tour.id);
       setGuestName("");
       setGuestEmail("");
-      setGuestType("Adult");
       setAdults(Math.max(tour.minPax, 1));
       setKids(0);
       setChildrenAges("");
@@ -483,7 +481,6 @@ export function BookingPopup({
   const hasKidPricing = activeTour.kidPrice !== null && activeTour.kidPrice !== undefined;
   const totalPax = adults + kids;
   const isTandem = activeTour.id === 'tandem-atv';
-  /** ATV uses bike counts / child seats — hide the Adult/Child “You are” toggle. */
   const isAtvBooking =
     isAtvFleetMix ||
     activeTour.id === 'atv-fleet' ||
@@ -492,7 +489,6 @@ export function BookingPopup({
     activeTour.pricingActivityId === 'single-atv' ||
     activeTour.pricingActivityId === 'tandem-atv' ||
     Boolean(activeTour.id?.startsWith('atv-premium'))
-  const invoiceGuestType = isAtvBooking ? 'Adult' : guestType
 
   const mixOptions =
     MIX_ADDON_OPTIONS[
@@ -949,7 +945,6 @@ export function BookingPopup({
         year: 'numeric',
       }),
       guestName: guestName.trim(),
-      guestType: invoiceGuestType,
       adults,
       children: kids,
       childrenAges: kids > 0 ? childrenAges.trim() || undefined : undefined,
@@ -1431,27 +1426,6 @@ export function BookingPopup({
                   className="w-full bg-white border border-brand-green/20 rounded-xl px-4 py-3 text-brand-green font-medium focus:outline-none focus:ring-2 focus:ring-brand-green shadow-sm"
                 />
               </div>
-              {!isAtvBooking ? (
-              <div className="sm:col-span-2">
-                <label className="block text-brand-green font-bold text-sm mb-2">You are *</label>
-                <div className="flex gap-2">
-                  {(["Adult", "Child"] as const).map((type) => (
-                    <button
-                      key={type}
-                      type="button"
-                      onClick={() => setGuestType(type)}
-                      className={`flex-1 py-3 rounded-xl font-bold text-sm border transition-colors ${
-                        guestType === type
-                          ? "bg-brand-green text-sand border-brand-green"
-                          : "bg-white text-brand-green border-brand-green/20 hover:bg-sand"
-                      }`}
-                    >
-                      {type}
-                    </button>
-                  ))}
-                </div>
-              </div>
-              ) : null}
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4">

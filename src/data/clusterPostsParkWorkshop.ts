@@ -366,4 +366,138 @@ This booking is **full day only**. Specialist shops sometimes sell half-day colu
 **Ready?** Book the [Kintamani dirt bike](/tours/dirt-bike-kintamani-black-lava).
 `,
   },
+  {
+    slug: 'bali-dirt-bike-packages-2026',
+    title: 'Bali Dirt Bike Packages 2026: Every BMDB Route From 1.5M',
+    seoTitle: 'Bali Dirt Bike Packages 2026 | From 1.5M',
+    excerpt:
+      'Bali Mountain Dirt Bike Adventure routes we book: black lava, forest, Agung, savana, sunrise, 2–3 day, and riding course. From IDR 1.5M. Shuttle rules included.',
+    publishedAt: '2026-12-10',
+    author: 'Sekar Bali Activity',
+    image: '/images/adventures/dirt-bike-black-lava-drift-wide.jpg',
+    content: `
+**Which Bali Mountain Dirt Bike package should you book?** Sekar Bali Activity books the full **Bali Mountain Dirt Bike Adventure** ladder — day routes from **IDR 1,850,000**, a **riding course** from **IDR 1,500,000**, plus **2-day** and **3-day** expeditions. Day tours include gear, lunch, and bike insurance; **hotel pick-up is not included** (shuttle **IDR 650,000** or self-meet). Multi-day and the course bake transfer into the published rate. WhatsApp — **no payment to inquire**.
+
+> **Key Takeaways**
+> - Day routes from **1,850,000** · course from **1,500,000** · 2-day from **4,000,000** · 3-day from **6,000,000**
+> - Day tours: shuttle **650,000** optional · solo **+200,000**
+> - Multi-day / course: hotel transfer in the package
+> - Same host · different tracks
+
+## Package table (2026)
+
+| Package | From (IDR) | Pickup | Book |
+| --- | --- | --- | --- |
+| [Black lava](/tours/dirt-bike-kintamani-black-lava) | **1,850,000** | Shuttle 650K or self-meet | Full-day classic |
+| [Kintamani forest](/tours/dirt-bike-kintamani-forest) | **1,850,000** | Shuttle 650K or self-meet | Pine / Abang Hill |
+| [Agung red river](/tours/dirt-bike-agung-red-river) | **1,850,000** | Shuttle 650K or self-meet | East Bali red earth |
+| [Savana & beach](/tours/dirt-bike-savana-beach) | **1,850,000** | Shuttle 650K or self-meet | Wide open lanes |
+| [Batur sunrise](/tours/dirt-bike-batur-sunrise) | **1,850,000** | Shuttle 650K or self-meet | Lava at sunrise |
+| [2-day ride](/tours/dirt-bike-bali-2-days) | **4,000,000** | In package | + hotel night |
+| [3-day ride](/tours/dirt-bike-bali-3-days) | **6,000,000** | In package | + 2 hotel nights |
+| [Riding course](/tours/dirt-bike-riding-course) | **1,500,000** | In package | 3–5 hr lessons |
+
+## Day-tour bike ladder
+
+| Bike | Day price (IDR) |
+| --- | --- |
+| KLX / CRF 150cc | **1,850,000** |
+| KLX 230cc | **2,500,000** |
+| YZ 250 / KTM 250–350 | **3,600,000** |
+
+Black-lava ticket also lists kids **75cc at IDR 1,500,000** and YZ at **IDR 3,500,000** on that page’s published ladder.
+
+## How to choose
+
+| You want… | Book |
+| --- | --- |
+| Open volcanic sand | [Black lava](/tours/dirt-bike-kintamani-black-lava) or [sunrise](/tours/dirt-bike-batur-sunrise) |
+| Pine forest + lake views | [Kintamani forest](/tours/dirt-bike-kintamani-forest) |
+| Red earth + river | [Agung red river](/tours/dirt-bike-agung-red-river) |
+| Wide beginner-friendly lanes | [Savana & beach](/tours/dirt-bike-savana-beach) |
+| Overnight enduro | [2-day](/tours/dirt-bike-bali-2-days) or [3-day](/tours/dirt-bike-bali-3-days) |
+| Never clutched before | [Riding course](/tours/dirt-bike-riding-course) first |
+
+## Not the jeep and not Sedang ATV
+
+The [private Mount Batur jeep](/tours/batur-sunrise-jeep-tour) is a 4×4 you sit in. [Sedang ATV](/tours/bali-atv-adventure) is a four-wheel quad with no clutch. Every row above is a **geared dirt bike** with **Bali Mountain Dirt Bike Adventure**.
+
+**Ready?** Start with the [package you want](/tours/dirt-bike-kintamani-black-lava) or send the table on WhatsApp.
+`,
+  },
+  {
+    slug: 'bali-dirt-bike-2-day-tour-2026',
+    title: 'Bali 2-Day Dirt Bike Tour 2026: From IDR 4M All-In Math',
+    seoTitle: 'Bali 2-Day Dirt Bike 2026 | From IDR 4M',
+    excerpt:
+      'Published 2-day Bali enduro with Bali Mountain Dirt Bike Adventure: KLX 150 IDR 4,000,000 to KTM/YZ 8,000,000. Hotel night + transfer included.',
+    publishedAt: '2026-12-10',
+    author: 'Sekar Bali Activity',
+    image: '/images/adventures/dirt-bike-kintamani-lake-batur-riders.jpg',
+    content: `
+**How much is a Bali 2-day dirt bike in 2026?** Sekar Bali Activity books the **Bali Mountain Dirt Bike Adventure** 2-day ride from **IDR 4,000,000** per rider on a KLX/CRF 150. KLX 230 is **IDR 6,000,000**; KTM 250–350 or YZ 250 is **IDR 8,000,000**. The package includes a **hotel night**, safety gear, lunch, bike insurance, fuel, guides, and **hotel pick-up day 1 / drop-off day 2**. Trails cover **Batur volcano**, lava lake, **Kintamani**, Tulisan, and **Tianyar beach**. WhatsApp — **no payment to inquire**.
+
+> **Key Takeaways**
+> - From **IDR 4,000,000** (KLX 150) · **6,000,000** (230) · **8,000,000** (KTM/YZ)
+> - Hotel night + first/last-day transfer **included**
+> - Dinner and personal travel insurance **extra**
+> - Longer option: [3-day from 6,000,000](/tours/dirt-bike-bali-3-days)
+
+## Price table
+
+| Bike | 2-day package (IDR) |
+| --- | --- |
+| KLX / CRF 150cc | **4,000,000** |
+| KLX 230cc | **6,000,000** |
+| KTM 250–350 / YZ 250 | **8,000,000** |
+
+## vs two single days
+
+Two [black-lava days](/tours/dirt-bike-kintamani-black-lava) at **1,850,000** each = **3,700,000** in bike fees alone — plus **650,000** shuttle per day if you do not self-meet, and **no** hotel night. The 2-day package is the cleaner overnight math when you want Batur-to-beach distance.
+
+## vs 3-day
+
+The [3-day ride](/tours/dirt-bike-bali-3-days) from **IDR 6,000,000** adds Mount Agung savana/beach and Mount Abang bamboo with **two** hotel nights. Choose 2-day for a long weekend; 3-day for the full host loop.
+
+**Ready?** Book the [2-day dirt bike](/tours/dirt-bike-bali-2-days).
+`,
+  },
+  {
+    slug: 'bali-dirt-bike-sunrise-vs-jeep-2026',
+    title: 'Batur Sunrise Dirt Bike vs Jeep 2026: Ride or Sit?',
+    seoTitle: 'Sunrise Dirt Bike vs Jeep | Batur 2026',
+    excerpt:
+      'Batur sunrise dirt bike from IDR 1.85M (you ride) vs private jeep from 750K at 3+ (you sit). Different sports, same volcano.',
+    publishedAt: '2026-12-10',
+    author: 'Sekar Bali Activity',
+    image: '/images/adventures/dirt-bike-black-lava-drift-wide.jpg',
+    content: `
+**Should you book a Batur sunrise dirt bike or the private jeep?** They share a volcano and almost nothing else. The [Batur sunrise dirt bike](/tours/dirt-bike-batur-sunrise) is a **guided clutch enduro** on black lava timed for sunrise — from **IDR 1,850,000** with **Bali Mountain Dirt Bike Adventure**. The [private Mount Batur jeep](/tours/batur-sunrise-jeep-tour) is a **4×4 to a crater-rim viewpoint (~1,350 m)** from **IDR 750,000** per person at 3+ on tracking, with **breakfast** and **island-wide pickup**. WhatsApp — **no payment to inquire**.
+
+> **Key Takeaways**
+> - Dirt bike: **you ride** · from **1,850,000** · shuttle **650,000** or self-meet
+> - Jeep: **you sit** · from **750,000** at 3+ · pickup **included**
+> - Dirt bike needs basic clutch skill; jeep needs none
+
+## Side-by-side
+
+| | [Sunrise dirt bike](/tours/dirt-bike-batur-sunrise) | [Private jeep](/tours/batur-sunrise-jeep-tour) |
+| --- | --- | --- |
+| Machine | Geared dirt bike | Private 4×4 |
+| From price | **1,850,000** / rider | **750,000** pp at 3+ tracking |
+| Pickup | Shuttle **650,000** or self-meet | **Island-wide included** |
+| Skill | Clutch basics | None |
+| Food | Lunch included | Breakfast included |
+
+## Who picks which
+
+| Goal | Book |
+| --- | --- |
+| Ride lava at sunrise | [Sunrise dirt bike](/tours/dirt-bike-batur-sunrise) |
+| Photos without riding | [Private jeep](/tours/batur-sunrise-jeep-tour) |
+| Full-day lava without sunrise timing | [Black lava day](/tours/dirt-bike-kintamani-black-lava) |
+
+**Ready?** [Sunrise dirt bike](/tours/dirt-bike-batur-sunrise) · [Private jeep](/tours/batur-sunrise-jeep-tour).
+`,
+  },
   ]

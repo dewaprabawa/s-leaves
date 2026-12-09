@@ -1,4 +1,21 @@
 import type { Tour, TourCategoryId } from "@/data/tours"
+import { BMDB_EXTRA_DIRT_BIKE_TOURS } from "@/data/dirtBikeBmdbPackages"
+import {
+  KINTAMANI_DIRT_BIKE_ADDRESS,
+  KINTAMANI_DIRT_BIKE_HOST,
+  KINTAMANI_DIRT_BIKE_PRICES,
+  KINTAMANI_DIRT_BIKE_SHUTTLE_IDR,
+  KINTAMANI_DIRT_BIKE_SOLO_EXTRA_IDR,
+} from "@/data/dirtBikeHost"
+
+export {
+  KINTAMANI_DIRT_BIKE_ADDRESS,
+  KINTAMANI_DIRT_BIKE_HOST,
+  KINTAMANI_DIRT_BIKE_MAP_URL,
+  KINTAMANI_DIRT_BIKE_PRICES,
+  KINTAMANI_DIRT_BIKE_SHUTTLE_IDR,
+  KINTAMANI_DIRT_BIKE_SOLO_EXTRA_IDR,
+} from "@/data/dirtBikeHost"
 
 /** Markup applied to each imported park / workshop ticket vs the public source from-price. */
 export const IMPORTED_TICKET_MARKUP_IDR = 200_000
@@ -6,23 +23,6 @@ export const IMPORTED_TICKET_MARKUP_IDR = 200_000
 function money(sourceFromIdr: number) {
   return sourceFromIdr + IMPORTED_TICKET_MARKUP_IDR
 }
-
-/** Bali Mountain Dirt Bike Adventure published rates (Suter, Kintamani), per rider. */
-export const KINTAMANI_DIRT_BIKE_HOST = "Bali Mountain Dirt Bike Adventure"
-export const KINTAMANI_DIRT_BIKE_ADDRESS = "Banjar Suter, Kintamani, Bangli Regency, Bali 80652"
-export const KINTAMANI_DIRT_BIKE_MAP_URL =
-  "https://www.google.com/maps/search/?api=1&query=Bali+Mountain+Dirt+Bike+Adventure+Suter+Kintamani"
-/** Optional hotel shuttle, one price per booking — not in the bike package. */
-export const KINTAMANI_DIRT_BIKE_SHUTTLE_IDR = 650_000
-/** Host surcharge when booking a single rider (not a shared group day). */
-export const KINTAMANI_DIRT_BIKE_SOLO_EXTRA_IDR = 200_000
-export const KINTAMANI_DIRT_BIKE_PRICES = {
-  klx150: 1_850_000,
-  klx230: 2_500_000,
-  yz250: 3_500_000,
-  ktm: 3_600_000,
-  kids75: 1_500_000,
-} as const
 
 function hero(slug: string, alt: string) {
   return {
@@ -337,6 +337,7 @@ Wet season (December–May) is the usual Kintamani window (traction, less dust).
       },
     ],
   }),
+  ...BMDB_EXTRA_DIRT_BIKE_TOURS,
   ticketTour({
     slug: "silver-making-class",
     imageSlug: "silver-making-torch-tweezers",

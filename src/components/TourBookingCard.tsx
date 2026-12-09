@@ -59,11 +59,14 @@ import {
   MELUKAT_PRICE_IDR,
 } from "@/data/cultureSales"
 import {
-  KINTAMANI_DIRT_BIKE_ADDRESS,
-  KINTAMANI_DIRT_BIKE_HOST,
-  KINTAMANI_DIRT_BIKE_MAP_URL,
   KINTAMANI_DIRT_BIKE_SHUTTLE_IDR,
 } from "@/data/parkWorkshopTours"
+import {
+  BMDB_SELF_MEET,
+  isDirtBikeDayRoute,
+  isDirtBikeMultiDay,
+  isDirtBikeRidingCourse,
+} from "@/data/dirtBikeBmdbPackages"
 import {
   MOTORBIKE_EAST_IDR,
   MOTORBIKE_EAST_LIST_IDR,
@@ -76,7 +79,6 @@ import {
 import SwingHeavenShuttleMustLabel from "@/components/SwingHeavenShuttleMustLabel"
 
 const DEFAULT_TIMES = ["08:00", "09:00", "10:00", "13:00", "14:00"]
-const KINTAMANI_DIRT_BIKE_SLUG = "dirt-bike-kintamani-black-lava"
 
 export type TourBookingCardProps = {
   tourId: string
@@ -347,7 +349,9 @@ function buildTourConfigs(props: TourBookingCardProps): TourConfig[] {
   const isLuwak = props.tourSlug === "luwak-coffee-plantation"
   const isMotorbike = props.tourSlug === MOTORBIKE_TRIP_SLUG
   const isSwingHeaven = props.tourSlug === "swing-heaven-bali"
-  const isKintamaniDirtBike = props.tourSlug === KINTAMANI_DIRT_BIKE_SLUG
+  const dirtBikeDay = isDirtBikeDayRoute(props.tourSlug)
+  const dirtBikeAllInTransfer =
+    isDirtBikeMultiDay(props.tourSlug) || isDirtBikeRidingCourse(props.tourSlug)
 
   if (props.activityOptions?.length) {
     return props.activityOptions.map((opt, index) => {
@@ -367,27 +371,26 @@ function buildTourConfigs(props: TourBookingCardProps): TourConfig[] {
               ? ["08:30"]
               : isPrivate
                 ? ["08:30", "13:30"]
+                : dirtBikeDay || dirtBikeAllInTransfer
+                  ? ["07:30", "08:00"]
                 : ["13:30"],
         adultPrice: props.basePrice + opt.priceDiff,
         kidPrice: opt.childPrice ?? props.childPrice ?? null,
         minPax: opt.minPax ?? (/tandem|2 guests/i.test(opt.name) ? 2 : 1),
         getYourGuideUrl: props.getYourGuideUrl,
         freeUbudPickup: props.tourSlug === "balinese-cooking-class",
-        pickupIncluded: props.tourSlug === NUSA_PENIDA_SLUG || isMotorbike,
+        pickupIncluded:
+          props.tourSlug === NUSA_PENIDA_SLUG || isMotorbike || dirtBikeAllInTransfer,
         requiredShuttle: isSwingHeaven,
         pickupNotOffered: isLuwak,
         privateShuttle: getPrivateShuttleMode(props.tourSlug) === "optional",
         ...(props.tourSlug === NUSA_PENIDA_SLUG
           ? { includedMeetCopy: NUSA_PENIDA_MEET }
           : {}),
-        ...(isKintamaniDirtBike
+        ...(dirtBikeDay
           ? {
               pickupFlatFeeIdr: KINTAMANI_DIRT_BIKE_SHUTTLE_IDR,
-              selfMeet: {
-                name: KINTAMANI_DIRT_BIKE_HOST,
-                address: KINTAMANI_DIRT_BIKE_ADDRESS,
-                mapUrl: KINTAMANI_DIRT_BIKE_MAP_URL,
-              },
+              selfMeet: BMDB_SELF_MEET,
             }
           : {}),
         ...(isMotorbike
@@ -700,10 +703,20 @@ export default function TourBookingCard(props: TourBookingCardProps) {
               {formatIdr(COOKING_CLASS_PRIVATE_SOLO_IDR)} once · Petulu kitchen
             </p>
           ) : null}
-          {props.tourSlug === KINTAMANI_DIRT_BIKE_SLUG ? (
+          {isDirtBikeDayRoute(props.tourSlug) ? (
             <p className="text-sm text-brand-green-light mt-1">
               Safety gear, lunch & bike insurance in the price · hotel shuttle{" "}
               {formatIdr(KINTAMANI_DIRT_BIKE_SHUTTLE_IDR)} once · or self-meet in Suter
+            </p>
+          ) : null}
+          {isDirtBikeMultiDay(props.tourSlug) ? (
+            <p className="text-sm text-brand-green-light mt-1">
+              Hotel night(s) · gear · lunch · first/last-day hotel transfer in the package
+            </p>
+          ) : null}
+          {isDirtBikeRidingCourse(props.tourSlug) ? (
+            <p className="text-sm text-brand-green-light mt-1">
+              Gear, lunch, instructor & return hotel transfer included · min 2 riders
             </p>
           ) : null}
           {props.tourSlug === MOTORBIKE_TRIP_SLUG ? (

@@ -806,6 +806,46 @@ export const PARK_WORKSHOP_KEYWORD_CLUSTERS: Record<string, KeywordCluster> = {
       'motorbike tour vs dirt bike Bali',
     ],
   },
+  'dirt-bike-kintamani-forest': {
+    head: ['Kintamani forest dirt bike', 'Abang Hill dirt bike', 'pine forest enduro Bali'],
+    book: ['Kintamani forest dirt bike price', 'dirt bike Lake Batur forest'],
+    compare: ['Kintamani forest vs black lava dirt bike'],
+  },
+  'dirt-bike-agung-red-river': {
+    head: ['Mount Agung dirt bike', 'Agung red river enduro', 'East Bali dirt bike'],
+    book: ['Mount Agung dirt bike price', 'red river dirt bike Bali'],
+    compare: ['Agung dirt bike vs Kintamani lava'],
+  },
+  'dirt-bike-savana-beach': {
+    head: ['Bali savana dirt bike', 'beach dirt bike Bali', 'savana enduro Bali'],
+    book: ['savana beach dirt bike price Bali'],
+    compare: ['savana dirt bike vs Kintamani'],
+  },
+  'dirt-bike-batur-sunrise': {
+    head: ['Batur sunrise dirt bike', 'Mount Batur sunrise enduro', 'sunrise dirt bike Bali'],
+    book: ['Batur sunrise dirt bike price'],
+    compare: ['sunrise dirt bike vs Batur jeep'],
+  },
+  'dirt-bike-bali-2-days': {
+    head: ['Bali 2 day dirt bike', '2 day enduro Bali', 'Bali multi day dirt bike'],
+    book: ['Bali 2 day dirt bike price', '2 day dirt bike tour Ubud'],
+    compare: ['2 day vs 3 day dirt bike Bali'],
+  },
+  'dirt-bike-bali-3-days': {
+    head: ['Bali 3 day dirt bike', '3 day enduro Bali', 'Bali dirt bike expedition'],
+    book: ['Bali 3 day dirt bike price'],
+    compare: ['3 day dirt bike vs 2 day Bali'],
+  },
+  'dirt-bike-riding-course': {
+    head: [
+      'Bali dirt bike riding course',
+      'dirt bike lessons Bali',
+      'learn dirt bike Bali',
+      'BMDB training center',
+    ],
+    book: ['dirt bike course Bali price', 'beginner dirt bike lessons Tabanan'],
+    compare: ['dirt bike course vs full day tour Bali'],
+  },
   'silver-making-class': {
     head: ['silver making class Ubud', 'Celuk silver class'],
     book: ['Ubud silver class price', 'silver class 5 grams Bali'],

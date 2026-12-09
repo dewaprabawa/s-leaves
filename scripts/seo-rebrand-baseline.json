@@ -162,6 +162,9 @@
     "/blog/bali-atv-vs-utv-buggy-2026",
     "/blog/bali-canyon-tubing-guide-ubud",
     "/blog/bali-canyoning-vs-tubing-vs-buggies",
+    "/blog/bali-dirt-bike-2-day-tour-2026",
+    "/blog/bali-dirt-bike-packages-2026",
+    "/blog/bali-dirt-bike-sunrise-vs-jeep-2026",
     "/blog/bali-family-private-itinerary-2026",
     "/blog/bali-motorbike-tour-idp-license-2026",
     "/blog/bali-motorbike-tour-price-2026",
@@ -325,7 +328,14 @@
     "/tours/batur-sunrise-jeep-tour",
     "/tours/canyon-tubing",
     "/tours/canyoning",
+    "/tours/dirt-bike-agung-red-river",
+    "/tours/dirt-bike-bali-2-days",
+    "/tours/dirt-bike-bali-3-days",
+    "/tours/dirt-bike-batur-sunrise",
     "/tours/dirt-bike-kintamani-black-lava",
+    "/tours/dirt-bike-kintamani-forest",
+    "/tours/dirt-bike-riding-course",
+    "/tours/dirt-bike-savana-beach",
     "/tours/full-day-ubud-tour",
     "/tours/griya-beji-waterfall",
     "/tours/group-tirta-empul-purification",
@@ -992,6 +1002,38 @@
         "href": "/tours/dirt-bike-kintamani-black-lava"
       },
       {
+        "label": "Kintamani forest dirt bike",
+        "href": "/tours/dirt-bike-kintamani-forest"
+      },
+      {
+        "label": "Mt Agung dirt bike",
+        "href": "/tours/dirt-bike-agung-red-river"
+      },
+      {
+        "label": "Savana beach dirt bike",
+        "href": "/tours/dirt-bike-savana-beach"
+      },
+      {
+        "label": "Batur sunrise dirt bike",
+        "href": "/tours/dirt-bike-batur-sunrise"
+      },
+      {
+        "label": "Bali 2-day dirt bike",
+        "href": "/tours/dirt-bike-bali-2-days"
+      },
+      {
+        "label": "Bali 3-day dirt bike",
+        "href": "/tours/dirt-bike-bali-3-days"
+      },
+      {
+        "label": "Dirt bike riding course",
+        "href": "/tours/dirt-bike-riding-course"
+      },
+      {
+        "label": "Bali dirt bike packages 2026",
+        "href": "/blog/bali-dirt-bike-packages-2026"
+      },
+      {
         "label": "Ubud batik class",
         "href": "/tours/batik-class"
       },
@@ -1010,6 +1052,14 @@
       {
         "label": "Dirt bike vs Batur jeep",
         "href": "/blog/kintamani-dirt-bike-vs-batur-jeep"
+      },
+      {
+        "label": "Sunrise dirt bike vs jeep",
+        "href": "/blog/bali-dirt-bike-sunrise-vs-jeep-2026"
+      },
+      {
+        "label": "2-day dirt bike price",
+        "href": "/blog/bali-dirt-bike-2-day-tour-2026"
       },
       {
         "label": "Family private itinerary",
@@ -1359,6 +1409,48 @@
       "serpTitle": "Kintamani Dirt Bike | From IDR 1.85M · Lunch Incl.",
       "description": "Guided Kintamani dirt bike on black lava + forest tracks with Bali Mountain Dirt Bike Adventure. KLX 150 1.85M to KTM 3.6M, kids 75cc 1.5M. Lunch + fuel incl.",
       "heroAlt": "Dirt bike rider kicking up black lava sand on the Kintamani track"
+    },
+    "dirt-bike-kintamani-forest": {
+      "title": "Dirt Bike — Kintamani Forest Full Day",
+      "serpTitle": "Kintamani Forest Dirt Bike | From IDR 1.85M",
+      "description": "Guided Kintamani pine-forest dirt bike with Bali Mountain Dirt Bike Adventure. KLX 150 1.85M to KTM 3.6M. Lunch, gear & insurance incl. Shuttle extra.",
+      "heroAlt": "Group of dirt bike riders on a Kintamani forest trail"
+    },
+    "dirt-bike-agung-red-river": {
+      "title": "Dirt Bike — Mt Agung Forest & Red River",
+      "serpTitle": "Mt Agung Dirt Bike | Red River From 1.85M",
+      "description": "East Bali dirt bike on Mt Agung red earth and river crossings with Bali Mountain Dirt Bike Adventure. From IDR 1.85M. Lunch + gear incl. Shuttle extra.",
+      "heroAlt": "Dirt bike rider on an open volcanic track in Bali"
+    },
+    "dirt-bike-savana-beach": {
+      "title": "Dirt Bike — Savana & Beach",
+      "serpTitle": "Bali Savana Beach Dirt Bike | From 1.85M",
+      "description": "Guided savana and beach dirt bike day with Bali Mountain Dirt Bike Adventure. Wide fast tracks from IDR 1.85M. Lunch + gear incl. Shuttle extra.",
+      "heroAlt": "Dirt bike riders on an open trail in Bali"
+    },
+    "dirt-bike-batur-sunrise": {
+      "title": "Dirt Bike — Batur Sunrise",
+      "serpTitle": "Batur Sunrise Dirt Bike | From IDR 1.85M",
+      "description": "Guided Mount Batur sunrise dirt bike on black lava with Bali Mountain Dirt Bike Adventure. From IDR 1.85M. Lunch + gear incl. Not the jeep. Shuttle extra.",
+      "heroAlt": "Dirt bike rider kicking up black lava sand at Mount Batur"
+    },
+    "dirt-bike-bali-2-days": {
+      "title": "Dirt Bike — Bali 2 Days Ride",
+      "serpTitle": "Bali 2-Day Dirt Bike | From IDR 4M",
+      "description": "2-day Bali enduro with Bali Mountain Dirt Bike Adventure: Batur lava, Kintamani, Tianyar beach. From IDR 4M KLX 150. Hotel + gear incl.",
+      "heroAlt": "Dirt bike riders above Lake Batur on a multi-day Bali enduro"
+    },
+    "dirt-bike-bali-3-days": {
+      "title": "Dirt Bike — Bali 3 Days Ride",
+      "serpTitle": "Bali 3-Day Dirt Bike | From IDR 6M",
+      "description": "3-day Bali enduro with Bali Mountain Dirt Bike Adventure: Batur, Agung savana/beach, Abang bamboo. From IDR 6M. 2 hotel nights incl.",
+      "heroAlt": "Multi-day Bali dirt bike riders with Mount Batur views"
+    },
+    "dirt-bike-riding-course": {
+      "title": "Dirt Bike Riding Course",
+      "serpTitle": "Bali Dirt Bike Riding Course | From IDR 1.5M",
+      "description": "BMDB dirt bike riding course in Tabanan or Batur black sand. From IDR 1.5M (3hr KLX 150). Gear, lunch, instructor, transfer incl.",
+      "heroAlt": "Dirt bike riding course students on a practice track in Bali"
     },
     "silver-making-class": {
       "title": "Silver Making Class",
@@ -1779,6 +1871,21 @@
       "title": "Beginner Dirt Bike Bali (Kintamani): Can You Ride Without Motocross Experience?",
       "serpTitle": "Beginner Dirt Bike Bali | Kintamani From 1.85M",
       "description": "First dirt day on Kintamani black lava: KLX/CRF 150 from IDR 1,850,000, guide-matched beginner line, clutch basics required. Not Sedang ATV."
+    },
+    "bali-dirt-bike-packages-2026": {
+      "title": "Bali Dirt Bike Packages 2026: Every BMDB Route From 1.5M",
+      "serpTitle": "Bali Dirt Bike Packages 2026 | From 1.5M",
+      "description": "Bali Mountain Dirt Bike Adventure routes we book: black lava, forest, Agung, savana, sunrise, 2–3 day, and riding course. From IDR 1.5M. Shuttle rules included."
+    },
+    "bali-dirt-bike-2-day-tour-2026": {
+      "title": "Bali 2-Day Dirt Bike Tour 2026: From IDR 4M All-In Math",
+      "serpTitle": "Bali 2-Day Dirt Bike 2026 | From IDR 4M",
+      "description": "Published 2-day Bali enduro with Bali Mountain Dirt Bike Adventure: KLX 150 IDR 4,000,000 to KTM/YZ 8,000,000. Hotel night + transfer included."
+    },
+    "bali-dirt-bike-sunrise-vs-jeep-2026": {
+      "title": "Batur Sunrise Dirt Bike vs Jeep 2026: Ride or Sit?",
+      "serpTitle": "Sunrise Dirt Bike vs Jeep | Batur 2026",
+      "description": "Batur sunrise dirt bike from IDR 1.85M (you ride) vs private jeep from 750K at 3+ (you sit). Different sports, same volcano."
     },
     "bali-6-day-girls-trip-itinerary-2026": {
       "title": "6-Day Bali Girls Trip Itinerary 2026: Photo Days, Clubs, and What We Book",

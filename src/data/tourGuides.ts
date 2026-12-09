@@ -979,12 +979,50 @@ export const TOUR_RELATED_GUIDES: Record<string, TourRelatedGuide[]> = {
     { title: 'Sedang ATV', href: '/tours/bali-atv-adventure', blurb: 'Quad-bike jungle mud from IDR 750K — a different machine.' },
   ],
   'dirt-bike-kintamani-black-lava': [
+    { title: 'All BMDB packages', href: '/blog/bali-dirt-bike-packages-2026', blurb: 'Forest, Agung, savana, sunrise, 2–3 day, course.' },
     { title: 'Dirt bike price 2026', href: '/blog/kintamani-dirt-bike-price-2026', blurb: 'KLX 1.85M to KTM 3.6M — shuttle and solo math.' },
     { title: 'ATV vs dirt bike', href: '/blog/bali-atv-vs-dirt-bike-2026', blurb: 'Sedang quad 750K vs Kintamani enduro 1.85M.' },
     { title: 'Beginner dirt bike', href: '/blog/beginner-dirt-bike-bali-kintamani-2026', blurb: 'First dirt day on the 150cc — clutch basics required.' },
     { title: 'Riding in rainy season', href: '/blog/kintamani-dirt-bike-rainy-season-2026', blurb: 'Wet lava grips better — Oct–Dec tips and prices.' },
     { title: 'Dirt bike vs Batur jeep', href: '/blog/kintamani-dirt-bike-vs-batur-jeep', blurb: 'You ride vs you sit at a crater-rim viewpoint.' },
     { title: 'Motorbike vs dirt bike', href: '/blog/bali-motorbike-tour-vs-dirt-bike-2026', blurb: 'Public-road scooter from 450K is not this lava enduro.' },
+    { title: '2-day dirt bike', href: '/tours/dirt-bike-bali-2-days', blurb: 'Overnight enduro from IDR 4M with hotel night.' },
+    { title: 'Riding course', href: '/tours/dirt-bike-riding-course', blurb: 'Learn clutch first from IDR 1.5M.' },
+  ],
+  'dirt-bike-kintamani-forest': [
+    { title: 'All BMDB packages', href: '/blog/bali-dirt-bike-packages-2026', blurb: 'Same host — pick forest vs lava vs Agung.' },
+    { title: 'Black lava day', href: '/tours/dirt-bike-kintamani-black-lava', blurb: 'Open volcanic sand alternative from 1.85M.' },
+    { title: 'Dirt bike price 2026', href: '/blog/kintamani-dirt-bike-price-2026', blurb: 'Day-tour bike ladder and shuttle math.' },
+  ],
+  'dirt-bike-agung-red-river': [
+    { title: 'All BMDB packages', href: '/blog/bali-dirt-bike-packages-2026', blurb: 'East Bali red river vs Kintamani lava.' },
+    { title: '3-day ride', href: '/tours/dirt-bike-bali-3-days', blurb: 'Agung day is also day 2 of the 3-day loop.' },
+    { title: 'Black lava day', href: '/tours/dirt-bike-kintamani-black-lava', blurb: 'Classic Kintamani volcanic sand from 1.85M.' },
+  ],
+  'dirt-bike-savana-beach': [
+    { title: 'All BMDB packages', href: '/blog/bali-dirt-bike-packages-2026', blurb: 'Wide savana lanes vs forest and lava.' },
+    { title: 'Riding course', href: '/tours/dirt-bike-riding-course', blurb: 'Learn first if clutch is new.' },
+    { title: 'Black lava day', href: '/tours/dirt-bike-kintamani-black-lava', blurb: 'Open volcanic sand from 1.85M.' },
+  ],
+  'dirt-bike-batur-sunrise': [
+    { title: 'Sunrise dirt bike vs jeep', href: '/blog/bali-dirt-bike-sunrise-vs-jeep-2026', blurb: 'Ride lava at sunrise or sit in a 4×4.' },
+    { title: 'Private Batur jeep', href: '/tours/batur-sunrise-jeep-tour', blurb: 'Crater-rim viewpoint — no clutch required.' },
+    { title: 'Black lava full day', href: '/tours/dirt-bike-kintamani-black-lava', blurb: 'Same host without the sunrise timing.' },
+  ],
+  'dirt-bike-bali-2-days': [
+    { title: '2-day price math', href: '/blog/bali-dirt-bike-2-day-tour-2026', blurb: 'From 4M — hotel night included.' },
+    { title: '3-day ride', href: '/tours/dirt-bike-bali-3-days', blurb: 'Add Agung + Abang from 6M.' },
+    { title: 'All BMDB packages', href: '/blog/bali-dirt-bike-packages-2026', blurb: 'Day routes if you only want one ride.' },
+  ],
+  'dirt-bike-bali-3-days': [
+    { title: 'All BMDB packages', href: '/blog/bali-dirt-bike-packages-2026', blurb: 'Batur → Agung → Abang over three days.' },
+    { title: '2-day ride', href: '/tours/dirt-bike-bali-2-days', blurb: 'Shorter overnight from 4M.' },
+    { title: '2-day price math', href: '/blog/bali-dirt-bike-2-day-tour-2026', blurb: 'Compare overnight package pricing.' },
+  ],
+  'dirt-bike-riding-course': [
+    { title: 'All BMDB packages', href: '/blog/bali-dirt-bike-packages-2026', blurb: 'Course first, then a full-day route.' },
+    { title: 'Beginner dirt bike guide', href: '/blog/beginner-dirt-bike-bali-kintamani-2026', blurb: 'What first dirt day feels like on lava.' },
+    { title: 'Black lava day', href: '/tours/dirt-bike-kintamani-black-lava', blurb: 'Book a full day after the course.' },
   ],
   'batik-class': [
     { title: 'Ubud workshop classes 2026', href: '/blog/ubud-workshop-classes-2026', blurb: 'Batik vs silver — the two Ubud workshops we book.' },

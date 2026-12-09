@@ -6,6 +6,7 @@
 
 import type { ActivityGeoCorpus, ActivityGeoFaq, ActivityPriceRow } from '@/data/activityGeo'
 import { getActivityKeywords } from '@/data/activityKeywords'
+import { BMDB_EXTRA_GEO_BY_SLUG } from '@/data/dirtBikeBmdbGeo'
 import {
   KINTAMANI_DIRT_BIKE_ADDRESS,
   KINTAMANI_DIRT_BIKE_HOST,
@@ -234,6 +235,7 @@ const BATIK = workshopGeo({
 export const PARK_WORKSHOP_GEO_BY_SLUG: Record<string, ActivityGeoCorpus> = {
   [CANYON.slug]: CANYON,
   [DIRT_KINTAMANI.slug]: DIRT_KINTAMANI,
+  ...BMDB_EXTRA_GEO_BY_SLUG,
   [SILVER.slug]: SILVER,
   [BATIK.slug]: BATIK,
 }

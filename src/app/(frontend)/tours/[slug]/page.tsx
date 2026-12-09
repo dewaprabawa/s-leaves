@@ -27,6 +27,7 @@ import TourHeroVideos from "@/components/TourHeroVideos"
 import CookingGeoBlock from "@/components/CookingGeoBlock"
 import JeepGeoBlock from "@/components/JeepGeoBlock"
 import ActivityGeoBlock from "@/components/ActivityGeoBlock"
+import DirtBikePackageNav from "@/components/DirtBikePackageNav"
 import {
   getAllTourSlugs,
   getTourBySlug,
@@ -1602,6 +1603,7 @@ export default async function TourPage({ params }: Props) {
             {cooking ? <CookingGeoBlock /> : null}
             {jeep ? <JeepGeoBlock /> : null}
             {!cooking && !jeep ? <ActivityGeoBlock slug={tour.slug} /> : null}
+            <DirtBikePackageNav currentSlug={tour.slug} />
 
             <section className="rounded-3xl border border-brand-green/10 bg-white p-6 md:p-8 shadow-sm">
               <h2 className="text-xl font-bold text-brand-green mb-4">

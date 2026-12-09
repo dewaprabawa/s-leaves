@@ -111,7 +111,8 @@ const CATEGORY_SECTION_META: {
     anchor: "adventure",
     eyebrow: "Thrill days",
     title: "Adventure",
-    subtitle: "Flagship ATV + Ayung rafting from IDR 1.25M, Sedang ATV, canyon tubing, Swing Heaven, and a private Mount Batur jeep.",
+    subtitle:
+      "Flagship ATV + Ayung rafting from IDR 1.25M, Sedang ATV, Kintamani dirt bike routes (lava, forest, Agung, 2–3 day), canyon tubing, Swing Heaven, and a private Mount Batur jeep.",
   },
   {
     id: "day-tour",

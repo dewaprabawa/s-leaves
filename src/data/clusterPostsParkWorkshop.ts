@@ -194,4 +194,176 @@ WhatsApp **jeep or dirt bike, date, guest count, hotel, riding experience if bik
 **Ready?** [Kintamani dirt bike](/tours/dirt-bike-kintamani-black-lava) · [Private Batur jeep](/tours/batur-sunrise-jeep-tour).
 `,
   },
+  {
+    slug: 'kintamani-dirt-bike-price-2026',
+    title: 'Kintamani Dirt Bike Price 2026: KLX 1.85M to KTM 3.6M (All-In Math)',
+    seoTitle: 'Kintamani Dirt Bike Price 2026 | From 1.85M',
+    excerpt:
+      'Published 2026 dirt bike prices for Kintamani black lava: KLX/CRF 150 IDR 1,850,000 to KTM 3,600,000. Shuttle 650K, solo +200K. Full day only.',
+    publishedAt: '2026-12-10',
+    author: 'Sekar Bali Activity',
+    image: '/images/adventures/dirt-bike-black-lava-drift-wide.jpg',
+    content: `
+**How much is a Kintamani dirt bike in 2026?** Sekar Bali Activity books a **guided full-day** (~8 hours) with **Bali Mountain Dirt Bike Adventure** in Suter from **IDR 1,850,000** per rider on a KLX/CRF 150. KLX 230 is **IDR 2,500,000**, YZ 250 **IDR 3,500,000**, KTM 250/300/350 **IDR 3,600,000**, kids 75cc **IDR 1,500,000**. Safety gear, drinks/fruit/**lunch**, **bike insurance**, fuel, track tickets, guide, and phone photos are **included**. Hotel shuttle **IDR 650,000 once per booking** (or free self-meet). Solo rider add-on **IDR 200,000**. **No half-day** on this ticket. WhatsApp — **no payment to inquire**.
+
+> **Key Takeaways**
+> - From **IDR 1,850,000** (KLX/CRF 150) · full day only
+> - Shuttle **650,000** / booking · solo **+200,000**
+> - One KLX 150 + shuttle = **IDR 2,500,000** all-in
+> - Two KLX 150s + one shuttle = **IDR 4,350,000**
+> - Not Sedang ATV and not the Mount Batur jeep
+
+## 2026 bike prices (IDR per rider)
+
+| Bike | Price | Notes |
+| --- | --- | --- |
+| KLX / CRF 150cc | **1,850,000** | Most first dirt days |
+| KLX 230cc | **2,500,000** | More trail months |
+| YZ 250cc | **3,500,000** | Experienced |
+| KTM 250 / 300 / 350cc | **3,600,000** | Clutch / off-road riders |
+| Kids bike 75cc | **1,500,000** | Children |
+| Hotel shuttle | **650,000** / booking | Not included · or self-meet |
+| Solo rider | **+200,000** | Host surcharge alone |
+
+## All-in examples
+
+| Booking | Math | Total (IDR) |
+| --- | --- | --- |
+| 1× KLX 150, self-meet | 1,850,000 | **1,850,000** |
+| 1× KLX 150 + shuttle | 1,850,000 + 650,000 | **2,500,000** |
+| 1× KLX 150 solo + shuttle | 1,850,000 + 200,000 + 650,000 | **2,700,000** |
+| 2× KLX 150 + shuttle | 3,700,000 + 650,000 | **4,350,000** |
+| 1× KTM + shuttle | 3,600,000 + 650,000 | **4,250,000** |
+
+## What the price includes
+
+International-standard safety gear, drinks/fruit/lunch, motorcycle damage insurance and gear cover, fuel, track tickets, guide, and phone documentation. **Not** included: hotel shuttle, solo surcharge, and any jeep sunrise ticket.
+
+## Full day only — no half-day
+
+Some Bali enduro shops publish half-day and full-day columns. **This ticket is full day only** (~8 hours): gear-up, black-lava dunes, lunch, forest tracks, return to Suter. If you need a shorter window, say so on WhatsApp — we will not invent a half-day price that the host does not sell on this booking.
+
+## Dirt bike vs rental KLX
+
+A **shop rental** KLX 150 for village roads is often **IDR 200,000–250,000 per day** without a guide. A **guided Kintamani lava day** from **1.85M** is a different product: gear, lunch, track tickets, and a leader on volcanic sand. Do not compare those numbers as the same day.
+
+## Compare other machines
+
+- [ATV vs dirt bike](/blog/bali-atv-vs-dirt-bike-2026) — four wheels in Sedang vs two wheels on lava
+- [Motorbike vs dirt bike](/blog/bali-motorbike-tour-vs-dirt-bike-2026) — public-road scooter from 450K
+- [Dirt bike vs Batur jeep](/blog/kintamani-dirt-bike-vs-batur-jeep) — you ride vs you sit
+- [Beginner dirt bike](/blog/beginner-dirt-bike-bali-kintamani-2026) — which bike and skill gate
+
+## How to book
+
+1. WhatsApp **date, rider count, bike choice, months on a clutch bike**
+2. Say **shuttle (650,000) or self-meet** in Suter
+3. No deposit to ask
+
+**Ready?** Book the [Kintamani dirt bike](/tours/dirt-bike-kintamani-black-lava).
+`,
+  },
+  {
+    slug: 'bali-atv-vs-dirt-bike-2026',
+    title: 'Bali ATV vs Dirt Bike 2026: Sedang Quad or Kintamani Enduro?',
+    seoTitle: 'ATV vs Dirt Bike Bali 2026 | 750K or 1.85M',
+    excerpt:
+      'Sedang ATV from IDR 750,000 (1.5-hr quad, no clutch) vs Kintamani dirt bike from 1.85M (full-day geared enduro). Honest 2026 chooser.',
+    publishedAt: '2026-12-10',
+    author: 'Sekar Bali Activity',
+    image: '/images/adventures/atv-adventure.jpg',
+    content: `
+**Should you book a Bali ATV or a dirt bike?** They are different machines. [ATV at All New Bali Adventure](/tours/bali-atv-adventure) is a **sit-on four-wheel quad** on **jungle mud and river crossings** in **Sedang** — single from **IDR 750,000**, tandem **IDR 1,100,000**, **1.5-hour ride**, lunch included. Hotel pickup **IDR 400,000** or free self-meet. [Kintamani dirt bike](/tours/dirt-bike-kintamani-black-lava) is a **two-wheel geared enduro** on **black lava and forest** with **Bali Mountain Dirt Bike Adventure** in Suter — from **IDR 1,850,000** (KLX/CRF 150) for about **eight hours**, lunch, fuel, safety gear, and bike insurance included. Hotel shuttle **IDR 650,000** per booking or self-meet. WhatsApp — **no payment to inquire**.
+
+> **Key Takeaways**
+> - **ATV:** four wheels · Sedang · **1.5-hour ride** · from **750,000** · no clutch
+> - **Dirt bike:** two wheels · Kintamani · **~8 hours** · from **1,850,000** · clutch
+> - Families / first thrill → ATV. Clutch riders who want lava → dirt bike
+> - Neither is the Mount Batur jeep
+
+## Side-by-side (2026)
+
+| | [Sedang ATV](/tours/bali-atv-adventure) | [Kintamani dirt bike](/tours/dirt-bike-kintamani-black-lava) |
+| --- | --- | --- |
+| From (IDR) | **750,000** / rider · tandem **1,100,000** | **1,850,000** (KLX 150) · up to **3,600,000** KTM |
+| Machine | Sit-on **quad** | Geared **dirt bike** |
+| Where | All New Bali Adventure, Sedang | Bali Mountain Dirt Bike Adventure, Suter |
+| Clock | **1.5-hour ride** + briefing + lunch | **Full day ~8 hours** (no half-day) |
+| Skill | Briefing; beginners OK | Basic clutch ability; guide matches line |
+| Pickup | **400,000** / booking or self-meet | **650,000** / booking or self-meet |
+| Lunch | Included | Included |
+
+## When to pick the ATV
+
+You want mud photos, river crossings, and a short morning near Ubud without learning a clutch. Kids and mixed groups usually fit the ATV better. Worth-it detail: [what your ATV price buys](/tours/bali-atv-adventure).
+
+## When to pick the dirt bike
+
+You already ride a geared bike (or want a guided first dirt day on a **150cc**) and the point is **volcanic sand**, not a jungle quad loop. Send **riding months** on WhatsApp. Price math: [Kintamani dirt bike price 2026](/blog/kintamani-dirt-bike-price-2026). Skill gate: [beginner dirt bike](/blog/beginner-dirt-bike-bali-kintamani-2026).
+
+## Do not mix these with a jeep or scooter
+
+- **Jeep** = you sit in a 4×4 at a crater-rim viewpoint — [dirt bike vs jeep](/blog/kintamani-dirt-bike-vs-batur-jeep)
+- **Scooter tour** = public-road automatic from **450,000** — [motorbike vs dirt bike](/blog/bali-motorbike-tour-vs-dirt-bike-2026)
+- **All five wheels** in one table: [which Bali wheels 2026](/blog/which-bali-wheels-2026)
+
+## How to book
+
+WhatsApp **ATV or dirt bike, date, guest count, hotel, clutch months if dirt bike**. We will not swap one for the other without asking.
+
+**Ready?** [Sedang ATV](/tours/bali-atv-adventure) · [Kintamani dirt bike](/tours/dirt-bike-kintamani-black-lava).
+`,
+  },
+  {
+    slug: 'beginner-dirt-bike-bali-kintamani-2026',
+    title: 'Beginner Dirt Bike Bali (Kintamani): Can You Ride Without Motocross Experience?',
+    seoTitle: 'Beginner Dirt Bike Bali | Kintamani From 1.85M',
+    excerpt:
+      'First dirt day on Kintamani black lava: KLX/CRF 150 from IDR 1,850,000, guide-matched beginner line, clutch basics required. Not Sedang ATV.',
+    publishedAt: '2026-12-10',
+    author: 'Sekar Bali Activity',
+    image: '/images/adventures/dirt-bike-kintamani-forest-riders.jpg',
+    content: `
+**Can a beginner ride a dirt bike in Bali?** On the [Kintamani dirt bike](/tours/dirt-bike-kintamani-black-lava) we book with **Bali Mountain Dirt Bike Adventure**, yes — if you can manage a **geared clutch bike at a basic level**. The guide runs a **beginner line** on the open black-lava field first. Most first dirt days use the **KLX/CRF 150** from **IDR 1,850,000** per rider for a **full day (~8 hours)** with lunch, fuel, safety gear, and bike insurance included. Hotel shuttle **IDR 650,000** once per booking, or self-meet in Suter. This is **not** Sedang ATV (four wheels, no clutch). WhatsApp — **no payment to inquire**.
+
+> **Key Takeaways**
+> - Beginner line exists — open lava before tighter forest
+> - Default first bike: **KLX/CRF 150** at **1,850,000**
+> - KTM **3,600,000** only if you already clutch off-road
+> - Kids: **75cc** at **1,500,000**
+> - Full day only · shuttle optional **650,000** · solo **+200,000**
+
+## What “beginner” means here
+
+**Beginner** means you have **some** clutch and balance — enough to start, stop, and follow a guide — not zero motorcycle experience. If you have **never** ridden a geared bike, say so on WhatsApp; we may steer you to [Sedang ATV](/tours/bali-atv-adventure) from **IDR 750,000** instead. Compare: [ATV vs dirt bike](/blog/bali-atv-vs-dirt-bike-2026).
+
+## Which bike for which skill
+
+| Skill | Bike | Price (IDR) |
+| --- | --- | --- |
+| First dirt day / light clutch | KLX / CRF **150cc** | **1,850,000** |
+| Some trail months | KLX **230cc** | **2,500,000** |
+| Strong off-road clutch | YZ **250** or KTM **250–350** | **3,500,000–3,600,000** |
+| Children | Kids **75cc** | **1,500,000** |
+
+Send **months on a clutch bike** when you book so the host does not put a new rider on a KTM.
+
+## What the beginner day feels like
+
+Morning gear-up in Suter, then **open volcanic sand** where the guide can space the group. Midday **lunch** is included. Afternoon **forest tracks** are tighter — still paced to the slowest safe rider. Wet season (roughly December–May) often means **more grip and less dust** on the lava — [rainy-season tip](/blog/kintamani-dirt-bike-rainy-season-2026).
+
+## Full day, not half day
+
+This booking is **full day only**. Specialist shops sometimes sell half-day columns; we do not invent one here. Price sheet: [Kintamani dirt bike price 2026](/blog/kintamani-dirt-bike-price-2026).
+
+## How to book as a beginner
+
+1. WhatsApp **date, rider count, “first dirt day” or clutch months**
+2. Ask for **KLX/CRF 150** unless you already ride off-road
+3. Choose **shuttle 650,000** or **self-meet** in Banjar Suter
+4. No deposit to ask
+
+**Ready?** Book the [Kintamani dirt bike](/tours/dirt-bike-kintamani-black-lava).
+`,
+  },
   ]

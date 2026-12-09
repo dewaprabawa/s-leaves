@@ -186,6 +186,11 @@ export const TOUR_RELATED_GUIDES: Record<string, TourRelatedGuide[]> = {
   ],
   'bali-atv-adventure': [
     {
+      title: 'ATV vs dirt bike',
+      href: '/blog/bali-atv-vs-dirt-bike-2026',
+      blurb: 'Sedang quad 750K vs Kintamani enduro 1.85M — different machines.',
+    },
+    {
       title: 'ATV premium package for 3–5 guests',
       href: '/blog/atv-premium-package-bali-2026',
       blurb: 'Singles + 1 tandem + a private shuttle for your group — 10% off booking separately.',
@@ -974,11 +979,12 @@ export const TOUR_RELATED_GUIDES: Record<string, TourRelatedGuide[]> = {
     { title: 'Sedang ATV', href: '/tours/bali-atv-adventure', blurb: 'Quad-bike jungle mud from IDR 750K — a different machine.' },
   ],
   'dirt-bike-kintamani-black-lava': [
+    { title: 'Dirt bike price 2026', href: '/blog/kintamani-dirt-bike-price-2026', blurb: 'KLX 1.85M to KTM 3.6M — shuttle and solo math.' },
+    { title: 'ATV vs dirt bike', href: '/blog/bali-atv-vs-dirt-bike-2026', blurb: 'Sedang quad 750K vs Kintamani enduro 1.85M.' },
+    { title: 'Beginner dirt bike', href: '/blog/beginner-dirt-bike-bali-kintamani-2026', blurb: 'First dirt day on the 150cc — clutch basics required.' },
     { title: 'Riding in rainy season', href: '/blog/kintamani-dirt-bike-rainy-season-2026', blurb: 'Wet lava grips better — Oct–Dec tips and prices.' },
     { title: 'Dirt bike vs Batur jeep', href: '/blog/kintamani-dirt-bike-vs-batur-jeep', blurb: 'You ride vs you sit at a crater-rim viewpoint.' },
     { title: 'Motorbike vs dirt bike', href: '/blog/bali-motorbike-tour-vs-dirt-bike-2026', blurb: 'Public-road scooter from 450K is not this lava enduro.' },
-    { title: 'Which Bali wheels', href: '/blog/which-bali-wheels-2026', blurb: 'Dirt bike next to scooter, ATV, UTV, and jeep.' },
-    { title: 'Private Mount Batur jeep', href: '/tours/batur-sunrise-jeep-tour', blurb: 'Breakfast + island-wide pickup — not the summit hike.' },
   ],
   'batik-class': [
     { title: 'Ubud workshop classes 2026', href: '/blog/ubud-workshop-classes-2026', blurb: 'Batik vs silver — the two Ubud workshops we book.' },

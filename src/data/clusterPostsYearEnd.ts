@@ -324,13 +324,13 @@ Kids sit in the jeep — no hike. Bring a **warm layer**: the rim is cold before
     author: 'Sekar Bali Activity',
     image: '/images/adventures/dirt-bike-black-lava-drift-wide.jpg',
     content: `
-**Is the Kintamani dirt bike good in Bali's rainy season?** Yes — wet season is the usual Kintamani window. Damp black lava packs down, so you get **more grip and far less dust** than in the dry months. The [Kintamani dirt bike](/tours/dirt-bike-kintamani-black-lava) is a guided ~8-hour day with **Bali Mountain Dirt Bike Adventure** in Suter, from **IDR 1,850,000** per rider on a KLX/CRF 150, with **lunch, fuel, insurance, safety gear, and track tickets** included. Hotel shuttle **IDR 650,000 once per booking**, or self-meet in Suter. WhatsApp — **no payment to inquire**.
+**Is the Kintamani dirt bike good in Bali's rainy season?** Yes — wet season is the usual Kintamani window. Damp black lava packs down, so you get **more grip and far less dust** than in the dry months. The [Kintamani dirt bike](/tours/dirt-bike-kintamani-black-lava) is a guided ~8-hour day with **Bali Mountain Dirt Bike Adventure** in Suter, from **IDR 1,850,000** per rider on a KLX/CRF 150, with **lunch, drinks, safety gear, bike insurance, fuel, and track tickets** included. Hotel shuttle **IDR 650,000 once per booking**, or self-meet in Suter. WhatsApp — **no payment to inquire**.
 
 > **Key Takeaways**
 > - Wet lava = **better traction, less dust** — October–December suits riders
 > - From **IDR 1,850,000** (KLX/CRF 150) up to **3,600,000** (KTM 250–350) · kids 75cc **1,500,000**
-> - Lunch, fuel, insurance, gear, track tickets, guide, phone photos **included**
-> - Hotel shuttle **IDR 650,000** per booking — or self-meet at Banjar Suter, Kintamani
+> - Lunch, drinks, safety gear, insurance, fuel, track tickets **included**
+> - Hotel shuttle **IDR 650,000** per booking — or self-meet · solo **+IDR 200,000**
 > - Christmas / New Year: message **7+ days ahead**; start early to beat afternoon rain
 
 ## Why ride Kintamani in the wet months?
@@ -346,9 +346,10 @@ Kids sit in the jeep — no hike. Bring a **warm layer**: the rim is cold before
 | YZ 250cc | **3,500,000** | Experienced riders |
 | KTM 250 / 300 / 350cc | **3,600,000** | Experienced riders |
 | Kids bike 75cc | **1,500,000** | Children |
-| Hotel shuttle | **650,000** / booking | Optional · or self-meet |
+| Hotel shuttle | **650,000** / booking | Not included · or self-meet |
+| Solo rider | **+200,000** | Host surcharge alone |
 
-Two riders on KLX 150s with the shuttle: **IDR 4,350,000** total (2 × 1,850,000 + 650,000).
+Two riders on KLX 150s: **IDR 3,700,000** total (pickup already in).
 
 ## What to wear in rainy season
 
@@ -365,7 +366,7 @@ The operator supplies **safety-approved riding gear**. Bring:
 ## How to book
 
 1. WhatsApp **date, number of riders, bike choice, riding months on a geared bike**
-2. Say **shuttle (IDR 650,000) or self-meet** in Suter
+2. Say **shuttle (650,000) or self-meet** in Suter
 3. No deposit to ask — pay after confirmation
 
 **Ready?** Book the [Kintamani dirt bike](/tours/dirt-bike-kintamani-black-lava).

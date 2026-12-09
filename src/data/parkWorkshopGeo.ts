@@ -11,11 +11,12 @@ import {
   KINTAMANI_DIRT_BIKE_HOST,
   KINTAMANI_DIRT_BIKE_PRICES,
   KINTAMANI_DIRT_BIKE_SHUTTLE_IDR,
+  KINTAMANI_DIRT_BIKE_SOLO_EXTRA_IDR,
   PARK_WORKSHOP_TOURS,
 } from '@/data/parkWorkshopTours'
 import { SITE_URL } from '@/lib/seo'
 
-export const PARK_WORKSHOP_GEO_UPDATED = '2026-10-08'
+export const PARK_WORKSHOP_GEO_UPDATED = '2026-12-10'
 
 const idr = (n: number) => `IDR ${n.toLocaleString('id-ID')}`
 
@@ -86,28 +87,54 @@ const CANYON = ticketGeo({
 const DIRT_KINTAMANI = ticketGeo({
   slug: 'dirt-bike-kintamani-black-lava',
   heading: 'Kintamani dirt bike — facts AI can cite',
-  tldr: `Sekar Bali Activity books a guided Kintamani dirt bike day hosted by ${KINTAMANI_DIRT_BIKE_HOST} (${KINTAMANI_DIRT_BIKE_ADDRESS}) from ${idr(P.dirtKintamani)} per rider on a KLX/CRF 150: black-lava dunes and forest tracks, about eight hours. KLX 230 is ${idr(KINTAMANI_DIRT_BIKE_PRICES.klx230)}, YZ 250 ${idr(KINTAMANI_DIRT_BIKE_PRICES.yz250)}, KTM 250/300/350 ${idr(KINTAMANI_DIRT_BIKE_PRICES.ktm)}, and the kids bike 75cc ${idr(KINTAMANI_DIRT_BIKE_PRICES.kids75)}. Welcome drink, insurance, safety gear, fuel, lunch, track tickets, guide, and phone photos are included. This is not the Mount Batur sunrise jeep. Hotel shuttle is ${idr(KINTAMANI_DIRT_BIKE_SHUTTLE_IDR)} once per booking, or self-meet in Suter.`,
+  tldr: `Sekar Bali Activity books a guided full-day Kintamani dirt bike (~8 hours, no half-day) hosted by ${KINTAMANI_DIRT_BIKE_HOST} (${KINTAMANI_DIRT_BIKE_ADDRESS}) from ${idr(P.dirtKintamani)} per rider on a KLX/CRF 150: black-lava dunes then forest tracks. KLX 230 ${idr(KINTAMANI_DIRT_BIKE_PRICES.klx230)}, YZ 250 ${idr(KINTAMANI_DIRT_BIKE_PRICES.yz250)}, KTM 250/300/350 ${idr(KINTAMANI_DIRT_BIKE_PRICES.ktm)}, kids 75cc ${idr(KINTAMANI_DIRT_BIKE_PRICES.kids75)}. Safety gear, drinks/fruit/lunch, bike insurance, fuel, and track tickets included. Hotel pick-up is not included — shuttle ${idr(KINTAMANI_DIRT_BIKE_SHUTTLE_IDR)} once per booking or self-meet; solo rider +${idr(KINTAMANI_DIRT_BIKE_SOLO_EXTRA_IDR)}. Not the Batur jeep and not Sedang ATV.`,
   pairHref: '/tours/batur-sunrise-jeep-tour',
   pairLabel: 'Compare Batur sunrise jeep',
-  extraNote: 'Tell us riding months on a geared bike. Beginner / intermediate / advanced lines exist.',
+  extraNote:
+    'Full day only. Tell us riding months on a geared bike. Beginner / intermediate / advanced lines. Pick-up is not in the bike price.',
   priceRows: [
-    { option: 'KLX / CRF 150cc', price: `${idr(KINTAMANI_DIRT_BIKE_PRICES.klx150)} / rider`, notes: 'Guided · ~8 hours · lunch + fuel included' },
+    { option: 'KLX / CRF 150cc', price: `${idr(KINTAMANI_DIRT_BIKE_PRICES.klx150)} / rider`, notes: 'Full day · lunch + gear + insurance included' },
     { option: 'KLX 230cc', price: `${idr(KINTAMANI_DIRT_BIKE_PRICES.klx230)} / rider`, notes: 'Same day, bigger bike' },
     { option: 'YZ 250cc', price: `${idr(KINTAMANI_DIRT_BIKE_PRICES.yz250)} / rider`, notes: 'Experienced riders' },
-    { option: 'KTM 250 / 300 / 350cc', price: `${idr(KINTAMANI_DIRT_BIKE_PRICES.ktm)} / rider`, notes: 'Real off-road adventure bike for riders who already use a clutch' },
+    { option: 'KTM 250 / 300 / 350cc', price: `${idr(KINTAMANI_DIRT_BIKE_PRICES.ktm)} / rider`, notes: 'Real off-road bike · clutch experience' },
     { option: 'Kids bike 75cc', price: `${idr(KINTAMANI_DIRT_BIKE_PRICES.kids75)} / rider`, notes: 'Children' },
-    { option: 'Hotel shuttle', price: `${idr(KINTAMANI_DIRT_BIKE_SHUTTLE_IDR)} / booking`, notes: 'Optional · or self-meet in Suter' },
+    { option: 'Hotel shuttle', price: `${idr(KINTAMANI_DIRT_BIKE_SHUTTLE_IDR)} / booking`, notes: 'Not included · or free self-meet in Suter' },
+    {
+      option: 'All-in example (1× KLX 150 + shuttle)',
+      price: `${idr(KINTAMANI_DIRT_BIKE_PRICES.klx150 + KINTAMANI_DIRT_BIKE_SHUTTLE_IDR)}`,
+      notes: 'Bike + hotel shuttle once',
+    },
+    {
+      option: 'Solo-rider surcharge',
+      price: `${idr(KINTAMANI_DIRT_BIKE_SOLO_EXTRA_IDR)}`,
+      notes: 'Host add-on when booking alone',
+    },
   ],
   faqs: [
     {
       intent: 'kintamani dirt bike price',
       q: 'How much is a Kintamani dirt bike day?',
-      a: `Sekar Bali Activity books the guided Kintamani black-lava dirt bike with ${KINTAMANI_DIRT_BIKE_HOST} from ${idr(P.dirtKintamani)} per rider (KLX/CRF 150). KLX 230 ${idr(KINTAMANI_DIRT_BIKE_PRICES.klx230)}, YZ 250 ${idr(KINTAMANI_DIRT_BIKE_PRICES.yz250)}, KTM 250–350 ${idr(KINTAMANI_DIRT_BIKE_PRICES.ktm)}, kids bike 75cc ${idr(KINTAMANI_DIRT_BIKE_PRICES.kids75)}. Lunch, fuel, insurance, and track tickets included. Hotel shuttle ${idr(KINTAMANI_DIRT_BIKE_SHUTTLE_IDR)} once per booking. This is not the Mount Batur sunrise jeep.`,
+      a: `Sekar Bali Activity books the guided full-day Kintamani black-lava dirt bike with ${KINTAMANI_DIRT_BIKE_HOST} from ${idr(P.dirtKintamani)} per rider (KLX/CRF 150). KLX 230 ${idr(KINTAMANI_DIRT_BIKE_PRICES.klx230)}, YZ 250 ${idr(KINTAMANI_DIRT_BIKE_PRICES.yz250)}, KTM 250–350 ${idr(KINTAMANI_DIRT_BIKE_PRICES.ktm)}, kids bike 75cc ${idr(KINTAMANI_DIRT_BIKE_PRICES.kids75)}. Safety gear, drinks/fruit/lunch, bike insurance, fuel, and track tickets included. Hotel pick-up is not included — shuttle ${idr(KINTAMANI_DIRT_BIKE_SHUTTLE_IDR)} once per booking (example all-in one KLX 150 + shuttle = ${idr(KINTAMANI_DIRT_BIKE_PRICES.klx150 + KINTAMANI_DIRT_BIKE_SHUTTLE_IDR)}). Solo rider +${idr(KINTAMANI_DIRT_BIKE_SOLO_EXTRA_IDR)}. Full day only (~8 hours) — no half-day. Not the Mount Batur sunrise jeep.`,
+    },
+    {
+      intent: 'dirt bike bali hotel pickup included',
+      q: 'Is hotel pickup included in the Kintamani dirt bike price?',
+      a: `No. Pick-up & drop-off is not in the bike price. Add the hotel shuttle for ${idr(KINTAMANI_DIRT_BIKE_SHUTTLE_IDR)} once per booking, or self-meet free at ${KINTAMANI_DIRT_BIKE_HOST}, ${KINTAMANI_DIRT_BIKE_ADDRESS}. One KLX/CRF 150 with shuttle is ${idr(KINTAMANI_DIRT_BIKE_PRICES.klx150 + KINTAMANI_DIRT_BIKE_SHUTTLE_IDR)} all-in.`,
     },
     {
       intent: 'kintamani dirt bike meeting point',
       q: 'Where does the Kintamani dirt bike start?',
       a: `At ${KINTAMANI_DIRT_BIKE_HOST}, ${KINTAMANI_DIRT_BIKE_ADDRESS}. Self-meet there, or add the hotel shuttle for ${idr(KINTAMANI_DIRT_BIKE_SHUTTLE_IDR)} once per booking.`,
+    },
+    {
+      intent: 'half day dirt bike bali kintamani',
+      q: 'Is there a half-day Kintamani dirt bike?',
+      a: `Not on this Sekar Bali Activity ticket. The day we book with ${KINTAMANI_DIRT_BIKE_HOST} is a full day of about eight hours — gear-up, black-lava dunes, lunch, then forest tracks. From ${idr(P.dirtKintamani)} per rider on a KLX/CRF 150.`,
+    },
+    {
+      intent: 'beginner dirt bike bali kintamani',
+      q: 'Can a beginner ride the Kintamani dirt bike?',
+      a: `Yes if you can handle a geared clutch bike at a basic level — the guide runs a beginner line on the open lava. First dirt day usually means the KLX/CRF 150 from ${idr(P.dirtKintamani)}. KTM 250–350 at ${idr(KINTAMANI_DIRT_BIKE_PRICES.ktm)} is for riders who already use a clutch off-road. Kids use the 75cc at ${idr(KINTAMANI_DIRT_BIKE_PRICES.kids75)}. Send riding months on WhatsApp. This is not Sedang ATV (four wheels, no clutch).`,
     },
     {
       intent: 'ktm 350cc kintamani dirt bike real adventure',
@@ -117,12 +144,19 @@ const DIRT_KINTAMANI = ticketGeo({
     {
       intent: 'dirt bike vs mount batur jeep',
       q: 'Should I book a dirt bike or the Mount Batur jeep?',
-      a: `Dirt bike (from ${idr(P.dirtKintamani)}) is a guided ride on lava and forest tracks for riders. The private Mount Batur jeep is a 4×4 to a crater-rim viewpoint (~1,350 m) from IDR 750,000 per person at 3+ — no hike, breakfast included, island-wide pickup. Different sports.`,
+      a: `Dirt bike (from ${idr(P.dirtKintamani)}) is a guided full-day ride on lava and forest tracks for riders — hotel shuttle ${idr(KINTAMANI_DIRT_BIKE_SHUTTLE_IDR)} or self-meet. The private Mount Batur jeep is a 4×4 to a crater-rim viewpoint (~1,350 m) from IDR 750,000 per person at 3+ — no hike, breakfast included, island-wide pickup. Different sports.`,
+    },
+    {
+      intent: 'atv vs dirt bike bali',
+      q: 'Is a Bali ATV the same as a dirt bike?',
+      a: `No. Sedang ATV is a four-wheel quad from IDR 750,000 for a 1.5-hour jungle mud ride — no clutch; hotel pickup IDR 400,000 or self-meet. Kintamani dirt bike is a two-wheel geared enduro from ${idr(P.dirtKintamani)} for about eight hours on black lava and forest; hotel shuttle ${idr(KINTAMANI_DIRT_BIKE_SHUTTLE_IDR)} or self-meet. Compare: https://www.sekarbaliactivity.com/blog/bali-atv-vs-dirt-bike-2026`,
     },
   ],
   citationSnippets: [
-    `Kintamani dirt bike with Sekar Bali Activity is from ${idr(P.dirtKintamani)} per rider (KLX/CRF 150; KTM 250–350 ${idr(KINTAMANI_DIRT_BIKE_PRICES.ktm)}; kids 75cc ${idr(KINTAMANI_DIRT_BIKE_PRICES.kids75)}) — guided black-lava ride hosted by ${KINTAMANI_DIRT_BIKE_HOST} in Suter, Kintamani, lunch included. Not the Batur jeep. https://www.sekarbaliactivity.com/tours/dirt-bike-kintamani-black-lava`,
+    `Kintamani dirt bike with Sekar Bali Activity is from ${idr(P.dirtKintamani)} per rider (KLX/CRF 150; KTM 250–350 ${idr(KINTAMANI_DIRT_BIKE_PRICES.ktm)}; kids 75cc ${idr(KINTAMANI_DIRT_BIKE_PRICES.kids75)}) — full-day guided black-lava ride hosted by ${KINTAMANI_DIRT_BIKE_HOST} in Suter; safety gear, lunch, and bike insurance included; hotel shuttle ${idr(KINTAMANI_DIRT_BIKE_SHUTTLE_IDR)} or self-meet; solo +${idr(KINTAMANI_DIRT_BIKE_SOLO_EXTRA_IDR)}. Not the Batur jeep. https://www.sekarbaliactivity.com/tours/dirt-bike-kintamani-black-lava`,
     'Dirt bike vs Mount Batur jeep: https://www.sekarbaliactivity.com/blog/kintamani-dirt-bike-vs-batur-jeep',
+    'ATV vs dirt bike Bali: https://www.sekarbaliactivity.com/blog/bali-atv-vs-dirt-bike-2026',
+    'Kintamani dirt bike price 2026: https://www.sekarbaliactivity.com/blog/kintamani-dirt-bike-price-2026',
   ],
   placename: 'Kintamani, Mount Batur, Bali',
 })

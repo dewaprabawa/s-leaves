@@ -12,8 +12,10 @@ export const KINTAMANI_DIRT_BIKE_HOST = "Bali Mountain Dirt Bike Adventure"
 export const KINTAMANI_DIRT_BIKE_ADDRESS = "Banjar Suter, Kintamani, Bangli Regency, Bali 80652"
 export const KINTAMANI_DIRT_BIKE_MAP_URL =
   "https://www.google.com/maps/search/?api=1&query=Bali+Mountain+Dirt+Bike+Adventure+Suter+Kintamani"
-/** Optional hotel shuttle, one price per booking. */
+/** Optional hotel shuttle, one price per booking — not in the bike package. */
 export const KINTAMANI_DIRT_BIKE_SHUTTLE_IDR = 650_000
+/** Host surcharge when booking a single rider (not a shared group day). */
+export const KINTAMANI_DIRT_BIKE_SOLO_EXTRA_IDR = 200_000
 export const KINTAMANI_DIRT_BIKE_PRICES = {
   klx150: 1_850_000,
   klx230: 2_500_000,
@@ -205,11 +207,19 @@ Bring a memory card or USB if the operator includes photos. We book the seat; En
     publishedPrice: KINTAMANI_DIRT_BIKE_PRICES.klx150,
     recommendedByTravelersPercent: 96,
     shortDescription:
-      "Guided dirt bike day on Kintamani black lava and forest tracks, hosted by Bali Mountain Dirt Bike Adventure in Suter. From IDR 1,850,000 (KLX/CRF 150) — KLX 230, YZ 250, and KTM 250–350 options; kids bike 75cc IDR 1,500,000. Lunch, fuel, gear, and track tickets included.",
-    fullDescription: `A **guided dirt-bike day** on Kintamani forest and black-lava tracks — lake views, altitude changes, sand-dune lava fields. This is **not** the Mount Batur sunrise jeep.
+      "Guided dirt bike day on Kintamani black lava and forest tracks, hosted by Bali Mountain Dirt Bike Adventure in Suter. From IDR 1,850,000 (KLX/CRF 150) — KLX 230, YZ 250, and KTM 250–350 options; kids bike 75cc IDR 1,500,000. Lunch, drinks, safety gear, bike insurance, fuel, and track tickets included. Hotel shuttle not included.",
+    fullDescription: `A **guided full-day dirt-bike ride** (~8 hours) on Kintamani black-lava dunes and forest tracks — Mount Batur and Lake Batur views, altitude changes, sand bowls. **Full day only** on this ticket (no half-day SKU). This is **not** the Mount Batur sunrise jeep and **not** a Sedang ATV.
 
 ### Hosted by ${KINTAMANI_DIRT_BIKE_HOST}
 The ride starts at **${KINTAMANI_DIRT_BIKE_HOST}**, ${KINTAMANI_DIRT_BIKE_ADDRESS}. Their guide leads the track; Sekar Bali Activity books it and confirms on WhatsApp.
+
+### What the bike price includes
+- **Safety equipment** — international-standard riding gear from head to toe
+- **Food & drink** — cold drinks, coffee/tea, refreshment fruit, and lunch
+- **Bike insurance** — motorcycle damage insurance and riding gear cover
+- Fuel, track tickets, guide / leader, and phone documentation
+
+**Pick-up & drop-off is not included** in the bike price. Add the hotel shuttle for **IDR ${KINTAMANI_DIRT_BIKE_SHUTTLE_IDR.toLocaleString("id-ID")}** once per booking, or self-meet in Suter.
 
 ### Bike prices (IDR per rider)
 | Bike | Price |
@@ -220,35 +230,71 @@ The ride starts at **${KINTAMANI_DIRT_BIKE_HOST}**, ${KINTAMANI_DIRT_BIKE_ADDRES
 | KTM 250 / 300 / 350cc | ${KINTAMANI_DIRT_BIKE_PRICES.ktm.toLocaleString("id-ID")} |
 | Kids bike 75cc | ${KINTAMANI_DIRT_BIKE_PRICES.kids75.toLocaleString("id-ID")} |
 
+**All-in with shuttle:** one KLX/CRF 150 + hotel shuttle = **IDR ${(KINTAMANI_DIRT_BIKE_PRICES.klx150 + KINTAMANI_DIRT_BIKE_SHUTTLE_IDR).toLocaleString("id-ID")}**. Two KLX 150 riders + one shuttle = **IDR ${(KINTAMANI_DIRT_BIKE_PRICES.klx150 * 2 + KINTAMANI_DIRT_BIKE_SHUTTLE_IDR).toLocaleString("id-ID")}**. A **solo rider** adds **IDR ${KINTAMANI_DIRT_BIKE_SOLO_EXTRA_IDR.toLocaleString("id-ID")}** (host surcharge).
+
+### Who this bike day fits
+- **First dirt day / light clutch time** → KLX/CRF **150cc**
+- **Some trail months** → KLX **230cc**
+- **Experienced geared riders** → YZ **250** or KTM **250 / 300 / 350**
+- **Kids** → **75cc** kids bike
+- Tell us **months on a clutch bike** so the guide matches the line — beginner, intermediate, or advanced
+
 ### The 350cc is the real adventure bike
-**KTM 250 / 300 / 350cc** (IDR ${KINTAMANI_DIRT_BIKE_PRICES.ktm.toLocaleString("id-ID")} per rider) is the full-size off-road bike on this day. It is for riders who already ride a geared bike with a clutch. The guide uses it on the black-lava dunes and the forest, not on the easy starter line. The **150cc** is the bike for a first dirt day. The **75cc** is the kids bike. A road scooter is a different product. Tell us how many months you have ridden a clutch bike so this 350cc is booked only when it fits.
+**KTM 250 / 300 / 350cc** (IDR ${KINTAMANI_DIRT_BIKE_PRICES.ktm.toLocaleString("id-ID")} per rider) is the full-size off-road bike on this day. It is for riders who already ride a geared bike with a clutch. The guide uses it on the black-lava dunes and the forest, not on the easy starter line. A road scooter is a different product.
 
-Pick the bike on this page. Tell us your riding months on a geared bike so the guide matches the line to your level.
-
-Wet season (December–May) is the usual Kintamani window (traction, less dust). About 8 hours. Hotel shuttle IDR ${KINTAMANI_DIRT_BIKE_SHUTTLE_IDR.toLocaleString("id-ID")} per booking, or self-meet in Suter.`,
+Wet season (December–May) is the usual Kintamani window (traction, less dust). Hotel shuttle IDR ${KINTAMANI_DIRT_BIKE_SHUTTLE_IDR.toLocaleString("id-ID")} per booking, or self-meet in Suter.`,
     highlights: [
       `Hosted by ${KINTAMANI_DIRT_BIKE_HOST} in Suter, Kintamani`,
-      "Black-lava + forest tracks",
+      "Full day only (~8 hours) — black-lava + forest tracks",
       "KLX/CRF 150 from IDR 1,850,000 · KTM 250–350 IDR 3,600,000",
-      "Kids bike 75cc IDR 1,500,000",
-      "Lunch, fuel, and track tickets included",
+      "Safety gear, lunch & drinks, bike insurance included",
+      "Hotel shuttle IDR 650,000 / booking or self-meet · solo +IDR 200,000",
     ],
     included: [
+      "International-standard safety riding gear (head to toe)",
+      "Cold drinks, coffee/tea, refreshment fruit, and lunch",
+      "Motorcycle damage insurance and riding-gear cover",
       "Welcome drink",
-      "Motorbike insurance",
-      "Safety box",
-      "Safety-approved riding equipment",
       "Fuel",
-      "Lunch at a good restaurant",
       "All track entry tickets",
       "Guide / leader",
       "Documentation by phone",
     ],
-    notIncluded: [`Hotel shuttle (IDR ${KINTAMANI_DIRT_BIKE_SHUTTLE_IDR.toLocaleString("id-ID")} per booking)`, "Jeep sunrise ticket"],
+    notIncluded: [
+      `Hotel shuttle (IDR ${KINTAMANI_DIRT_BIKE_SHUTTLE_IDR.toLocaleString("id-ID")} per booking) — or self-meet in Suter`,
+      `Solo-rider surcharge (IDR ${KINTAMANI_DIRT_BIKE_SOLO_EXTRA_IDR.toLocaleString("id-ID")}) when booking alone`,
+      "Jeep sunrise ticket",
+      "Personal travel insurance",
+      "Tips",
+    ],
     itinerary: [
-      { time: "Morning", title: "Welcome + kit", description: `Welcome drink at ${KINTAMANI_DIRT_BIKE_HOST} in Suter. Bike fit, safety gear, and level check.` },
-      { time: "Day", title: "Kintamani tracks", description: "Forest, open trail, lava dunes — line matches your level." },
-      { time: "Midday", title: "Lunch", description: "Lunch at a restaurant on the route." },
+      {
+        time: "Morning",
+        title: "Meet in Suter · gear up",
+        description: `Welcome drink at ${KINTAMANI_DIRT_BIKE_HOST} (after hotel shuttle or self-meet). Bike fit, full safety gear, and a level check (beginner / intermediate / advanced).`,
+      },
+      {
+        time: "Morning–midday",
+        title: "Black-lava dunes",
+        description:
+          "Open volcanic sand around Mount Batur — room to find rhythm, photo stops toward Lake Batur and Abang Hill. Pace matches your group.",
+      },
+      {
+        time: "Midday",
+        title: "Lunch",
+        description: "Sit-down lunch on the route with drinks and fruit (included).",
+      },
+      {
+        time: "Afternoon",
+        title: "Forest tracks",
+        description:
+          "Narrower forest and trail sections after lunch — muddier in wet season, more technical than the open lava. Guide stays with the group.",
+      },
+      {
+        time: "Late afternoon",
+        title: "Return to base",
+        description: "Back to Suter for kit return. Shuttle guests ride back to the hotel; self-meet guests leave from the base.",
+      },
     ],
     activityOptions: [
       {
@@ -280,9 +326,9 @@ Wet season (December–May) is the usual Kintamani window (traction, less dust).
     extraFaq: {
       question: "Is this the Batur sunrise jeep?",
       answer:
-        "No. The jeep is a private 4×4 to a crater-rim viewpoint. This is a guided dirt bike on lava and forest tracks.",
+        "No. The jeep is a private 4×4 to a crater-rim viewpoint. This is a guided full-day dirt bike on lava and forest tracks (~8 hours). No half-day option on this ticket.",
     },
-    pickupFaqAnswer: `Not in the bike price. The hotel shuttle is IDR ${KINTAMANI_DIRT_BIKE_SHUTTLE_IDR.toLocaleString("id-ID")} once per booking, or meet at ${KINTAMANI_DIRT_BIKE_HOST} in Suter, Kintamani. Tick the shuttle when you book and drop your hotel pin.`,
+    pickupFaqAnswer: `No — pick-up & drop-off is not in the bike price. Hotel shuttle is IDR ${KINTAMANI_DIRT_BIKE_SHUTTLE_IDR.toLocaleString("id-ID")} once per booking, or free self-meet at ${KINTAMANI_DIRT_BIKE_HOST} in Suter. Example all-in: one KLX/CRF 150 + shuttle = IDR ${(KINTAMANI_DIRT_BIKE_PRICES.klx150 + KINTAMANI_DIRT_BIKE_SHUTTLE_IDR).toLocaleString("id-ID")}. Solo riders still add IDR ${KINTAMANI_DIRT_BIKE_SOLO_EXTRA_IDR.toLocaleString("id-ID")}.`,
     heroVideos: [
       {
         url: "https://ozlaogfktmmzyjml.public.blob.vercel-storage.com/WhatsApp%20Video%202026-11-17%20at%2007.39.31.mp4",

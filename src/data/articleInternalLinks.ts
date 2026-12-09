@@ -257,6 +257,9 @@ export const ACTIVITY_ARTICLE_CLUSTERS = {
     { title: 'Tumang cooking class', href: '/tours/balinese-cooking-class' },
   ],
   dirtBike: [
+    { title: 'Kintamani dirt bike price 2026', href: '/blog/kintamani-dirt-bike-price-2026' },
+    { title: 'ATV vs dirt bike', href: '/blog/bali-atv-vs-dirt-bike-2026' },
+    { title: 'Beginner dirt bike Bali', href: '/blog/beginner-dirt-bike-bali-kintamani-2026' },
     { title: 'Kintamani dirt bike vs Batur jeep', href: '/blog/kintamani-dirt-bike-vs-batur-jeep' },
     { title: 'Motorbike vs dirt bike', href: '/blog/bali-motorbike-tour-vs-dirt-bike-2026' },
     { title: 'Which Bali wheels', href: '/blog/which-bali-wheels-2026' },
@@ -430,6 +433,9 @@ const SLUG_TO_CLUSTER: Record<string, ClusterId> = {
   'ubud-workshop-classes-2026': 'workshops',
   'kintamani-dirt-bike-vs-batur-jeep': 'dirtBike',
   'kintamani-dirt-bike-rainy-season-2026': 'dirtBike',
+  'kintamani-dirt-bike-price-2026': 'dirtBike',
+  'bali-atv-vs-dirt-bike-2026': 'dirtBike',
+  'beginner-dirt-bike-bali-kintamani-2026': 'dirtBike',
   'bali-rafting-rainy-season-oct-dec-2026': 'rafting',
   'mount-batur-jeep-new-year-sunrise-2026': 'jeep',
   'atv-rafting-from-seminyak-canggu-kuta-2026': 'atv',
@@ -572,8 +578,10 @@ const CROSS_CLUSTER: Record<ClusterId, ArticleLink[]> = {
     HUB,
   ],
   dirtBike: [
+    { title: 'Dirt bike price 2026', href: '/blog/kintamani-dirt-bike-price-2026' },
+    { title: 'ATV vs dirt bike', href: '/blog/bali-atv-vs-dirt-bike-2026' },
+    { title: 'Beginner dirt bike', href: '/blog/beginner-dirt-bike-bali-kintamani-2026' },
     { title: 'Jeep vs sunrise trek', href: '/blog/mount-batur-jeep-vs-sunrise-trek' },
-    { title: 'Canyoning vs buggies', href: '/blog/bali-canyoning-vs-tubing-vs-buggies' },
     HUB,
   ],
   site: [

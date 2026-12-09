@@ -702,7 +702,8 @@ export default function TourBookingCard(props: TourBookingCardProps) {
           ) : null}
           {props.tourSlug === KINTAMANI_DIRT_BIKE_SLUG ? (
             <p className="text-sm text-brand-green-light mt-1">
-              Hotel shuttle {formatIdr(KINTAMANI_DIRT_BIKE_SHUTTLE_IDR)} once per booking · or self-meet in Suter
+              Safety gear, lunch & bike insurance in the price · hotel shuttle{" "}
+              {formatIdr(KINTAMANI_DIRT_BIKE_SHUTTLE_IDR)} once · or self-meet in Suter
             </p>
           ) : null}
           {props.tourSlug === MOTORBIKE_TRIP_SLUG ? (

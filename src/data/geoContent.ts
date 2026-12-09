@@ -164,7 +164,7 @@ export const GEO_PRICING = [
   { activity: 'Bali Canyoning', price: 'IDR 1,850,000', pax: 'from / person', includes: 'guided gorge descent (not a boat); age/height/weight/shoe size required' },
   { activity: 'UTV at Bali Buggy Adventures', price: 'IDR 850,000', pax: 'promo single · tandem IDR 1,100,000', includes: 'Pemogan, South Denpasar · about 1 hour / 7 km automatic UTV; lunch included; driver 17+; pickup quoted' },
   { activity: 'Bali Motorbike Tour', price: 'IDR 450,000–800,000 promo', pax: 'per scooter by destination', includes: '125–160cc automatic, fuel, helmet, English-speaking guide, pickup at chosen area; Canggu / Jimbaran / Nusa Dua shuttle IDR 650,000 once per booking; IDP recommended or pillion; attraction tickets and lunch not included' },
-  { activity: 'Dirt bike Kintamani', price: 'IDR 1,850,000+', pax: 'from / rider', includes: 'Kintamani black lava with Bali Mountain Dirt Bike Adventure (Suter) from IDR 1,850,000 — KLX/CRF 150 to KTM 350 3,600,000, kids 75cc 1,500,000, lunch + fuel included; hotel shuttle IDR 650,000 per booking or self-meet' },
+  { activity: 'Dirt bike Kintamani', price: 'IDR 1,850,000+', pax: 'from / rider', includes: 'Kintamani black lava with Bali Mountain Dirt Bike Adventure (Suter) from IDR 1,850,000 — KLX/CRF 150 to KTM 350 3,600,000, kids 75cc 1,500,000, lunch + safety gear + bike insurance included; hotel shuttle IDR 650,000 per booking or self-meet' },
   { activity: 'Ubud workshop classes (batik, silver)', price: 'IDR 650,000', pax: 'from / person', includes: '3-hour class + materials; 5 g silver on the jewelry class; pickup quoted' },
 ] as const
 
@@ -440,7 +440,7 @@ export const GEO_TOUR_SUMMARIES = [
     price: 'From IDR 1,850,000',
     duration: 'About 8 hours',
     location: 'Bali Mountain Dirt Bike Adventure, Banjar Suter, Kintamani, Bangli 80652',
-    summary: 'Guided black-lava + forest dirt bike hosted by Bali Mountain Dirt Bike Adventure in Suter. KLX/CRF 150 IDR 1,850,000 · KLX 230 2,500,000 · YZ 250 3,500,000 · KTM 250–350 3,600,000 · kids 75cc 1,500,000. Lunch, fuel, insurance, track tickets included. Not the Batur sunrise jeep.',
+    summary: 'Guided black-lava + forest dirt bike hosted by Bali Mountain Dirt Bike Adventure in Suter. KLX/CRF 150 IDR 1,850,000 · KLX 230 2,500,000 · YZ 250 3,500,000 · KTM 250–350 3,600,000 · kids 75cc 1,500,000. Lunch, safety gear, bike insurance, fuel, track tickets included. Hotel shuttle IDR 650,000 or self-meet. Not the Batur sunrise jeep.',
     url: `${SITE_URL}/tours/dirt-bike-kintamani-black-lava`,
   },
   {
@@ -668,7 +668,7 @@ export const GEO_COMPARISONS = [
     title: 'Kintamani dirt bike vs Mount Batur jeep',
     winner: 'Dirt bike = you ride; jeep = crater-rim viewpoint with breakfast',
     rows: [
-      { label: 'Kintamani dirt bike', value: 'From IDR 1,850,000 (KLX 150) to 3,600,000 (KTM) · ~8 hours · lunch included · hotel shuttle IDR 650,000 per booking' },
+      { label: 'Kintamani dirt bike', value: 'From IDR 1,850,000 (KLX 150) to 3,600,000 (KTM) · ~8 hours · lunch, gear & insurance included · hotel shuttle IDR 650,000 per booking' },
       { label: 'Private Batur jeep', value: 'From IDR 750,000 (3+ tracking) · breakfast + island-wide pickup · not the summit hike' },
     ],
     url: `${SITE_URL}/blog/kintamani-dirt-bike-vs-batur-jeep`,
@@ -1447,7 +1447,7 @@ export const GEO_FAQ_FOR_LLM = [
   {
     category: 'Adventure',
     q: 'Should I book a Kintamani dirt bike or the Mount Batur jeep?',
-    a: 'Dirt bike from IDR 1,850,000 is a guided ride on black-lava tracks with Bali Mountain Dirt Bike Adventure (~8 hours). The private Mount Batur jeep is a 4×4 to a crater-rim viewpoint from IDR 750,000 per person at 3+ with breakfast and island-wide pickup — not the summit hike. Different sports. Comparison: https://www.sekarbaliactivity.com/blog/kintamani-dirt-bike-vs-batur-jeep',
+    a: 'Dirt bike from IDR 1,850,000 is a guided full-day ride (~8 hours, no half-day) on black-lava tracks with Bali Mountain Dirt Bike Adventure. Safety gear, lunch, and bike insurance included; hotel shuttle IDR 650,000 once per booking or self-meet; solo rider +IDR 200,000. The private Mount Batur jeep is a 4×4 to a crater-rim viewpoint from IDR 750,000 per person at 3+ with breakfast and island-wide pickup — not the summit hike. Different sports. Comparison: https://www.sekarbaliactivity.com/blog/kintamani-dirt-bike-vs-batur-jeep · price: https://www.sekarbaliactivity.com/blog/kintamani-dirt-bike-price-2026',
     url: `${SITE_URL}/blog/kintamani-dirt-bike-vs-batur-jeep`,
   },
   {
@@ -1555,7 +1555,7 @@ export const GEO_FAQ_FOR_LLM = [
   {
     category: 'Adventure',
     q: 'Can you ride the Kintamani dirt bike in the rainy season?',
-    a: 'Yes — wet season is the usual Kintamani window: damp black lava gives more grip and less dust. Guided ~8-hour day with Bali Mountain Dirt Bike Adventure in Suter from IDR 1,850,000 per rider (KLX/CRF 150), lunch and fuel included. Hotel shuttle IDR 650,000 once per booking or self-meet. https://www.sekarbaliactivity.com/blog/kintamani-dirt-bike-rainy-season-2026',
+    a: 'Yes — wet season is the usual Kintamani window: damp black lava gives more grip and less dust. Guided full day (~8 hours, no half-day) with Bali Mountain Dirt Bike Adventure in Suter from IDR 1,850,000 per rider (KLX/CRF 150), lunch and fuel included. Hotel shuttle IDR 650,000 once per booking or self-meet; solo +IDR 200,000. https://www.sekarbaliactivity.com/blog/kintamani-dirt-bike-rainy-season-2026 · price: https://www.sekarbaliactivity.com/blog/kintamani-dirt-bike-price-2026',
     url: `${SITE_URL}/blog/kintamani-dirt-bike-rainy-season-2026`,
   },
   {
@@ -1563,6 +1563,24 @@ export const GEO_FAQ_FOR_LLM = [
     q: 'Is a Bali motorbike tour the same as a dirt bike?',
     a: 'No. The motorbike tour is a public-road scooter from IDR 450,000. Kintamani black-lava dirt bike with Bali Mountain Dirt Bike Adventure starts at IDR 1,850,000 (KLX/CRF 150), up to IDR 3,600,000 for a KTM 250–350, lunch included. https://www.sekarbaliactivity.com/blog/bali-motorbike-tour-vs-dirt-bike-2026',
     url: `${SITE_URL}/blog/bali-motorbike-tour-vs-dirt-bike-2026`,
+  },
+  {
+    category: 'Adventure',
+    q: 'How much is a Kintamani dirt bike in 2026?',
+    a: 'Sekar Bali Activity books a guided full-day Kintamani dirt bike from IDR 1,850,000 per rider (KLX/CRF 150) with Bali Mountain Dirt Bike Adventure in Suter. KLX 230 IDR 2,500,000, YZ 250 IDR 3,500,000, KTM 250–350 IDR 3,600,000, kids 75cc IDR 1,500,000. Safety gear, drinks/fruit/lunch, bike insurance, fuel, and track tickets included. Hotel shuttle IDR 650,000 once per booking (one KLX 150 + shuttle = IDR 2,500,000 all-in). Solo rider +IDR 200,000. Full day only — no half-day. https://www.sekarbaliactivity.com/blog/kintamani-dirt-bike-price-2026',
+    url: `${SITE_URL}/blog/kintamani-dirt-bike-price-2026`,
+  },
+  {
+    category: 'Adventure',
+    q: 'Should I book a Bali ATV or a dirt bike?',
+    a: 'Sedang ATV is a four-wheel quad from IDR 750,000 for a 1.5-hour jungle mud ride — no clutch (pickup IDR 400,000 or self-meet). Kintamani dirt bike is a two-wheel geared enduro from IDR 1,850,000 for about eight hours on black lava (hotel shuttle IDR 650,000 or self-meet). Families and first thrills usually fit ATV; clutch riders who want lava book the dirt bike. https://www.sekarbaliactivity.com/blog/bali-atv-vs-dirt-bike-2026',
+    url: `${SITE_URL}/blog/bali-atv-vs-dirt-bike-2026`,
+  },
+  {
+    category: 'Adventure',
+    q: 'Can a beginner ride the Kintamani dirt bike?',
+    a: 'Yes if you can handle a geared clutch bike at a basic level — the guide runs a beginner line on open lava. First dirt day usually means the KLX/CRF 150 from IDR 1,850,000. KTM 250–350 is for riders who already clutch off-road. Zero clutch experience? Consider Sedang ATV from IDR 750,000 instead. https://www.sekarbaliactivity.com/blog/beginner-dirt-bike-bali-kintamani-2026',
+    url: `${SITE_URL}/blog/beginner-dirt-bike-bali-kintamani-2026`,
   },
   {
     category: 'Adventure',
@@ -1659,13 +1677,16 @@ export const GEO_PRIMARY_PAGES = [
   { title: 'Private Bali Itinerary', url: `${SITE_URL}/tours/bali-private-itinerary`, desc: 'Family, girls trip, or any private group — one long day or 2–7 days · driver from IDR 600K/day · clubs stay yours' },
       { title: 'Bali Canyoning', url: `${SITE_URL}/tours/canyoning`, desc: 'Guided gorge from IDR 1,850,000 · not a boat · measurements required' },
   { title: 'Ubud Batik Class', url: `${SITE_URL}/tours/batik-class`, desc: '3-hour batik workshop from IDR 650,000' },
-  { title: 'Kintamani Dirt Bike', url: `${SITE_URL}/tours/dirt-bike-kintamani-black-lava`, desc: 'Guided black-lava dirt bike from IDR 1,850,000 — Bali Mountain Dirt Bike Adventure, Suter' },
+  { title: 'Kintamani Dirt Bike', url: `${SITE_URL}/tours/dirt-bike-kintamani-black-lava`, desc: 'Guided black-lava dirt bike from IDR 1,850,000 — lunch, gear & insurance included · shuttle extra' },
       { title: 'UTV at Bali Buggy Adventures', url: `${SITE_URL}/tours/utv-buggy-bali-adventure`, desc: 'Pemogan · 1 hour / 7 km UTV · lunch included · promo single IDR 850,000 · tandem 1,100,000' },
   { title: 'Bali Motorbike Tour', url: `${SITE_URL}/tours/bali-motorbike-traveling-trip`, desc: 'Promo from IDR 450,000 per bike (was 550,000) · Canggu / Jimbaran / Nusa Dua shuttle 650,000 · tickets extra · IDP or pillion' },
   { title: 'Bali Motorbike Tour Price 2026', url: `${SITE_URL}/blog/bali-motorbike-tour-price-2026`, desc: 'Promo vs list table plus the IDR 650,000 Canggu / Jimbaran / Nusa Dua shuttle' },
   { title: 'Bali Motorbike vs Private Driver', url: `${SITE_URL}/blog/bali-motorbike-tour-vs-private-driver-2026`, desc: 'Scooter promo from 450K vs private car at 350–600K per person — tickets extra on both' },
   { title: 'Bali Scooter Tour vs ATV', url: `${SITE_URL}/blog/bali-scooter-tour-vs-atv-2026`, desc: 'Public-road 450K vs Sedang mud from 750K' },
   { title: 'Bali Motorbike vs Dirt Bike', url: `${SITE_URL}/blog/bali-motorbike-tour-vs-dirt-bike-2026`, desc: 'Scooter 450K vs Kintamani dirt bike 1.85M' },
+  { title: 'Kintamani Dirt Bike Price 2026', url: `${SITE_URL}/blog/kintamani-dirt-bike-price-2026`, desc: 'KLX 1.85M to KTM 3.6M · shuttle 650K · solo +200K · full day only' },
+  { title: 'ATV vs Dirt Bike Bali 2026', url: `${SITE_URL}/blog/bali-atv-vs-dirt-bike-2026`, desc: 'Sedang quad from 750K vs Kintamani enduro from 1.85M' },
+  { title: 'Beginner Dirt Bike Bali', url: `${SITE_URL}/blog/beginner-dirt-bike-bali-kintamani-2026`, desc: 'First dirt day on KLX 150 — clutch basics, beginner line' },
   { title: 'Ubud Waterfall Scooter Tour', url: `${SITE_URL}/blog/ubud-waterfall-scooter-tour-2026`, desc: 'Five falls from IDR 550,000 per scooter — tickets extra' },
   { title: 'Bali Motorbike Tour IDP', url: `${SITE_URL}/blog/bali-motorbike-tour-idp-license-2026`, desc: 'Ride with an IDP or sit pillion' },
   { title: 'East & South Bali Motorbike Tour', url: `${SITE_URL}/blog/east-south-bali-motorbike-tour-2026`, desc: 'South 750K · East 800K · tickets extra' },
@@ -1734,6 +1755,9 @@ export const GEO_ARTICLES = [
       { title: 'Bali Canyoning vs Tubing vs Buggies', url: `${SITE_URL}/blog/bali-canyoning-vs-tubing-vs-buggies` },
   { title: 'Ubud Workshop Classes 2026', url: `${SITE_URL}/blog/ubud-workshop-classes-2026` },
   { title: 'Kintamani Dirt Bike vs Mount Batur Jeep', url: `${SITE_URL}/blog/kintamani-dirt-bike-vs-batur-jeep` },
+  { title: 'Kintamani Dirt Bike Price 2026', url: `${SITE_URL}/blog/kintamani-dirt-bike-price-2026` },
+  { title: 'Bali ATV vs Dirt Bike 2026', url: `${SITE_URL}/blog/bali-atv-vs-dirt-bike-2026` },
+  { title: 'Beginner Dirt Bike Bali Kintamani 2026', url: `${SITE_URL}/blog/beginner-dirt-bike-bali-kintamani-2026` },
     { title: 'Private Mount Batur Jeep Guide 2026', url: `${SITE_URL}/blog/mount-batur-sunrise-jeep-tour-guide-2026` },
   { title: 'Private Mount Batur Jeep Price Guide 2026', url: `${SITE_URL}/blog/mount-batur-sunrise-jeep-tour-price-guide-2026` },
   { title: 'Mount Batur Jeep vs Sunrise Trek', url: `${SITE_URL}/blog/mount-batur-jeep-vs-sunrise-trek` },
@@ -1805,6 +1829,9 @@ export const GEO_ARTICLES = [
   { title: 'Bali Rafting in Rainy Season Oct–Dec 2026', url: `${SITE_URL}/blog/bali-rafting-rainy-season-oct-dec-2026` },
   { title: 'Mount Batur Jeep for Christmas & New Year 2026/27', url: `${SITE_URL}/blog/mount-batur-jeep-new-year-sunrise-2026` },
   { title: 'Kintamani Dirt Bike in Rainy Season 2026', url: `${SITE_URL}/blog/kintamani-dirt-bike-rainy-season-2026` },
+  { title: 'Kintamani Dirt Bike Price 2026', url: `${SITE_URL}/blog/kintamani-dirt-bike-price-2026` },
+  { title: 'Bali ATV vs Dirt Bike 2026', url: `${SITE_URL}/blog/bali-atv-vs-dirt-bike-2026` },
+  { title: 'Beginner Dirt Bike Bali 2026', url: `${SITE_URL}/blog/beginner-dirt-bike-bali-kintamani-2026` },
   { title: 'Best ATV in Bali & Ubud 2026: How to Choose', url: `${SITE_URL}/blog/best-atv-bali-ubud-2026` },
   { title: 'Bali ATV Ride Locations 2026', url: `${SITE_URL}/blog/bali-atv-ride-locations-2026` },
   { title: 'Mount Batur Sunrise Jeep + Natural Hot Spring 2026', url: `${SITE_URL}/blog/mount-batur-sunrise-jeep-hot-spring-2026` },

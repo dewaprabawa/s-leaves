@@ -398,20 +398,33 @@ function bookingSetupForAdventure(adventureId: string): {
   return { tour: toTourConfig(adv) }
 }
 
-function ExperienceCard({ tour }: { tour: Tour }) {
+function ExperienceCard({
+  tour,
+  compact = false,
+}: {
+  tour: Tour
+  compact?: boolean
+}) {
   return (
-    <article className="group">
+    <article className="group flex h-full flex-col">
       <Link
         href={`/tours/${tour.slug}`}
         onClick={() => notifyActivityClick(tour.title, "experience-card")}
-        className="block rounded-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-gold"
+        className="block flex-1 rounded-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-gold"
       >
-        <div className="relative mb-3 overflow-hidden rounded-2xl" style={{ aspectRatio: "4 / 3" }}>
+        <div
+          className={`relative overflow-hidden ${compact ? "mb-2 rounded-xl" : "mb-3 rounded-2xl"}`}
+          style={{ aspectRatio: "4 / 3" }}
+        >
           <Image
             src={tour.heroImage.url}
             alt={tour.heroImage.alt}
             fill
-            sizes="(max-width: 768px) 100vw, 33vw"
+            sizes={
+              compact
+                ? "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 20vw"
+                : "(max-width: 768px) 100vw, 33vw"
+            }
             className="object-cover transition-transform duration-700 group-hover:scale-[1.04]"
           />
           {tour.recommendedByTravelersPercent ? (
@@ -434,20 +447,30 @@ function ExperienceCard({ tour }: { tour: Tour }) {
           ) : null}
           {isInsuredTour(tour.slug) ? <InsuranceBadge slug={tour.slug} variant="card" /> : null}
         </div>
-        <p className="mb-1 text-sm text-brand-green-light">
+        <p className={`text-brand-green-light ${compact ? "mb-0.5 text-xs leading-snug" : "mb-1 text-sm"}`}>
           {getTourCategoryLabel(tour.category)}
           {tour.area ? ` · ${tour.area}` : ""}
         </p>
-        <h3 className="mb-2 text-base font-semibold leading-snug text-brand-green group-hover:text-accent-gold-dark">
+        <h3
+          className={`font-semibold leading-snug text-brand-green group-hover:text-accent-gold-dark ${
+            compact ? "mb-1.5 text-sm" : "mb-2 text-base"
+          }`}
+        >
           {tour.title}
         </h3>
-        <div className="flex items-center justify-between gap-3 text-sm">
+        <div
+          className={
+            compact
+              ? "flex flex-col gap-0.5 text-xs"
+              : "flex items-center justify-between gap-3 text-sm"
+          }
+        >
           <span className="inline-flex items-center gap-1.5 text-brand-green-light">
-            <Clock3 className="w-3.5 h-3.5" />
-            {tour.duration}
+            <Clock3 className={compact ? "h-3 w-3 shrink-0" : "h-3.5 w-3.5"} />
+            <span className={compact ? "leading-snug" : undefined}>{tour.duration}</span>
           </span>
           {tour.slug === "ubud-ricefield-cycling-tour" ? (
-            <span className="text-right">
+            <span className={compact ? "" : "text-right"}>
               <span className="block text-[11px] text-brand-green-light line-through">
                 IDR {CYCLING_LIST_IDR.toLocaleString("id-ID")}
               </span>
@@ -462,8 +485,13 @@ function ExperienceCard({ tour }: { tour: Tour }) {
           )}
         </div>
       </Link>
-      <div className="mt-3">
-        <AskAboutActivityButton slug={tour.slug} title={tour.title} variant="chip" />
+      <div className={compact ? "mt-2" : "mt-3"}>
+        <AskAboutActivityButton
+          slug={tour.slug}
+          title={tour.title}
+          variant="chip"
+          className={compact ? "h-9 w-full px-3 text-[10px]" : undefined}
+        />
       </div>
     </article>
   )
@@ -573,7 +601,7 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-6 px-2 py-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-4 px-2 py-5 sm:grid-cols-2 sm:gap-5 sm:py-6 lg:grid-cols-4">
           {[
             { icon: Compass, title: "Curated near Ubud", body: "ATV, rafting, jeep, cooking, and cycling with the stops written down before you book." },
             { icon: Clock3, title: "Book on WhatsApp", body: "Send the date and guest count. No payment is taken just to ask." },
@@ -584,7 +612,7 @@ export default function Home() {
               <item.icon className="mt-0.5 h-5 w-5 shrink-0 text-brand-green" aria-hidden="true" />
               <div>
                 <p className="font-semibold text-brand-green">{item.title}</p>
-                <p className="mt-1 text-sm leading-relaxed text-brand-green-light">{item.body}</p>
+                <p className="mt-0.5 text-sm leading-snug text-brand-green-light">{item.body}</p>
               </div>
             </div>
           ))}
@@ -592,30 +620,30 @@ export default function Home() {
       </section>
 
       {/* ═══ CATEGORY DISCOVERY ═══ */}
-      <section id="experiences" data-animate className="bg-white px-6 py-12 text-brand-green md:py-16 lg:px-12">
-        <div className="max-w-6xl mx-auto">
-          <div className={`mb-8 md:mb-10 ${isVisible("experiences") ? "animate-fade-in-up" : ""}`}>
-            <p className="text-accent-amber font-semibold tracking-[0.15em] uppercase text-sm mb-3">
+      <section id="experiences" data-animate className="bg-white px-4 pb-5 pt-1 text-brand-green sm:px-6 md:pb-6 md:pt-2 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <div className={`mb-3 ${isVisible("experiences") ? "animate-fade-in-up" : ""}`}>
+            <p className="mb-1.5 text-sm font-semibold uppercase tracking-[0.15em] text-accent-amber">
               Travel & activities
             </p>
-            <h2 className="text-3xl font-bold leading-tight text-brand-green md:text-4xl">
+            <h2 className="text-2xl font-bold leading-tight text-brand-green sm:text-3xl md:text-4xl">
               Pick a mood for your Ubud day
             </h2>
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5">
+          <div className="grid grid-cols-1 gap-x-3 gap-y-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
             {DISCOVERY_CATEGORIES.map((cat, i) => (
               <Link
                 key={cat.id}
                 href={cat.href}
-                className={`group rounded-2xl border border-black/10 bg-white px-5 py-6 transition-colors hover:border-accent-gold ${isVisible("experiences") ? "animate-fade-in-up" : ""}`}
-                style={{ animationDelay: `${i * 0.08}s` }}
+                className={`group flex h-full flex-col rounded-xl border border-black/10 bg-white px-4 py-4 transition-colors hover:border-accent-gold ${isVisible("experiences") ? "animate-fade-in-up" : ""}`}
+                style={{ animationDelay: `${i * 0.06}s` }}
               >
-                <p className="font-display text-xl uppercase font-bold mb-2 group-hover:text-accent-amber transition-colors">
+                <p className="mb-1.5 font-display text-lg font-bold uppercase transition-colors group-hover:text-accent-amber sm:text-xl">
                   {cat.label}
                 </p>
-                <p className="mb-4 text-sm leading-relaxed text-brand-green-light">{cat.blurb}</p>
+                <p className="mb-3 flex-1 text-sm leading-snug text-brand-green-light">{cat.blurb}</p>
                 <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-accent-amber">
-                  Explore <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
+                  Explore <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
                 </span>
               </Link>
             ))}
@@ -624,60 +652,60 @@ export default function Home() {
       </section>
 
       {/* ═══ TOP PICKS ═══ */}
-      <section id="top-picks" data-animate className="section-atmosphere py-20 md:py-28 px-6 lg:px-12">
-        <div className="max-w-7xl mx-auto">
-          <div className={`mb-12 md:mb-14 max-w-2xl ${isVisible("top-picks") ? "animate-fade-in-up" : ""}`}>
-            <p className="text-accent-gold-dark font-semibold tracking-[0.15em] uppercase text-sm mb-4">
+      <section id="top-picks" data-animate className="section-atmosphere px-4 py-5 sm:px-6 md:py-6 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <div className={`mb-3 max-w-2xl ${isVisible("top-picks") ? "animate-fade-in-up" : ""}`}>
+            <p className="mb-1 text-sm font-semibold uppercase tracking-[0.15em] text-accent-gold-dark">
               Handpicked
             </p>
-            <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-brand-green uppercase leading-tight mb-4">
+            <h2 className="mb-1 font-display text-3xl font-bold uppercase leading-tight text-brand-green sm:text-4xl md:text-5xl">
               Top picks near Ubud
             </h2>
-            <p className="text-lg text-brand-green-light">
+            <p className="text-base text-brand-green-light md:text-lg">
               Start with ATV + Ayung rafting — then Sedang ATV solo, private Batur jeep, Tumang cooking, and Pejeng cycling.
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8 md:gap-10">
+          <div className="grid grid-cols-1 gap-x-3 gap-y-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 xl:gap-x-2.5 xl:gap-y-7">
             {topPicks.map((tour) => (
-              <ExperienceCard key={tour.id} tour={tour} />
+              <ExperienceCard key={tour.id} tour={tour} compact />
             ))}
           </div>
         </div>
       </section>
 
       {/* ═══ DAY PACKAGES ═══ */}
-      <section id="packages" data-animate className="bg-sand py-20 md:py-28 px-6 lg:px-12">
-        <div className="max-w-6xl mx-auto">
-          <div className={`mb-12 ${isVisible("packages") ? "animate-fade-in-up" : ""}`}>
-            <p className="text-accent-gold-dark font-semibold tracking-[0.15em] uppercase text-sm mb-4">
+      <section id="packages" data-animate className="bg-sand px-4 py-5 sm:px-6 md:py-6 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <div className={`mb-3 ${isVisible("packages") ? "animate-fade-in-up" : ""}`}>
+            <p className="mb-1 text-sm font-semibold uppercase tracking-[0.15em] text-accent-gold-dark">
               Stack your day
             </p>
-            <h2 className="font-display text-4xl md:text-5xl font-bold text-brand-green uppercase leading-tight mb-4">
+            <h2 className="mb-1 font-display text-3xl font-bold uppercase leading-tight text-brand-green sm:text-4xl md:text-5xl">
               Tour packages
             </h2>
-            <p className="text-brand-green-light max-w-2xl">
+            <p className="max-w-2xl text-base text-brand-green-light md:text-lg">
               Same-day combos and private circuits with inclusions spelled out before WhatsApp.
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 gap-x-3 gap-y-6 sm:grid-cols-2 xl:grid-cols-4 xl:gap-x-3 xl:gap-y-7">
             {packages.map((pkg, i) => (
               <article
                 key={pkg.id}
-                className={`border border-brand-green/10 p-6 md:p-8 flex flex-col ${isVisible("packages") ? "animate-fade-in-up" : ""}`}
+                className={`flex flex-col border border-brand-green/10 bg-white/40 p-4 sm:p-5 ${isVisible("packages") ? "animate-fade-in-up" : ""}`}
                 style={{ animationDelay: `${i * 0.06}s` }}
               >
-                <p className="text-xs font-bold uppercase tracking-wider text-accent-gold-dark mb-2">
+                <p className="mb-1.5 text-[11px] font-bold uppercase tracking-wider text-accent-gold-dark">
                   {pkg.tagline}
                 </p>
-                <h3 className="font-display text-2xl font-bold uppercase text-brand-green mb-2">
+                <h3 className="mb-1.5 font-display text-lg font-bold uppercase leading-snug text-brand-green sm:text-xl">
                   {pkg.name}
                 </h3>
-                <p className="text-sm text-brand-green-light leading-relaxed mb-4 flex-1">
+                <p className="mb-4 flex-1 text-sm leading-snug text-brand-green-light">
                   {pkg.description}
                 </p>
-                <div className="flex items-end justify-between gap-4">
+                <div className="mt-auto flex flex-col gap-3">
                   <div>
-                    <p className="text-xs uppercase tracking-wider text-brand-green-light mb-1">
+                    <p className="mb-0.5 text-[11px] uppercase tracking-wider text-brand-green-light">
                       {pkg.duration} · from
                     </p>
                     {pkg.priceWas && pkg.priceWas > pkg.priceFrom ? (
@@ -688,7 +716,7 @@ export default function Home() {
                         from
                       />
                     ) : (
-                      <p className="text-2xl font-bold text-brand-green">
+                      <p className="text-xl font-bold text-brand-green">
                         IDR {pkg.priceFrom.toLocaleString("id-ID")}
                       </p>
                     )}
@@ -697,14 +725,14 @@ export default function Home() {
                     <button
                       type="button"
                       onClick={() => openComboBooking(pkg.id)}
-                      className="shrink-0 h-11 px-5 bg-brand-green text-sand text-sm font-bold uppercase tracking-wider hover:bg-ink-soft transition-colors"
+                      className="inline-flex h-10 w-full items-center justify-center bg-brand-green px-4 text-xs font-bold uppercase tracking-wider text-sand transition-colors hover:bg-ink-soft"
                     >
                       Book package
                     </button>
                   ) : (
                     <Link
                       href={pkg.href}
-                      className="shrink-0 inline-flex items-center h-11 px-5 bg-brand-green text-sand text-sm font-bold uppercase tracking-wider hover:bg-ink-soft transition-colors"
+                      className="inline-flex h-10 w-full items-center justify-center bg-brand-green px-4 text-xs font-bold uppercase tracking-wider text-sand transition-colors hover:bg-ink-soft"
                     >
                       View details
                     </Link>
@@ -725,21 +753,25 @@ export default function Home() {
             key={section.id}
             id={section.anchor}
             data-animate
-            className="py-16 md:py-24 px-6 lg:px-12 border-t border-brand-green/8"
+            className="border-t border-brand-green/8 px-4 py-5 sm:px-6 md:py-6 lg:px-8"
           >
-            <div className="max-w-7xl mx-auto">
-              <div className={`mb-10 max-w-2xl ${isVisible(section.anchor) ? "animate-fade-in-up" : ""}`}>
-                <p className="text-accent-gold-dark font-semibold tracking-[0.15em] uppercase text-sm mb-3">
+            <div className="mx-auto max-w-7xl">
+              <div
+                className={`mb-3 max-w-2xl ${
+                  isVisible(section.anchor) ? "animate-fade-in-up" : ""
+                }`}
+              >
+                <p className="mb-1 text-sm font-semibold uppercase tracking-[0.15em] text-accent-gold-dark">
                   {section.eyebrow}
                 </p>
-                <h2 className="font-display text-3xl md:text-5xl font-bold text-brand-green uppercase leading-tight mb-3">
+                <h2 className="mb-1 font-display text-3xl font-bold uppercase leading-tight text-brand-green sm:text-4xl md:text-5xl">
                   {section.title}
                 </h2>
-                <p className="text-brand-green-light">{section.subtitle}</p>
+                <p className="text-sm text-brand-green-light md:text-base">{section.subtitle}</p>
               </div>
-              <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+              <div className="grid grid-cols-1 gap-x-3 gap-y-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 xl:gap-x-2.5 xl:gap-y-7">
                 {items.map((tour) => (
-                  <ExperienceCard key={tour.id} tour={tour} />
+                  <ExperienceCard key={tour.id} tour={tour} compact />
                 ))}
               </div>
             </div>
@@ -748,21 +780,21 @@ export default function Home() {
       })}
 
       {/* ═══ QUICK BOOK ADVENTURES (WhatsApp-ready SKUs) ═══ */}
-      <section id="adventures" data-animate className="section-atmosphere py-20 md:py-28 px-6 lg:px-12 w-full">
-        <div className="max-w-7xl mx-auto">
-          <div className={`text-center mb-14 ${isVisible("adventures") ? "animate-fade-in-up" : ""}`}>
-            <p className="text-accent-gold-dark font-semibold tracking-[0.15em] uppercase text-sm mb-4">
+      <section id="adventures" data-animate className="section-atmosphere w-full px-4 py-5 sm:px-6 md:py-6 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <div className={`mb-3 max-w-2xl ${isVisible("adventures") ? "animate-fade-in-up" : ""}`}>
+            <p className="mb-1 text-sm font-semibold uppercase tracking-[0.15em] text-accent-gold-dark">
               Instant WhatsApp booking
             </p>
-            <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-brand-green uppercase leading-tight mb-4">
+            <h2 className="mb-1 font-display text-3xl font-bold uppercase leading-tight text-brand-green sm:text-4xl md:text-5xl">
               Core activity packages
             </h2>
-            <p className="text-lg text-brand-green-light max-w-2xl mx-auto">
+            <p className="text-sm text-brand-green-light md:text-base">
               Ricefield cycling with free Ubud pickup, a private Mount Batur jeep, plus ATV and river days — book in minutes on WhatsApp.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+          <div className="grid grid-cols-1 gap-x-3 gap-y-6 sm:grid-cols-2 xl:grid-cols-3 xl:gap-x-2.5 xl:gap-y-7">
             {ADVENTURES.map((adv, i) => {
               const IconComponent = ADVENTURE_ICONS[adv.id] ?? Compass
               const isCycling = adv.id === "cycling"
@@ -771,75 +803,75 @@ export default function Home() {
               return (
                 <article
                   key={adv.id}
-                  className={`adventure-card bg-white overflow-hidden relative group border border-brand-green/8 ${isVisible("adventures") ? "animate-fade-in-up" : ""}`}
-                  style={{ animationDelay: `${i * 0.1}s` }}
+                  className={`adventure-card group relative flex flex-col overflow-hidden border border-brand-green/8 bg-white ${isVisible("adventures") ? "animate-fade-in-up" : ""}`}
+                  style={{ animationDelay: `${i * 0.08}s` }}
                 >
-                  <div className="relative h-56 md:h-64 overflow-hidden">
+                  <div className="relative h-44 overflow-hidden sm:h-48">
                     <Image
                       src={adv.image}
                       alt={adv.imageAlt}
                       width={800}
                       height={512}
-                      sizes="(max-width: 768px) 100vw, 50vw"
+                      sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 33vw"
                       loading="lazy"
-                      className="adventure-card-image w-full h-full object-cover"
+                      className="adventure-card-image h-full w-full object-cover"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-brand-green/50 to-transparent" />
-                    <div className="absolute top-4 right-4">
+                    <div className="absolute top-3 right-3">
                       <PromoPrice price={price} originalPrice={original} variant="badge" from />
                     </div>
-                    {(adv.id === "jeep-sunrise" || adv.id === "kintamani-day") ? (
-                      <div className="absolute top-4 left-4 bg-accent-gold text-white text-xs font-bold px-3 py-1 uppercase tracking-wider">
+                    {adv.id === "jeep-sunrise" || adv.id === "kintamani-day" ? (
+                      <div className="absolute top-3 left-3 bg-accent-gold px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-white">
                         Private
                       </div>
                     ) : isCycling ? (
-                      <div className="absolute top-4 left-4 bg-brand-green text-sand text-xs font-bold px-3 py-1 uppercase tracking-wider">
+                      <div className="absolute top-3 left-3 bg-brand-green px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-sand">
                         Promo
                       </div>
                     ) : null}
-                    <div className="absolute bottom-4 left-4 flex items-center gap-2 text-sand text-sm font-medium">
-                      <Clock3 className="w-4 h-4" />
+                    <div className="absolute bottom-3 left-3 flex items-center gap-1.5 text-sm font-medium text-sand">
+                      <Clock3 className="h-3.5 w-3.5" />
                       <span>{adv.duration}</span>
                     </div>
-                    <div className="absolute bottom-4 right-4 w-12 h-12 rounded-full bg-accent-gold text-white flex items-center justify-center shadow-lg">
-                      <IconComponent className="w-5 h-5" />
+                    <div className="absolute bottom-3 right-3 flex h-10 w-10 items-center justify-center rounded-full bg-accent-gold text-white shadow-lg">
+                      <IconComponent className="h-4 w-4" />
                     </div>
                   </div>
-                  <div className="p-6 md:p-8">
-                    <h3 className="text-2xl font-bold text-brand-green font-display uppercase mb-1">
+                  <div className="flex flex-1 flex-col p-4 sm:p-5">
+                    <h3 className="mb-0.5 font-display text-lg font-bold uppercase leading-snug text-brand-green sm:text-xl">
                       {adv.name}
                     </h3>
-                    <span className="text-sm text-brand-green-light font-medium">
+                    <span className="text-xs font-medium text-brand-green-light sm:text-sm">
                       {adv.tagline} · {adv.paxLabel}
                     </span>
-                    <p className="text-brand-green-light text-sm leading-relaxed mt-4 mb-6">
+                    <p className="mt-2 mb-3 flex-1 text-sm leading-snug text-brand-green-light">
                       {adv.description}
                     </p>
-                    <div className="flex flex-wrap gap-x-4 gap-y-2 mb-6">
+                    <div className="mb-3 flex flex-wrap gap-x-3 gap-y-1.5">
                       {adv.highlights.map((h) => (
-                        <span key={h} className="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-green">
-                          <Check className="w-3.5 h-3.5 text-accent-gold" />
+                        <span key={h} className="inline-flex items-center gap-1 text-[11px] font-semibold text-brand-green">
+                          <Check className="h-3 w-3 text-accent-gold" />
                           {h}
                         </span>
                       ))}
                     </div>
-                    <div className="flex flex-col sm:flex-row gap-3">
+                    <div className="mt-auto flex flex-col gap-2">
                       <Link
                         href={`/tours/${adv.tourSlug}`}
                         onClick={() => notifyActivityClick(adv.name, "view-details")}
-                        className="w-full flex items-center justify-center gap-2 h-12 border-2 border-brand-green/15 text-brand-green font-bold text-sm uppercase tracking-wider hover:border-brand-green/30 hover:bg-sand transition-colors"
+                        className="flex h-10 w-full items-center justify-center gap-2 border-2 border-brand-green/15 text-xs font-bold uppercase tracking-wider text-brand-green transition-colors hover:border-brand-green/30 hover:bg-sand"
                       >
                         View Details
                       </Link>
                       <button
                         type="button"
                         onClick={() => openBooking(adv.id)}
-                        className="w-full flex items-center justify-center gap-2 h-12 bg-brand-green text-sand font-bold text-sm uppercase tracking-wider hover:bg-ink-soft transition-colors"
+                        className="flex h-10 w-full items-center justify-center gap-2 bg-brand-green text-xs font-bold uppercase tracking-wider text-sand transition-colors hover:bg-ink-soft"
                       >
-                        {(adv.id === "jeep-sunrise" || adv.id === "kintamani-day")
+                        {adv.id === "jeep-sunrise" || adv.id === "kintamani-day"
                           ? "Book private"
                           : "Book now"}{" "}
-                        <ArrowRight className="w-4 h-4" />
+                        <ArrowRight className="h-3.5 w-3.5" />
                       </button>
                     </div>
                   </div>
@@ -848,7 +880,7 @@ export default function Home() {
             })}
           </div>
 
-          <article className="mt-8 border-2 border-accent-gold/50 bg-white p-6 md:p-8 flex flex-col md:flex-row md:items-end gap-6">
+          <article className="mt-4 flex flex-col gap-4 border-2 border-accent-gold/50 bg-white p-4 sm:p-5 md:flex-row md:items-end md:gap-6">
             <div className="flex-1 space-y-3">
               <p className="text-xs font-bold uppercase tracking-wider text-accent-gold-dark inline-flex items-center gap-2">
                 <Zap className="w-3.5 h-3.5" />

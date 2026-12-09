@@ -70,28 +70,32 @@ export default function GeoAnswerBlock() {
           </h3>
         </div>
         <div className="overflow-x-auto">
-          <table className="w-full text-sm text-left">
+          <table className="w-full table-fixed text-left text-sm">
             <thead>
               <tr className="border-b border-brand-green/10 text-brand-green-light">
-                <th className="px-5 py-3 font-semibold">Tour</th>
-                <th className="px-5 py-3 font-semibold">Price</th>
-                <th className="px-5 py-3 font-semibold hidden sm:table-cell">Duration</th>
+                <th className="w-1/2 px-4 py-3 font-semibold sm:w-1/3 sm:px-5">Tour</th>
+                <th className="w-1/2 px-4 py-3 font-semibold sm:w-1/3 sm:px-5">Price</th>
+                <th className="hidden w-1/3 px-5 py-3 font-semibold sm:table-cell">Duration</th>
               </tr>
             </thead>
             <tbody>
               {GEO_TOUR_SUMMARIES.map((tour) => (
                 <tr key={tour.name} className="border-b border-brand-green/5 last:border-0">
-                  <td className="px-5 py-3">
+                  <td className="w-1/2 px-4 py-3 align-top sm:w-1/3 sm:px-5">
                     <Link
                       href={`/tours/${tour.slug}`}
-                      className="font-semibold text-brand-green hover:text-brand-green-light underline-offset-2 hover:underline"
+                      className="font-semibold text-brand-green underline-offset-2 hover:text-brand-green-light hover:underline"
                     >
                       {tour.name}
                     </Link>
-                    <p className="text-xs text-brand-green-light mt-0.5 hidden md:block">{tour.summary}</p>
+                    <p className="mt-0.5 hidden text-xs text-brand-green-light md:block">{tour.summary}</p>
                   </td>
-                  <td className="px-5 py-3 text-brand-green-light whitespace-nowrap">{tour.price}</td>
-                  <td className="px-5 py-3 text-brand-green-light hidden sm:table-cell">{tour.duration}</td>
+                  <td className="w-1/2 px-4 py-3 align-top break-words text-brand-green-light sm:w-1/3 sm:px-5">
+                    {tour.price}
+                  </td>
+                  <td className="hidden w-1/3 px-5 py-3 align-top text-brand-green-light sm:table-cell">
+                    {tour.duration}
+                  </td>
                 </tr>
               ))}
             </tbody>

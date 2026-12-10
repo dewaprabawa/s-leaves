@@ -513,7 +513,15 @@ function TourBrowseStrip({ tours }: { tours: Tour[] }) {
   )
 }
 
-function ExpandableDescription({ text }: { text: string }) {
+function ExpandableDescription({
+  text,
+  className = "mt-1.5 mb-2 sm:mt-2 sm:mb-3",
+  clampClassName = "line-clamp-2 sm:line-clamp-3",
+}: {
+  text: string
+  className?: string
+  clampClassName?: string
+}) {
   const [expanded, setExpanded] = useState(false)
   const [canExpand, setCanExpand] = useState(false)
   const textRef = useRef<HTMLParagraphElement>(null)
@@ -528,14 +536,14 @@ function ExpandableDescription({ text }: { text: string }) {
     measure()
     window.addEventListener("resize", measure)
     return () => window.removeEventListener("resize", measure)
-  }, [text, expanded])
+  }, [text, expanded, clampClassName])
 
   return (
-    <div className="mt-1.5 mb-2 sm:mt-2 sm:mb-3">
+    <div className={className}>
       <p
         ref={textRef}
         className={`text-sm leading-snug text-brand-green-light ${
-          expanded ? "" : "line-clamp-2 sm:line-clamp-3"
+          expanded ? "" : clampClassName
         }`}
       >
         {text}
@@ -767,9 +775,11 @@ export default function Home() {
                 <h3 className="mb-1.5 font-display text-lg font-bold uppercase leading-snug text-brand-green sm:text-xl">
                   {pkg.name}
                 </h3>
-                <p className="mb-4 line-clamp-4 flex-1 text-sm leading-snug text-brand-green-light sm:line-clamp-none">
-                  {pkg.description}
-                </p>
+                <ExpandableDescription
+                  text={pkg.description}
+                  className="mb-4 flex-1"
+                  clampClassName="line-clamp-4"
+                />
                 <div className="mt-auto flex flex-col gap-3">
                   <div>
                     <p className="mb-0.5 text-[11px] uppercase tracking-wider text-brand-green-light">

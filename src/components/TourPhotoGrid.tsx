@@ -160,7 +160,7 @@ export function TourPhotoMosaic({
 
   return (
     <>
-      <div className="grid grid-cols-1 gap-2 md:grid-cols-2">
+      <div className="relative grid grid-cols-1 gap-2 md:grid-cols-2">
         <div className="relative h-72 overflow-hidden rounded-2xl md:h-[28rem]">
           <button
             type="button"
@@ -178,12 +178,22 @@ export function TourPhotoMosaic({
             />
           </button>
           {children ? <div className="pointer-events-none absolute inset-0 z-10">{children}</div> : null}
+          {/* Mobile: button on hero so it isn’t cramped on a tiny side tile */}
+          {showAll ? (
+            <button
+              type="button"
+              onClick={() => setOpenIndex(0)}
+              className="absolute bottom-3 right-3 z-20 inline-flex h-10 items-center gap-1.5 rounded-full border border-black/10 bg-white px-3 text-xs font-semibold text-brand-green shadow-md md:hidden"
+            >
+              <LayoutGrid className="h-3.5 w-3.5" aria-hidden="true" />
+              Show all photos
+            </button>
+          ) : null}
         </div>
         {side.length ? (
-          <div className={`grid grid-cols-2 gap-2 ${side.length > 2 ? "h-72 grid-rows-2 md:h-[28rem]" : "h-36 md:h-[28rem]"}`}>
+          <div className={`relative grid grid-cols-2 gap-2 ${side.length > 2 ? "h-72 grid-rows-2 md:h-[28rem]" : "h-36 md:h-[28rem]"}`}>
             {side.map((photo, index) => {
               const photoIndex = index + 1
-              const isLast = index === side.length - 1
               return (
                 <div key={photo.url} className="relative h-full min-h-0 overflow-hidden rounded-2xl">
                   <button
@@ -201,19 +211,20 @@ export function TourPhotoMosaic({
                       className="object-cover"
                     />
                   </button>
-                  {showAll && isLast ? (
-                    <button
-                      type="button"
-                      onClick={() => setOpenIndex(0)}
-                      className="absolute bottom-3 right-3 z-10 inline-flex h-11 items-center gap-2 rounded-lg border border-black/10 bg-white px-3 text-sm font-semibold text-brand-green shadow-sm hover:bg-sand-dark"
-                    >
-                      <LayoutGrid className="h-4 w-4" aria-hidden="true" />
-                      Show all photos
-                    </button>
-                  ) : null}
                 </div>
               )
             })}
+            {/* Desktop: Airbnb-style control on the mosaic corner */}
+            {showAll ? (
+              <button
+                type="button"
+                onClick={() => setOpenIndex(0)}
+                className="absolute bottom-3 right-3 z-20 hidden h-11 items-center gap-2 rounded-lg border border-black/10 bg-white px-3 text-sm font-semibold text-brand-green shadow-sm hover:bg-sand-dark md:inline-flex"
+              >
+                <LayoutGrid className="h-4 w-4" aria-hidden="true" />
+                Show all photos
+              </button>
+            ) : null}
           </div>
         ) : null}
       </div>

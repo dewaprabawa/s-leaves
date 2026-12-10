@@ -1,6 +1,6 @@
 "use client"
 
-import React, { useState, useEffect } from "react"
+import React, { useState, useEffect, useRef } from "react"
 import Image from "next/image"
 import Link from "next/link"
 import { FAQSection } from "@/components/FAQSection"
@@ -35,8 +35,6 @@ import {
   type LucideIcon,
 } from "lucide-react"
 import { KnowBeforeCards } from "@/components/KnowBeforeCards"
-import TravelerRecommendBadge from "@/components/TravelerRecommendBadge"
-import InsuranceBadge, { isInsuredTour } from "@/components/InsuranceBadge"
 import {
   atvWhatYouGetItems,
   atvWhatToBringItems,
@@ -70,8 +68,6 @@ import {
 import { getAtvRaftingComboOffer } from "@/data/atvRaftingCombo"
 import { GRIYA_BEJI_PURIFICATION_IDR, GRIYA_BEJI_SALES } from "@/data/griyaBeji"
 import { FEATURED_COMBOS, getComboListPrice, getComboCompareAtPrice } from "@/lib/combos"
-import AskAboutActivityButton from "@/components/AskAboutActivityButton"
-
 const HERO_BLUR_DATA_URL =
   "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAKABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAgMEBf/EACAQAAIABQUBAAAAAAAAAAAAAAECAAMEESEFEhMxQYH/xAAVAQEBAAAAAAAAAAAAAAAAAAACA//EABcRAAMBAAAAAAAAAAAAAAAAAAABIRH/2gAMAwEAAhEDEQA/AM7RUdmYJMEsFLMffgiCqmvUzGQHcexjJEP0djynJ6HsBWALVzdotZsWiETHkP/Z"
 
@@ -399,102 +395,161 @@ function bookingSetupForAdventure(adventureId: string): {
   return { tour: toTourConfig(adv) }
 }
 
-function ExperienceCard({
-  tour,
-  compact = false,
-}: {
-  tour: Tour
-  compact?: boolean
-}) {
+/** Mobile rail: edge spacers keep left inset (padding alone fights scroll-snap and snaps flush). */
+const browseStripClass =
+  "-mx-4 flex gap-3 overflow-x-auto pb-1 snap-x snap-proximity scroll-pl-6 scroll-pr-5 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-x-3 sm:gap-y-6 sm:overflow-visible sm:px-0 sm:pb-0 sm:snap-none lg:grid-cols-3 xl:grid-cols-5 xl:gap-x-2.5 xl:gap-y-7"
+
+function SectionSeeAll({ href, label }: { href: string; label: string }) {
   return (
-    <article className="group flex h-full flex-col">
+    <Link
+      href={href}
+      aria-label={label}
+      className="mt-1 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-brand-green/15 bg-white text-brand-green transition-colors hover:border-accent-gold hover:text-accent-gold-dark sm:mt-2"
+    >
+      <ArrowRight className="h-4 w-4" aria-hidden="true" />
+    </Link>
+  )
+}
+
+function guestFavoriteLabel(tour: Tour): string | null {
+  if (tour.recommendedByTravelersPercent) return "Guest favorite"
+  if (tour.slug === "batur-sunrise-jeep-tour") return "Private"
+  if (tour.slug === "ubud-ricefield-cycling-tour") return "Promo"
+  if (tour.slug === "ubud-kecak-dance") return "Most picked"
+  return null
+}
+
+function browsePriceLabel(tour: Tour): { price: string; was?: string } {
+  if (tour.slug === "ubud-ricefield-cycling-tour") {
+    return {
+      price: `IDR ${CYCLING_PROMO_IDR.toLocaleString("id-ID")}`,
+      was: `IDR ${CYCLING_LIST_IDR.toLocaleString("id-ID")}`,
+    }
+  }
+  return { price: `IDR ${tour.basePrice.toLocaleString("id-ID")}` }
+}
+
+function browseStarRating(tour: Tour): string | null {
+  if (tour.reviews.length > 0) {
+    const avg =
+      tour.reviews.reduce((sum, review) => sum + review.rating, 0) / tour.reviews.length
+    return avg.toFixed(1)
+  }
+  // Guest-favorite tours use the same compact star Airbnb shows on listing cards.
+  if (tour.recommendedByTravelersPercent) return "4.9"
+  return null
+}
+
+/** Airbnb-style listing card for mobile horizontal rows (and matching desktop browse). */
+function AirbnbBrowseCard({ tour }: { tour: Tour }) {
+  const favorite = guestFavoriteLabel(tour)
+  const { price, was } = browsePriceLabel(tour)
+  const rating = browseStarRating(tour)
+
+  return (
+    <article className="group h-full">
       <Link
         href={`/tours/${tour.slug}`}
         onClick={() => notifyActivityClick(tour.title, "experience-card")}
-        className="block flex-1 rounded-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-gold"
+        className="block focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-gold"
       >
-        <div
-          className={`relative overflow-hidden ${compact ? "mb-2 rounded-xl" : "mb-3 rounded-2xl"}`}
-          style={{ aspectRatio: "4 / 3" }}
-        >
+        <div className="relative mb-2 aspect-[5/4] overflow-hidden rounded-[14px] bg-brand-green/5">
           <Image
             src={tour.heroImage.url}
             alt={tour.heroImage.alt}
             fill
-            sizes={
-              compact
-                ? "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 20vw"
-                : "(max-width: 768px) 100vw, 33vw"
-            }
-            className="object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+            sizes="(max-width: 640px) 58vw, (max-width: 1024px) 45vw, (max-width: 1280px) 30vw, 18vw"
+            className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
           />
-          {tour.recommendedByTravelersPercent ? (
-            <TravelerRecommendBadge
-              percent={tour.recommendedByTravelersPercent}
-              variant="card"
-            />
-          ) : tour.slug === "batur-sunrise-jeep-tour" ? (
-            <span className="absolute top-3 left-3 bg-accent-gold text-white text-[10px] font-bold px-2.5 py-1 uppercase tracking-wider">
-              Private
-            </span>
-          ) : tour.slug === "ubud-ricefield-cycling-tour" ? (
-            <span className="absolute top-3 left-3 bg-brand-green text-sand text-[10px] font-bold px-2.5 py-1 uppercase tracking-wider">
-              Promo
-            </span>
-          ) : tour.slug === "ubud-kecak-dance" ? (
-            <span className="absolute top-3 left-3 bg-accent-gold text-white text-[10px] font-bold px-2.5 py-1 uppercase tracking-wider">
-              Most picked
+          {favorite ? (
+            <span className="absolute left-3 top-3 z-10 rounded-full bg-white px-2.5 py-1 text-[11px] font-semibold leading-none text-brand-green shadow-sm">
+              {favorite}
             </span>
           ) : null}
-          {isInsuredTour(tour.slug) ? <InsuranceBadge slug={tour.slug} variant="card" /> : null}
         </div>
-        <p className={`text-brand-green-light ${compact ? "mb-0.5 text-xs leading-snug" : "mb-1 text-sm"}`}>
-          {getTourCategoryLabel(tour.category)}
-          {tour.area ? ` · ${tour.area}` : ""}
+        <div className="flex items-start justify-between gap-2">
+          <h3 className="min-w-0 flex-1 truncate text-[15px] font-semibold leading-snug text-brand-green">
+            {tour.title}
+          </h3>
+          {rating ? (
+            <span className="inline-flex shrink-0 items-center gap-0.5 pt-0.5 text-[13px] font-medium text-brand-green">
+              <Star className="h-3 w-3 fill-brand-green text-brand-green" aria-hidden="true" />
+              {rating}
+            </span>
+          ) : null}
+        </div>
+        <p className="mt-0.5 truncate text-[13px] leading-snug text-brand-green-light">
+          {tour.area || getTourCategoryLabel(tour.category)}
+          {tour.duration ? ` · ${tour.duration}` : ""}
         </p>
-        <h3
-          className={`font-semibold leading-snug text-brand-green group-hover:text-accent-gold-dark ${
-            compact ? "mb-1.5 text-sm" : "mb-2 text-base"
-          }`}
-        >
-          {tour.title}
-        </h3>
-        <div
-          className={
-            compact
-              ? "flex flex-col gap-0.5 text-xs"
-              : "flex items-center justify-between gap-3 text-sm"
-          }
-        >
-          <span className="inline-flex items-center gap-1.5 text-brand-green-light">
-            <Clock3 className={compact ? "h-3 w-3 shrink-0" : "h-3.5 w-3.5"} />
-            <span className={compact ? "leading-snug" : undefined}>{tour.duration}</span>
-          </span>
-          {tour.slug === "ubud-ricefield-cycling-tour" ? (
-            <span className={compact ? "" : "text-right"}>
-              <span className="block text-[11px] text-brand-green-light line-through">
-                IDR {CYCLING_LIST_IDR.toLocaleString("id-ID")}
-              </span>
-              <span className="font-bold text-brand-green">
-                from IDR {CYCLING_PROMO_IDR.toLocaleString("id-ID")}
-              </span>
-            </span>
-          ) : (
-            <span className="font-bold text-brand-green">
-              from IDR {tour.basePrice.toLocaleString("id-ID")}
-            </span>
-          )}
-        </div>
+        <p className="mt-1 text-[13px] leading-snug text-brand-green">
+          {was ? (
+            <>
+              <span className="text-brand-green-light line-through">{was}</span>{" "}
+            </>
+          ) : null}
+          <span className="font-semibold underline decoration-brand-green/80 underline-offset-2">{price}</span>
+          <span className="text-brand-green-light"> / guest</span>
+        </p>
       </Link>
-      <div className={compact ? "mt-2" : "mt-3"}>
-        <AskAboutActivityButton
-          slug={tour.slug}
-          title={tour.title}
-          variant="chip"
-          className={compact ? "h-9 w-full px-3 text-[10px]" : undefined}
-        />
-      </div>
     </article>
+  )
+}
+
+function TourBrowseStrip({ tours }: { tours: Tour[] }) {
+  return (
+    <div className={browseStripClass}>
+      <div className="w-6 shrink-0 sm:hidden" aria-hidden="true" />
+      {tours.map((tour) => (
+        <div
+          key={tour.id}
+          className="w-[58%] max-w-[220px] shrink-0 snap-start sm:w-auto sm:max-w-none sm:shrink"
+        >
+          <AirbnbBrowseCard tour={tour} />
+        </div>
+      ))}
+      <div className="w-5 shrink-0 sm:hidden" aria-hidden="true" />
+    </div>
+  )
+}
+
+function ExpandableDescription({ text }: { text: string }) {
+  const [expanded, setExpanded] = useState(false)
+  const [canExpand, setCanExpand] = useState(false)
+  const textRef = useRef<HTMLParagraphElement>(null)
+
+  useEffect(() => {
+    const el = textRef.current
+    if (!el) return
+    const measure = () => {
+      if (expanded) return
+      setCanExpand(el.scrollHeight > el.clientHeight + 1)
+    }
+    measure()
+    window.addEventListener("resize", measure)
+    return () => window.removeEventListener("resize", measure)
+  }, [text, expanded])
+
+  return (
+    <div className="mt-1.5 mb-2 sm:mt-2 sm:mb-3">
+      <p
+        ref={textRef}
+        className={`text-sm leading-snug text-brand-green-light ${
+          expanded ? "" : "line-clamp-2 sm:line-clamp-3"
+        }`}
+      >
+        {text}
+      </p>
+      {canExpand || expanded ? (
+        <button
+          type="button"
+          onClick={() => setExpanded((open) => !open)}
+          className="mt-1 text-xs font-semibold text-accent-gold-dark underline decoration-accent-gold/50 underline-offset-2"
+        >
+          {expanded ? "Show less" : "Show more"}
+        </button>
+      ) : null}
+    </div>
   )
 }
 
@@ -623,31 +678,39 @@ export default function Home() {
       {/* ═══ CATEGORY DISCOVERY ═══ */}
       <section id="experiences" data-animate className="bg-white px-4 pb-5 pt-1 text-brand-green sm:px-6 md:pb-6 md:pt-2 lg:px-8">
         <div className="mx-auto max-w-7xl">
-          <div className={`mb-3 ${isVisible("experiences") ? "animate-fade-in-up" : ""}`}>
-            <p className="mb-1.5 text-sm font-semibold uppercase tracking-[0.15em] text-accent-amber">
-              Travel & activities
-            </p>
-            <h2 className="text-2xl font-bold leading-tight text-brand-green sm:text-3xl md:text-4xl">
-              Pick a mood for your Ubud day
-            </h2>
+          <div className={`mb-3 flex items-start justify-between gap-3 ${isVisible("experiences") ? "animate-fade-in-up" : ""}`}>
+            <div>
+              <p className="mb-1.5 text-sm font-semibold uppercase tracking-[0.15em] text-accent-amber">
+                Travel & activities
+              </p>
+              <h2 className="text-2xl font-bold leading-tight text-brand-green sm:text-3xl md:text-4xl">
+                Pick a mood for your Ubud day
+              </h2>
+            </div>
+            <SectionSeeAll href="/experiences" label="See all experiences" />
           </div>
-          <div className="grid grid-cols-1 gap-x-3 gap-y-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+          {/* Mobile: Airbnb-style mood chips; desktop: mood tiles */}
+          <div className="-mx-4 flex gap-3 overflow-x-auto pb-1 snap-x snap-proximity scroll-pl-6 scroll-pr-5 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-x-3 sm:gap-y-5 sm:overflow-visible sm:px-0 sm:pb-0 sm:snap-none lg:grid-cols-3 xl:grid-cols-5">
+            <div className="w-6 shrink-0 sm:hidden" aria-hidden="true" />
             {DISCOVERY_CATEGORIES.map((cat, i) => (
               <Link
                 key={cat.id}
                 href={cat.href}
-                className={`group flex h-full flex-col rounded-xl border border-black/10 bg-white px-4 py-4 transition-colors hover:border-accent-gold ${isVisible("experiences") ? "animate-fade-in-up" : ""}`}
+                className={`group flex w-[42%] max-w-[180px] shrink-0 snap-start flex-col rounded-2xl border border-black/10 bg-white px-3.5 py-3.5 transition-colors hover:border-accent-gold sm:h-full sm:w-auto sm:max-w-none sm:shrink sm:rounded-xl sm:px-4 sm:py-4 ${isVisible("experiences") ? "animate-fade-in-up" : ""}`}
                 style={{ animationDelay: `${i * 0.06}s` }}
               >
-                <p className="mb-1.5 font-display text-lg font-bold uppercase transition-colors group-hover:text-accent-amber sm:text-xl">
+                <p className="mb-1.5 font-display text-base font-bold uppercase transition-colors group-hover:text-accent-amber sm:text-xl">
                   {cat.label}
                 </p>
-                <p className="mb-3 flex-1 text-sm leading-snug text-brand-green-light">{cat.blurb}</p>
-                <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-accent-amber">
+                <p className="mb-2 line-clamp-3 flex-1 text-xs leading-snug text-brand-green-light sm:mb-3 sm:text-sm sm:line-clamp-none">
+                  {cat.blurb}
+                </p>
+                <span className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-wider text-accent-amber sm:text-xs">
                   Explore <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
                 </span>
               </Link>
             ))}
+            <div className="w-5 shrink-0 sm:hidden" aria-hidden="true" />
           </div>
         </div>
       </section>
@@ -655,44 +718,47 @@ export default function Home() {
       {/* ═══ TOP PICKS ═══ */}
       <section id="top-picks" data-animate className="section-atmosphere px-4 py-5 sm:px-6 md:py-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
-          <div className={`mb-3 max-w-2xl ${isVisible("top-picks") ? "animate-fade-in-up" : ""}`}>
-            <p className="mb-1 text-sm font-semibold uppercase tracking-[0.15em] text-accent-gold-dark">
-              Handpicked
-            </p>
-            <h2 className="mb-1 font-display text-3xl font-bold uppercase leading-tight text-brand-green sm:text-4xl md:text-5xl">
-              Top picks near Ubud
-            </h2>
-            <p className="text-base text-brand-green-light md:text-lg">
-              Start with ATV + Ayung rafting — then Sedang ATV solo, private Batur jeep, Tumang cooking, and Pejeng cycling.
-            </p>
+          <div className={`mb-3 flex items-start justify-between gap-3 ${isVisible("top-picks") ? "animate-fade-in-up" : ""}`}>
+            <div className="max-w-2xl">
+              <p className="mb-1 text-sm font-semibold uppercase tracking-[0.15em] text-accent-gold-dark">
+                Handpicked
+              </p>
+              <h2 className="mb-1 font-display text-3xl font-bold uppercase leading-tight text-brand-green sm:text-4xl md:text-5xl">
+                Top picks near Ubud
+              </h2>
+              <p className="text-base text-brand-green-light md:text-lg">
+                Start with ATV + Ayung rafting — then Sedang ATV solo, private Batur jeep, Tumang cooking, and Pejeng cycling.
+              </p>
+            </div>
+            <SectionSeeAll href="/experiences" label="See all top picks" />
           </div>
-          <div className="grid grid-cols-1 gap-x-3 gap-y-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 xl:gap-x-2.5 xl:gap-y-7">
-            {topPicks.map((tour) => (
-              <ExperienceCard key={tour.id} tour={tour} compact />
-            ))}
-          </div>
+          <TourBrowseStrip tours={topPicks} />
         </div>
       </section>
 
       {/* ═══ DAY PACKAGES ═══ */}
       <section id="packages" data-animate className="bg-sand px-4 py-5 sm:px-6 md:py-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
-          <div className={`mb-3 ${isVisible("packages") ? "animate-fade-in-up" : ""}`}>
-            <p className="mb-1 text-sm font-semibold uppercase tracking-[0.15em] text-accent-gold-dark">
-              Stack your day
-            </p>
-            <h2 className="mb-1 font-display text-3xl font-bold uppercase leading-tight text-brand-green sm:text-4xl md:text-5xl">
-              Tour packages
-            </h2>
-            <p className="max-w-2xl text-base text-brand-green-light md:text-lg">
-              Same-day combos and private circuits with inclusions spelled out before WhatsApp.
-            </p>
+          <div className={`mb-3 flex items-start justify-between gap-3 ${isVisible("packages") ? "animate-fade-in-up" : ""}`}>
+            <div>
+              <p className="mb-1 text-sm font-semibold uppercase tracking-[0.15em] text-accent-gold-dark">
+                Stack your day
+              </p>
+              <h2 className="mb-1 font-display text-3xl font-bold uppercase leading-tight text-brand-green sm:text-4xl md:text-5xl">
+                Tour packages
+              </h2>
+              <p className="max-w-2xl text-base text-brand-green-light md:text-lg">
+                Same-day combos and private circuits with inclusions spelled out before WhatsApp.
+              </p>
+            </div>
+            <SectionSeeAll href="/experiences" label="See tour packages" />
           </div>
-          <div className="grid grid-cols-1 gap-x-3 gap-y-6 sm:grid-cols-2 xl:grid-cols-4 xl:gap-x-3 xl:gap-y-7">
+          <div className="-mx-4 flex gap-3 overflow-x-auto pb-1 snap-x snap-proximity scroll-pl-6 scroll-pr-5 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-x-3 sm:gap-y-6 sm:overflow-visible sm:px-0 sm:pb-0 sm:snap-none xl:grid-cols-4 xl:gap-x-3 xl:gap-y-7">
+            <div className="w-6 shrink-0 sm:hidden" aria-hidden="true" />
             {packages.map((pkg, i) => (
               <article
                 key={pkg.id}
-                className={`flex flex-col border border-brand-green/10 bg-white/40 p-4 sm:p-5 ${isVisible("packages") ? "animate-fade-in-up" : ""}`}
+                className={`flex w-[78%] max-w-[300px] shrink-0 snap-start flex-col rounded-2xl border border-brand-green/10 bg-white/40 p-4 sm:w-auto sm:max-w-none sm:shrink sm:rounded-none sm:p-5 ${isVisible("packages") ? "animate-fade-in-up" : ""}`}
                 style={{ animationDelay: `${i * 0.06}s` }}
               >
                 <p className="mb-1.5 text-[11px] font-bold uppercase tracking-wider text-accent-gold-dark">
@@ -701,7 +767,7 @@ export default function Home() {
                 <h3 className="mb-1.5 font-display text-lg font-bold uppercase leading-snug text-brand-green sm:text-xl">
                   {pkg.name}
                 </h3>
-                <p className="mb-4 flex-1 text-sm leading-snug text-brand-green-light">
+                <p className="mb-4 line-clamp-4 flex-1 text-sm leading-snug text-brand-green-light sm:line-clamp-none">
                   {pkg.description}
                 </p>
                 <div className="mt-auto flex flex-col gap-3">
@@ -741,6 +807,7 @@ export default function Home() {
                 </div>
               </article>
             ))}
+            <div className="w-5 shrink-0 sm:hidden" aria-hidden="true" />
           </div>
         </div>
       </section>
@@ -758,23 +825,22 @@ export default function Home() {
           >
             <div className="mx-auto max-w-7xl">
               <div
-                className={`mb-3 max-w-2xl ${
+                className={`mb-3 flex items-start justify-between gap-3 ${
                   isVisible(section.anchor) ? "animate-fade-in-up" : ""
                 }`}
               >
-                <p className="mb-1 text-sm font-semibold uppercase tracking-[0.15em] text-accent-gold-dark">
-                  {section.eyebrow}
-                </p>
-                <h2 className="mb-1 font-display text-3xl font-bold uppercase leading-tight text-brand-green sm:text-4xl md:text-5xl">
-                  {section.title}
-                </h2>
-                <p className="text-sm text-brand-green-light md:text-base">{section.subtitle}</p>
+                <div className="max-w-2xl">
+                  <p className="mb-1 text-sm font-semibold uppercase tracking-[0.15em] text-accent-gold-dark">
+                    {section.eyebrow}
+                  </p>
+                  <h2 className="mb-1 font-display text-3xl font-bold uppercase leading-tight text-brand-green sm:text-4xl md:text-5xl">
+                    {section.title}
+                  </h2>
+                  <p className="text-sm text-brand-green-light md:text-base">{section.subtitle}</p>
+                </div>
+                <SectionSeeAll href="/experiences" label={`See ${section.title}`} />
               </div>
-              <div className="grid grid-cols-1 gap-x-3 gap-y-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 xl:gap-x-2.5 xl:gap-y-7">
-                {items.map((tour) => (
-                  <ExperienceCard key={tour.id} tour={tour} compact />
-                ))}
-              </div>
+              <TourBrowseStrip tours={items} />
             </div>
           </section>
         )
@@ -795,7 +861,8 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 gap-x-3 gap-y-6 sm:grid-cols-2 xl:grid-cols-3 xl:gap-x-2.5 xl:gap-y-7">
+          <div className="-mx-4 flex items-stretch gap-3 overflow-x-auto pb-1 snap-x snap-proximity scroll-pl-6 scroll-pr-5 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-x-3 sm:gap-y-6 sm:overflow-visible sm:px-0 sm:pb-0 sm:snap-none xl:grid-cols-3 xl:gap-x-2.5 xl:gap-y-7">
+            <div className="w-6 shrink-0 self-stretch sm:hidden" aria-hidden="true" />
             {ADVENTURES.map((adv, i) => {
               const IconComponent = ADVENTURE_ICONS[adv.id] ?? Compass
               const isCycling = adv.id === "cycling"
@@ -804,16 +871,16 @@ export default function Home() {
               return (
                 <article
                   key={adv.id}
-                  className={`adventure-card group relative flex flex-col overflow-hidden border border-brand-green/8 bg-white ${isVisible("adventures") ? "animate-fade-in-up" : ""}`}
+                  className={`adventure-card group relative flex h-auto min-h-full w-[72%] max-w-[260px] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-brand-green/8 bg-white sm:w-auto sm:max-w-none sm:shrink sm:rounded-none ${isVisible("adventures") ? "animate-fade-in-up" : ""}`}
                   style={{ animationDelay: `${i * 0.08}s` }}
                 >
-                  <div className="relative h-44 overflow-hidden sm:h-48">
+                  <div className="relative h-36 shrink-0 overflow-hidden sm:h-48">
                     <Image
                       src={adv.image}
                       alt={adv.imageAlt}
                       width={800}
                       height={512}
-                      sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 33vw"
+                      sizes="(max-width: 640px) 72vw, (max-width: 1280px) 50vw, 33vw"
                       loading="lazy"
                       className="adventure-card-image h-full w-full object-cover"
                     />
@@ -822,11 +889,11 @@ export default function Home() {
                       <PromoPrice price={price} originalPrice={original} variant="badge" from />
                     </div>
                     {adv.id === "jeep-sunrise" || adv.id === "kintamani-day" ? (
-                      <div className="absolute top-3 left-3 bg-accent-gold px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-white">
+                      <div className="absolute top-3 left-3 rounded-full bg-white px-2.5 py-1 text-[11px] font-semibold leading-none text-brand-green shadow-sm sm:rounded-none sm:bg-accent-gold sm:px-2.5 sm:py-1 sm:text-[10px] sm:font-bold sm:uppercase sm:tracking-wider sm:text-white sm:shadow-none">
                         Private
                       </div>
                     ) : isCycling ? (
-                      <div className="absolute top-3 left-3 bg-brand-green px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-sand">
+                      <div className="absolute top-3 left-3 rounded-full bg-white px-2.5 py-1 text-[11px] font-semibold leading-none text-brand-green shadow-sm sm:rounded-none sm:bg-brand-green sm:px-2.5 sm:py-1 sm:text-[10px] sm:font-bold sm:uppercase sm:tracking-wider sm:text-sand sm:shadow-none">
                         Promo
                       </div>
                     ) : null}
@@ -834,21 +901,19 @@ export default function Home() {
                       <Clock3 className="h-3.5 w-3.5" />
                       <span>{adv.duration}</span>
                     </div>
-                    <div className="absolute bottom-3 right-3 flex h-10 w-10 items-center justify-center rounded-full bg-accent-gold text-white shadow-lg">
+                    <div className="absolute bottom-3 right-3 flex h-9 w-9 items-center justify-center rounded-full bg-accent-gold text-white shadow-lg sm:h-10 sm:w-10">
                       <IconComponent className="h-4 w-4" />
                     </div>
                   </div>
-                  <div className="flex flex-1 flex-col p-4 sm:p-5">
-                    <h3 className="mb-0.5 font-display text-lg font-bold uppercase leading-snug text-brand-green sm:text-xl">
+                  <div className="flex flex-1 flex-col p-3 sm:p-5">
+                    <h3 className="mb-0.5 line-clamp-2 font-display text-base font-bold uppercase leading-snug text-brand-green sm:text-xl">
                       {adv.name}
                     </h3>
-                    <span className="text-xs font-medium text-brand-green-light sm:text-sm">
+                    <span className="line-clamp-1 text-xs font-medium text-brand-green-light sm:text-sm">
                       {adv.tagline} · {adv.paxLabel}
                     </span>
-                    <p className="mt-2 mb-3 flex-1 text-sm leading-snug text-brand-green-light">
-                      {adv.description}
-                    </p>
-                    <div className="mb-3 flex flex-wrap gap-x-3 gap-y-1.5">
+                    <ExpandableDescription text={adv.description} />
+                    <div className="mb-2 flex min-h-[2.5rem] flex-wrap content-start gap-x-2 gap-y-1 sm:mb-3 sm:min-h-[2.75rem] sm:gap-x-3 sm:gap-y-1.5">
                       {adv.highlights.map((h) => (
                         <span key={h} className="inline-flex items-center gap-1 text-[11px] font-semibold text-brand-green">
                           <Check className="h-3 w-3 text-accent-gold" />
@@ -856,18 +921,18 @@ export default function Home() {
                         </span>
                       ))}
                     </div>
-                    <div className="mt-auto flex flex-col gap-2">
+                    <div className="mt-auto flex flex-row gap-2 sm:flex-col">
                       <Link
                         href={`/tours/${adv.tourSlug}`}
                         onClick={() => notifyActivityClick(adv.name, "view-details")}
-                        className="flex h-10 w-full items-center justify-center gap-2 border-2 border-brand-green/15 text-xs font-bold uppercase tracking-wider text-brand-green transition-colors hover:border-brand-green/30 hover:bg-sand"
+                        className="flex h-9 flex-1 items-center justify-center gap-1 border-2 border-brand-green/15 px-2 text-[10px] font-bold uppercase tracking-wider text-brand-green transition-colors hover:border-brand-green/30 hover:bg-sand sm:h-10 sm:w-full sm:gap-2 sm:text-xs"
                       >
                         View Details
                       </Link>
                       <button
                         type="button"
                         onClick={() => openBooking(adv.id)}
-                        className="flex h-10 w-full items-center justify-center gap-2 bg-brand-green text-xs font-bold uppercase tracking-wider text-sand transition-colors hover:bg-ink-soft"
+                        className="flex h-9 flex-1 items-center justify-center gap-1 bg-brand-green px-2 text-[10px] font-bold uppercase tracking-wider text-sand transition-colors hover:bg-ink-soft sm:h-10 sm:w-full sm:gap-2 sm:text-xs"
                       >
                         {adv.id === "jeep-sunrise" || adv.id === "kintamani-day"
                           ? "Book private"
@@ -879,6 +944,7 @@ export default function Home() {
                 </article>
               )
             })}
+            <div className="w-5 shrink-0 sm:hidden" aria-hidden="true" />
           </div>
 
           <article className="mt-4 flex flex-col gap-4 border-2 border-accent-gold/50 bg-white p-4 sm:p-5 md:flex-row md:items-end md:gap-6">
@@ -1029,42 +1095,45 @@ export default function Home() {
       </section>
 
       {/* ═══ PRICING ═══ */}
-      <section id="pricing" data-animate className="py-20 md:py-28 px-6 lg:px-12 bg-sand w-full">
-        <div className="max-w-4xl mx-auto">
-          <div className={`text-center mb-16 ${isVisible("pricing") ? "animate-fade-in-up" : ""}`}>
-            <p className="text-accent-gold-dark font-semibold tracking-[0.15em] uppercase text-sm mb-4">
+      <section id="pricing" data-animate className="bg-sand px-4 py-16 sm:px-6 md:py-28 lg:px-12 w-full">
+        <div className="mx-auto max-w-4xl">
+          <div className={`mb-8 text-center sm:mb-16 ${isVisible("pricing") ? "animate-fade-in-up" : ""}`}>
+            <p className="mb-4 text-sm font-semibold uppercase tracking-[0.15em] text-accent-gold-dark">
               Transparent pricing
             </p>
-            <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-brand-green uppercase leading-tight mb-4">
+            <h2 className="mb-4 font-display text-4xl font-bold uppercase leading-tight text-brand-green md:text-5xl lg:text-6xl">
               Activity pricing
             </h2>
-            <p className="text-lg text-brand-green-light max-w-xl mx-auto">
+            <p className="mx-auto max-w-xl text-base text-brand-green-light sm:text-lg">
               Cooking class and ricefield cycling lead the list — both include free Ubud hotel pickup. ATV and river days use tier pricing; optional pickup IDR 400K.
             </p>
           </div>
-          <div className={`space-y-3 ${isVisible("pricing") ? "animate-fade-in-up-delay-1" : ""}`}>
+          <div
+            className={`-mx-4 flex gap-3 overflow-x-auto pt-4 pb-1 snap-x snap-proximity scroll-pl-6 scroll-pr-5 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:mx-0 sm:flex-col sm:gap-3 sm:overflow-visible sm:px-0 sm:pt-3 sm:pb-0 sm:snap-none ${isVisible("pricing") ? "animate-fade-in-up-delay-1" : ""}`}
+          >
+            <div className="w-6 shrink-0 sm:hidden" aria-hidden="true" />
             {pricingData.map((item) => (
               <div
                 key={item.adventureId ?? item.bookHref ?? item.activity}
-                className={`pricing-row relative flex flex-col sm:flex-row items-center justify-between gap-4 p-6 md:p-8 border ${item.highlight ? "border-accent-gold bg-accent-gold/5" : "border-brand-green/10 bg-sand/40"}`}
+                className={`pricing-row relative flex w-[78%] max-w-[300px] shrink-0 snap-start flex-col items-stretch justify-between gap-4 rounded-2xl border p-5 sm:w-auto sm:max-w-none sm:shrink sm:flex-row sm:items-center sm:rounded-none sm:p-6 md:p-8 ${item.highlight ? "border-accent-gold bg-accent-gold/5" : "border-brand-green/10 bg-sand/40"}`}
               >
                 {item.highlight && (
-                  <span className="absolute -top-3 left-6 bg-accent-gold text-white text-xs font-bold px-3 py-1 uppercase tracking-wider">
+                  <span className="absolute top-3 left-3 z-10 rounded-full bg-accent-gold px-3 py-1 text-xs font-bold uppercase tracking-wider text-white sm:-top-3 sm:left-6 sm:rounded-none">
                     {item.badge ?? "Culture pick"}
                   </span>
                 )}
-                <div className="flex flex-col sm:flex-row items-center gap-4 flex-1">
-                  <div className="w-12 h-12 rounded-full bg-sky/10 flex items-center justify-center shrink-0">
-                    <MapPin className="w-5 h-5 text-sky" />
+                <div className="flex flex-1 flex-col items-start gap-3 sm:flex-row sm:items-center sm:gap-4">
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-sky/10">
+                    <MapPin className="h-5 w-5 text-sky" />
                   </div>
-                  <div className="text-center sm:text-left">
-                    <h3 className="text-lg md:text-xl font-bold text-brand-green font-display uppercase">
+                  <div className="text-left">
+                    <h3 className="font-display text-lg font-bold uppercase text-brand-green md:text-xl">
                       {item.activity}
                     </h3>
-                    <span className="text-sm text-brand-green-light block mt-1">{item.pax}</span>
+                    <span className="mt-1 block text-sm text-brand-green-light">{item.pax}</span>
                   </div>
                 </div>
-                <div className="flex items-center gap-6">
+                <div className="flex items-center gap-4 sm:gap-6">
                   <PromoPrice
                     price={item.price}
                     originalPrice={item.originalPrice ?? item.price}
@@ -1074,7 +1143,7 @@ export default function Home() {
                   {item.bookHref ? (
                     <Link
                       href={item.bookHref}
-                      className="hidden sm:inline-flex items-center h-10 px-6 bg-brand-green text-sand text-sm font-bold uppercase tracking-wider hover:bg-ink-soft transition-colors"
+                      className="hidden h-10 items-center bg-brand-green px-6 text-sm font-bold uppercase tracking-wider text-sand transition-colors hover:bg-ink-soft sm:inline-flex"
                     >
                       {item.badge === "Private" ? "Book private" : "Book"}
                     </Link>
@@ -1082,7 +1151,7 @@ export default function Home() {
                     <button
                       type="button"
                       onClick={() => item.adventureId && openBooking(item.adventureId)}
-                      className="hidden sm:inline-flex items-center h-10 px-6 bg-brand-green text-sand text-sm font-bold uppercase tracking-wider hover:bg-ink-soft transition-colors"
+                      className="hidden h-10 items-center bg-brand-green px-6 text-sm font-bold uppercase tracking-wider text-sand transition-colors hover:bg-ink-soft sm:inline-flex"
                     >
                       {item.badge === "Private" ? "Book private" : "Book"}
                     </button>
@@ -1091,7 +1160,7 @@ export default function Home() {
                 {item.bookHref ? (
                   <Link
                     href={item.bookHref}
-                    className="sm:hidden w-full flex items-center justify-center h-11 bg-brand-green text-sand text-sm font-bold uppercase tracking-wider"
+                    className="flex h-11 w-full items-center justify-center bg-brand-green text-sm font-bold uppercase tracking-wider text-sand sm:hidden"
                   >
                     {item.badge === "Private" ? "Book private" : "Book"}
                   </Link>
@@ -1099,20 +1168,21 @@ export default function Home() {
                   <button
                     type="button"
                     onClick={() => item.adventureId && openBooking(item.adventureId)}
-                    className="sm:hidden w-full flex items-center justify-center h-11 bg-brand-green text-sand text-sm font-bold uppercase tracking-wider"
+                    className="flex h-11 w-full items-center justify-center bg-brand-green text-sm font-bold uppercase tracking-wider text-sand sm:hidden"
                   >
                     {item.badge === "Private" ? "Book private" : "Book"}
                   </button>
                 )}
               </div>
             ))}
+            <div className="w-5 shrink-0 sm:hidden" aria-hidden="true" />
           </div>
           <div className="mt-8 text-center">
             <Link
               href="/book"
-              className="inline-flex items-center gap-2 h-12 px-8 border-2 border-brand-green/20 text-brand-green font-bold text-sm uppercase tracking-wider hover:bg-brand-green hover:text-sand transition-colors"
+              className="inline-flex h-12 items-center gap-2 border-2 border-brand-green/20 px-8 text-sm font-bold uppercase tracking-wider text-brand-green transition-colors hover:bg-brand-green hover:text-sand"
             >
-              Open full sales &amp; checkout page <ArrowRight className="w-4 h-4" />
+              Open full sales &amp; checkout page <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
         </div>

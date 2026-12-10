@@ -329,12 +329,16 @@ export const BMDB_EXTRA_DIRT_BIKE_TOURS: Tour[] = [
     routeBody:
       "Pine forest on the **Abang Hill** slopes with Lake Batur and mountain viewpoints from several angles. The line also passes temples, villages, sacred fountains, and **Kintamani orange orchards** — easy sections for first dirt days through more technical stretches for experienced riders.",
     routeFaqBlurb: "Pine forest + Abang Hill slopes with Lake Batur views.",
-    imageSlug: "dirt-bike-kintamani-forest-riders",
+    imageSlug: "dirt-bike-pine-forest-pair",
     imageAlt: "Group of dirt bike riders on a Kintamani forest trail",
     galleryExtras: [
       {
-        slug: "dirt-bike-kintamani-lake-batur-riders",
-        alt: "Dirt bike riders above Lake Batur with Mount Batur behind, Kintamani",
+        slug: "dirt-bike-jungle-trail-rider",
+        alt: "Dirt bike rider on a jungle trail in Bali",
+      },
+      {
+        slug: "dirt-bike-forest-group-three",
+        alt: "Three dirt bike riders posing on a Bali forest trail",
       },
     ],
     itinerary: [
@@ -384,8 +388,18 @@ export const BMDB_EXTRA_DIRT_BIKE_TOURS: Tour[] = [
     routeBody:
       "East Bali on the slopes of **Mount Agung** — red earth, river crossings, temple approaches, and big-mountain views. A different colour and feel from Kintamani black lava; better for riders who want red-land trails and river sections rather than open volcanic sand.",
     routeFaqBlurb: "East Bali red earth + river crossings on Mount Agung slopes.",
-    imageSlug: "dirt-bike-black-lava-drift-wide",
+    imageSlug: "dirt-bike-jungle-trail-rider",
     imageAlt: "Dirt bike rider on an open volcanic track in Bali",
+    galleryExtras: [
+      {
+        slug: "dirt-bike-forest-group-three",
+        alt: "Dirt bike group on a Bali forest enduro trail",
+      },
+      {
+        slug: "dirt-bike-pine-forest-pair",
+        alt: "Two dirt bike riders on a pine forest trail in Bali",
+      },
+    ],
     itinerary: [
       {
         time: "Morning",
@@ -433,8 +447,18 @@ export const BMDB_EXTRA_DIRT_BIKE_TOURS: Tour[] = [
     routeBody:
       "Warmer **savana and beach-lane** terrain with wide tracks that suit riders who want speed and open space. Fewer tight obstacles than forest singletrack — strong for beginners who already clutch, plus a village-to-waterfall stretch.",
     routeFaqBlurb: "Open savana and beach-lane tracks with a waterfall approach.",
-    imageSlug: "dirt-bike-kintamani-forest-riders",
+    imageSlug: "dirt-bike-beach-wheelie",
     imageAlt: "Dirt bike riders on an open trail in Bali",
+    galleryExtras: [
+      {
+        slug: "dirt-bike-forest-group-three",
+        alt: "Dirt bike riders on an open trail in Bali",
+      },
+      {
+        slug: "dirt-bike-jungle-trail-rider",
+        alt: "Dirt bike rider on a jungle trail in Bali",
+      },
+    ],
     itinerary: [
       {
         time: "Morning",
@@ -482,12 +506,16 @@ export const BMDB_EXTRA_DIRT_BIKE_TOURS: Tour[] = [
     routeBody:
       "Wide **black-lava** playground on Mount Batur timed so you ride through **sunrise** light. Open volcanic sand suits freestyle lines and first dirt days; this is still a **clutch dirt bike**, not the private sit-in jeep to a crater-rim viewpoint.",
     routeFaqBlurb: "Mount Batur black lava timed for sunrise — not the jeep.",
-    imageSlug: "dirt-bike-black-lava-drift-wide",
+    imageSlug: "dirt-bike-batur-lava-sunset",
     imageAlt: "Dirt bike rider kicking up black lava sand at Mount Batur",
     galleryExtras: [
       {
-        slug: "dirt-bike-kintamani-lake-batur-riders",
-        alt: "Dirt bike riders above Lake Batur with Mount Batur behind",
+        slug: "dirt-bike-black-lava-pair",
+        alt: "Dirt bike riders on black lava volcanic sand near Mount Batur",
+      },
+      {
+        slug: "dirt-bike-forest-group-three",
+        alt: "Dirt bike group on a Bali enduro trail",
       },
     ],
     itinerary: [
@@ -550,7 +578,7 @@ Hotel night, safety gear, bike insurance, fuel, lunch, guide / sweeper, minibus 
 Dinner, personal travel insurance, tips.
 
 Compare single-day [black lava](/tours/dirt-bike-kintamani-black-lava) or the [3-day ride](/tours/dirt-bike-bali-3-days) if you want a longer itinerary.`,
-    imageSlug: "dirt-bike-kintamani-lake-batur-riders",
+    imageSlug: "dirt-bike-forest-group-three",
     imageAlt: "Dirt bike riders above Lake Batur on a multi-day Bali enduro",
     highlights: [
       "2 riding days · Batur lava to Tianyar beach",
@@ -618,7 +646,7 @@ Compare single-day [black lava](/tours/dirt-bike-kintamani-black-lava) or the [3
 Dinner, personal travel insurance, tips.
 
 Shorter option: [2-day ride](/tours/dirt-bike-bali-2-days). Single-day classic: [black lava](/tours/dirt-bike-kintamani-black-lava).`,
-    imageSlug: "dirt-bike-kintamani-lake-batur-riders",
+    imageSlug: "dirt-bike-black-lava-pair",
     imageAlt: "Multi-day Bali dirt bike riders with Mount Batur views",
     highlights: [
       "3 riding days · Batur → Agung → Abang",
@@ -662,7 +690,7 @@ Shorter option: [2-day ride](/tours/dirt-bike-bali-2-days). Single-day classic: 
   (() => {
     const slug = "dirt-bike-riding-course"
     const image = hero(
-      "dirt-bike-kintamani-forest-riders",
+      "dirt-bike-pine-forest-pair",
       "Dirt bike riding course students on a practice track in Bali",
     )
     return {

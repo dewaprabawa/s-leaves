@@ -182,16 +182,20 @@ Bring a memory card or USB if the operator includes photos. We book the seat; En
   }),
   ticketTour({
     slug: "dirt-bike-kintamani-black-lava",
-    imageSlug: "dirt-bike-black-lava-drift-wide",
+    imageSlug: "dirt-bike-black-lava-pair",
     imageAlt: "Dirt bike rider kicking up black lava sand on the Kintamani track",
     galleryExtras: [
       {
-        slug: "dirt-bike-kintamani-lake-batur-riders",
-        alt: "Bali Mountain Dirt Bike Adventure riders above Lake Batur with Mount Batur behind, Kintamani",
+        slug: "dirt-bike-batur-lava-sunset",
+        alt: "Dirt bike rider on Mount Batur black lava at golden hour",
       },
       {
-        slug: "dirt-bike-kintamani-forest-riders",
-        alt: "Group of dirt bike riders on a Kintamani forest trail",
+        slug: "dirt-bike-pine-forest-pair",
+        alt: "Two dirt bike riders on a Kintamani pine forest trail",
+      },
+      {
+        slug: "dirt-bike-forest-group-three",
+        alt: "Three dirt bike riders posing on a Bali forest trail",
       },
     ],
     title: "Dirt Bike — Kintamani Black Lava",

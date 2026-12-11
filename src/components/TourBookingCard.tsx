@@ -499,8 +499,8 @@ export default function TourBookingCard(props: TourBookingCardProps) {
 
   return (
     <>
-      {/* Mobile-only sticky CTA so guests can book or consult without scrolling */}
-      <div className="lg:hidden fixed inset-x-0 bottom-0 z-40 border-t border-brand-green/10 bg-white/95 backdrop-blur px-4 py-3 shadow-[0_-4px_20px_rgba(0,0,0,0.08)] [padding-bottom:max(0.75rem,env(safe-area-inset-bottom))]">
+      {/* Sticky WhatsApp CTA — visible on mobile and desktop so guests never lose the send button */}
+      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-brand-green/10 bg-white/95 backdrop-blur px-4 py-3 shadow-[0_-4px_20px_rgba(0,0,0,0.08)] [padding-bottom:max(0.75rem,env(safe-area-inset-bottom))]">
         <div className="mx-auto flex max-w-7xl items-center gap-2">
           <div className="min-w-0 flex-1">
             <p className="text-[11px] font-medium text-brand-green-light leading-none">

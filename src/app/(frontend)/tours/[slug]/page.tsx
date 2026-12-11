@@ -1292,7 +1292,7 @@ export default async function TourPage({ params }: Props) {
   }
 
   return (
-    <main className="w-full bg-white pb-28 pt-28 lg:pb-16 lg:pt-32">
+    <main className="w-full bg-white pb-28 pt-28 lg:pt-32">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(tourSchema) }}

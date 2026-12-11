@@ -384,11 +384,11 @@ h1, h2, h3, h4, h5, h6 {
   bottom: calc(1.25rem + env(safe-area-inset-bottom));
 }
 
-@media (max-width: 1023px) {
-  html.has-mobile-book-bar .scroll-to-top {
-    bottom: calc(5.5rem + env(safe-area-inset-bottom));
-  }
+html.has-mobile-book-bar .scroll-to-top {
+  bottom: calc(5.5rem + env(safe-area-inset-bottom));
+}
 
+@media (max-width: 1023px) {
   html.has-consultation-tray .scroll-to-top {
     bottom: calc(8.5rem + env(safe-area-inset-bottom));
   }

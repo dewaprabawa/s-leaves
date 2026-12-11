@@ -4,7 +4,8 @@ import React, { useState, useEffect, useRef } from "react"
 import Link from "next/link"
 import { useRouter, useSearchParams } from "next/navigation"
 import { useCurrency, type Currency } from "@/context/CurrencyContext"
-import { Search, Globe, Heart, Menu, X, Landmark, Compass, Calendar, ShieldCheck, Award } from "lucide-react"
+import { Search, Globe, Heart, Menu, X, Compass } from "lucide-react"
+import { searchTours, type Tour } from "@/data/tours"
 
 type Props = {
   siteName: string
@@ -18,19 +19,20 @@ export default function HeaderClient({ siteName, logoUrl }: Props) {
   
   const [isCurrencyOpen, setIsCurrencyOpen] = useState(false)
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
-  const [searchQuery, setSearchQuery] = useState(searchParams.get("search") || "")
+  const [searchQuery, setSearchQuery] = useState(
+    searchParams.get("q") || searchParams.get("search") || "",
+  )
   const [wishlistCount, setWishlistCount] = useState(0)
   
-  const [suggestions, setSuggestions] = useState<any[]>([])
+  const [suggestions, setSuggestions] = useState<Tour[]>([])
   const [showSuggestions, setShowSuggestions] = useState(false)
   const [showMobileSuggestions, setShowMobileSuggestions] = useState(false)
-  const [isLoading, setIsLoading] = useState(false)
   const desktopDropdownRef = useRef<HTMLFormElement>(null)
   const mobileDropdownRef = useRef<HTMLFormElement>(null)
 
   // Sync search input with URL search parameters
   useEffect(() => {
-    setSearchQuery(searchParams.get("search") || "")
+    setSearchQuery(searchParams.get("q") || searchParams.get("search") || "")
   }, [searchParams])
 
   // Fetch wishlist count from localStorage
@@ -69,27 +71,17 @@ export default function HeaderClient({ siteName, logoUrl }: Props) {
     }
   }, [])
 
-  const handleSearchChange = async (val: string, isMobile: boolean) => {
+  const handleSearchChange = (val: string, isMobile: boolean) => {
     setSearchQuery(val)
     if (val.trim().length >= 2) {
-      setIsLoading(true)
-      try {
-        const res = await fetch(`/api/tours?where[title][like]=${encodeURIComponent(val.trim())}&limit=5`)
-        if (res.ok) {
-          const data = await res.json()
-          setSuggestions(data.docs || [])
-          if (isMobile) {
-            setShowMobileSuggestions(true)
-            setShowSuggestions(false)
-          } else {
-            setShowSuggestions(true)
-            setShowMobileSuggestions(false)
-          }
-        }
-      } catch (err) {
-        console.error("Failed to fetch autocomplete suggestions", err)
-      } finally {
-        setIsLoading(false)
+      const next = searchTours(val, 6)
+      setSuggestions(next)
+      if (isMobile) {
+        setShowMobileSuggestions(true)
+        setShowSuggestions(false)
+      } else {
+        setShowSuggestions(true)
+        setShowMobileSuggestions(false)
       }
     } else {
       setSuggestions([])
@@ -98,10 +90,11 @@ export default function HeaderClient({ siteName, logoUrl }: Props) {
     }
   }
 
-  const selectSuggestion = (tour: any) => {
+  const selectSuggestion = (tour: Tour) => {
     setSearchQuery(tour.title)
     setShowSuggestions(false)
     setShowMobileSuggestions(false)
+    setIsMobileMenuOpen(false)
     router.push(`/tours/${tour.slug}`)
   }
 
@@ -109,11 +102,13 @@ export default function HeaderClient({ siteName, logoUrl }: Props) {
     e.preventDefault()
     setShowSuggestions(false)
     setShowMobileSuggestions(false)
-    if (searchQuery.trim()) {
-      router.push(`/tours?search=${encodeURIComponent(searchQuery.trim())}`)
-    } else {
-      router.push("/tours")
+    setIsMobileMenuOpen(false)
+    if (suggestions[0]) {
+      router.push(`/tours/${suggestions[0].slug}`)
+      return
     }
+    const q = searchQuery.trim()
+    router.push(q ? `/experiences?q=${encodeURIComponent(q)}` : "/experiences")
   }
 
   const selectCurrency = (c: Currency) => {
@@ -154,13 +149,15 @@ export default function HeaderClient({ siteName, logoUrl }: Props) {
         <form 
           ref={desktopDropdownRef}
           onSubmit={handleSearchSubmit} 
-          className="hidden md:flex flex-1 max-w-sm relative z-40"
+          className="relative z-40 hidden max-w-md flex-1 md:flex"
+          role="search"
         >
           <div className="relative w-full">
-            <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-brand-green-light pointer-events-none" />
+            <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-brand-green-light" />
             <input
-              type="text"
-              placeholder="Search things to do..."
+              type="search"
+              enterKeyHint="search"
+              placeholder="Search ATV, jeep, cooking…"
               value={searchQuery}
               onChange={(e) => handleSearchChange(e.target.value, false)}
               onFocus={() => {
@@ -168,26 +165,43 @@ export default function HeaderClient({ siteName, logoUrl }: Props) {
                   setShowSuggestions(true)
                 }
               }}
-              className="w-full pl-10 pr-4 py-2 text-sm rounded-full bg-gray-150/60 dark:bg-gray-800/60 border border-transparent focus:border-accent-gold focus:bg-white focus:ring-2 focus:ring-accent-gold/20 text-brand-green placeholder-gray-400 outline-none transition-all"
+              autoComplete="off"
+              className="w-full rounded-full border border-transparent bg-sand py-2.5 pl-10 pr-4 text-sm text-brand-green outline-none transition-all placeholder:text-brand-green-light/70 focus:border-accent-gold focus:bg-white focus:ring-2 focus:ring-accent-gold/20"
             />
           </div>
 
-          {/* Suggestions Dropdown panel */}
           {showSuggestions && suggestions.length > 0 && (
-            <div className="absolute left-0 right-0 top-full mt-2 bg-white border border-brand-green/10 rounded-2xl shadow-xl z-50 overflow-hidden divide-y divide-brand-green/10 animate-in fade-in slide-in-from-top-2 duration-150">
+            <div className="absolute left-0 right-0 top-full z-50 mt-2 max-h-[min(70vh,24rem)] overflow-y-auto rounded-2xl border border-brand-green/10 bg-white shadow-xl">
               {suggestions.map((tour) => (
-                <div
+                <button
                   key={tour.id}
+                  type="button"
                   onClick={() => selectSuggestion(tour)}
-                  className="flex items-center gap-3 px-4 py-3 hover:bg-accent-gold/8 cursor-pointer transition-colors"
+                  className="flex w-full items-center gap-3 px-4 py-3 text-left transition-colors hover:bg-accent-gold/8"
                 >
-                  <Compass className="w-4 h-4 text-accent-gold flex-shrink-0" />
-                  <div className="flex-1 min-w-0 text-left">
-                    <span className="block text-sm font-bold text-brand-green truncate">{tour.title}</span>
-                    <span className="block text-[9px] text-brand-green-light uppercase font-black tracking-wider leading-none mt-1">{tour.duration || "Experience"}</span>
-                  </div>
-                </div>
+                  <Compass className="h-4 w-4 shrink-0 text-accent-gold" />
+                  <span className="min-w-0 flex-1">
+                    <span className="block truncate text-sm font-bold text-brand-green">{tour.title}</span>
+                    <span className="mt-0.5 block text-xs text-brand-green-light">
+                      {tour.duration} · from IDR {tour.basePrice.toLocaleString("id-ID")}
+                    </span>
+                  </span>
+                </button>
               ))}
+              <button
+                type="button"
+                onClick={() => {
+                  setShowSuggestions(false)
+                  router.push(
+                    searchQuery.trim()
+                      ? `/experiences?q=${encodeURIComponent(searchQuery.trim())}`
+                      : "/experiences",
+                  )
+                }}
+                className="w-full border-t border-brand-green/8 px-4 py-3 text-left text-sm font-semibold text-accent-gold-dark hover:bg-sand"
+              >
+                See all matches
+              </button>
             </div>
           )}
         </form>
@@ -274,12 +288,14 @@ export default function HeaderClient({ siteName, logoUrl }: Props) {
           <form 
             ref={mobileDropdownRef}
             onSubmit={handleSearchSubmit} 
-            className="relative w-full z-45"
+            className="relative z-45 w-full"
+            role="search"
           >
-            <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-brand-green-light" />
+            <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-brand-green-light" />
             <input
-              type="text"
-              placeholder="Search destinations..."
+              type="search"
+              enterKeyHint="search"
+              placeholder="Search ATV, jeep, cooking…"
               value={searchQuery}
               onChange={(e) => handleSearchChange(e.target.value, true)}
               onFocus={() => {
@@ -287,28 +303,43 @@ export default function HeaderClient({ siteName, logoUrl }: Props) {
                   setShowMobileSuggestions(true)
                 }
               }}
-              className="w-full pl-9 pr-4 py-2 text-sm rounded-xl bg-sand-dark border-none text-brand-green outline-none"
+              autoComplete="off"
+              className="h-12 w-full rounded-full border border-brand-green/10 bg-white pl-10 pr-4 text-base text-brand-green outline-none"
             />
 
-            {/* Suggestions Dropdown panel */}
             {showMobileSuggestions && suggestions.length > 0 && (
-              <div className="absolute left-0 right-0 top-full mt-2 bg-white border border-brand-green/10 rounded-2xl shadow-xl z-50 overflow-hidden divide-y divide-brand-green/10 animate-in fade-in slide-in-from-top-2 duration-150">
+              <div className="absolute left-0 right-0 top-full z-50 mt-2 max-h-[min(50vh,20rem)] overflow-y-auto rounded-2xl border border-brand-green/10 bg-white shadow-xl">
                 {suggestions.map((tour) => (
-                  <div
+                  <button
                     key={tour.id}
-                    onClick={() => {
-                      selectSuggestion(tour)
-                      setIsMobileMenuOpen(false)
-                    }}
-                    className="flex items-center gap-3 px-4 py-3 hover:bg-accent-gold/8 cursor-pointer transition-colors"
+                    type="button"
+                    onClick={() => selectSuggestion(tour)}
+                    className="flex w-full items-center gap-3 px-4 py-3.5 text-left transition-colors hover:bg-accent-gold/8"
                   >
-                    <Compass className="w-4 h-4 text-accent-gold flex-shrink-0" />
-                    <div className="flex-1 min-w-0 text-left">
-                      <span className="block text-sm font-bold text-brand-green truncate">{tour.title}</span>
-                      <span className="block text-[9px] text-brand-green-light uppercase font-black tracking-wider leading-none mt-1">{tour.duration || "Experience"}</span>
-                    </div>
-                  </div>
+                    <Compass className="h-4 w-4 shrink-0 text-accent-gold" />
+                    <span className="min-w-0 flex-1">
+                      <span className="block truncate text-sm font-bold text-brand-green">{tour.title}</span>
+                      <span className="mt-0.5 block text-xs text-brand-green-light">
+                        {tour.duration} · from IDR {tour.basePrice.toLocaleString("id-ID")}
+                      </span>
+                    </span>
+                  </button>
                 ))}
+                <button
+                  type="button"
+                  onClick={() => {
+                    setShowMobileSuggestions(false)
+                    setIsMobileMenuOpen(false)
+                    router.push(
+                      searchQuery.trim()
+                        ? `/experiences?q=${encodeURIComponent(searchQuery.trim())}`
+                        : "/experiences",
+                    )
+                  }}
+                  className="w-full border-t border-brand-green/8 px-4 py-3.5 text-left text-sm font-semibold text-accent-gold-dark"
+                >
+                  See all matches
+                </button>
               </div>
             )}
           </form>

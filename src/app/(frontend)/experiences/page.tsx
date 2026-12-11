@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { Suspense } from "react"
 import ExperiencesCatalogClient from "@/components/ExperiencesCatalogClient"
 import { TOURS } from "@/data/tours"
 import { OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/seo"
@@ -101,7 +102,9 @@ export default function ExperiencesPage() {
           </p>
         </header>
 
-        <ExperiencesCatalogClient />
+        <Suspense fallback={<div className="h-40 animate-pulse rounded-2xl bg-white/60" />}>
+          <ExperiencesCatalogClient />
+        </Suspense>
       </div>
     </main>
   )

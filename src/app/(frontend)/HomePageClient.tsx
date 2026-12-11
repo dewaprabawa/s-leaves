@@ -517,10 +517,12 @@ function ExpandableDescription({
   text,
   className = "mt-1.5 mb-2 sm:mt-2 sm:mb-3",
   clampClassName = "line-clamp-2 sm:line-clamp-3",
+  textClassName = "text-sm leading-snug text-brand-green-light",
 }: {
   text: string
   className?: string
   clampClassName?: string
+  textClassName?: string
 }) {
   const [expanded, setExpanded] = useState(false)
   const [canExpand, setCanExpand] = useState(false)
@@ -542,16 +544,18 @@ function ExpandableDescription({
     <div className={className}>
       <p
         ref={textRef}
-        className={`text-sm leading-snug text-brand-green-light ${
-          expanded ? "" : clampClassName
-        }`}
+        className={`${textClassName} ${expanded ? "" : clampClassName}`}
       >
         {text}
       </p>
       {canExpand || expanded ? (
         <button
           type="button"
-          onClick={() => setExpanded((open) => !open)}
+          onClick={(e) => {
+            e.preventDefault()
+            e.stopPropagation()
+            setExpanded((open) => !open)
+          }}
           className="mt-1 text-xs font-semibold text-accent-gold-dark underline decoration-accent-gold/50 underline-offset-2"
         >
           {expanded ? "Show less" : "Show more"}
@@ -638,26 +642,29 @@ export default function Home() {
 
       {/* ═══ HERO ═══ */}
       <section id="top" className="bg-white px-4 pb-4 pt-28 md:px-8 md:pt-32">
-        <div className="relative mx-auto flex min-h-[440px] max-w-7xl flex-col justify-end overflow-hidden rounded-3xl md:min-h-[520px]">
-          <Image
-            src="/images/adventures/hero-banner.jpg"
-            alt="ATV jungle trail near Ubud — Bali adventure with Sekar Bali Activity"
-            fill
-            preload
-            fetchPriority="high"
-            sizes="(max-width: 1280px) 100vw, 1280px"
-            quality={75}
-            placeholder="blur"
-            blurDataURL={HERO_BLUR_DATA_URL}
-            className="object-cover object-[center_42%]"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/45 to-black/20" />
-          <div className="relative z-10 flex flex-col items-start p-6 md:p-12">
-            <h1 className="mb-4 max-w-xl text-4xl font-bold leading-tight text-white drop-shadow-md md:text-6xl">
+        <div className="relative mx-auto flex min-h-[440px] max-w-7xl flex-col justify-end rounded-3xl md:min-h-[520px]">
+          {/* Clip media only — keep overflow visible so search results are not cut off */}
+          <div className="absolute inset-0 overflow-hidden rounded-3xl">
+            <Image
+              src="/images/adventures/hero-banner.jpg"
+              alt="ATV jungle trail near Ubud — Bali adventure with Sekar Bali Activity"
+              fill
+              preload
+              fetchPriority="high"
+              sizes="(max-width: 1280px) 100vw, 1280px"
+              quality={75}
+              placeholder="blur"
+              blurDataURL={HERO_BLUR_DATA_URL}
+              className="object-cover object-[center_42%]"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/45 to-black/20" />
+          </div>
+          <div className="relative z-10 flex flex-col items-start p-5 pb-6 sm:p-6 md:p-12">
+            <h1 className="mb-3 max-w-xl text-4xl font-bold leading-tight text-white drop-shadow-md sm:mb-4 md:text-6xl">
               Your Bali day,<br />
               booked clear
             </h1>
-            <p className="mb-6 max-w-md text-base text-white/90 md:text-lg">
+            <p className="mb-5 max-w-md text-base text-white/90 sm:mb-6 md:text-lg">
               Flagship ATV + Ayung rafting from IDR 1.25M. Also private Batur jeep, Tumang cooking, Pejeng cycling — clear IDR, WhatsApp.
             </p>
             <div className="w-full max-w-xl">
@@ -701,22 +708,31 @@ export default function Home() {
           <div className="-mx-4 flex gap-3 overflow-x-auto pb-1 snap-x snap-proximity scroll-pl-6 scroll-pr-5 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-x-3 sm:gap-y-5 sm:overflow-visible sm:px-0 sm:pb-0 sm:snap-none lg:grid-cols-3 xl:grid-cols-5">
             <div className="w-6 shrink-0 sm:hidden" aria-hidden="true" />
             {DISCOVERY_CATEGORIES.map((cat, i) => (
-              <Link
+              <article
                 key={cat.id}
-                href={cat.href}
-                className={`group flex w-[42%] max-w-[180px] shrink-0 snap-start flex-col rounded-2xl border border-black/10 bg-white px-3.5 py-3.5 transition-colors hover:border-accent-gold sm:h-full sm:w-auto sm:max-w-none sm:shrink sm:rounded-xl sm:px-4 sm:py-4 ${isVisible("experiences") ? "animate-fade-in-up" : ""}`}
+                className={`group flex w-[72%] max-w-[260px] shrink-0 snap-start flex-col rounded-2xl border border-black/10 bg-white px-3.5 py-3.5 transition-colors hover:border-accent-gold sm:h-full sm:w-auto sm:max-w-none sm:shrink sm:rounded-xl sm:px-4 sm:py-4 ${isVisible("experiences") ? "animate-fade-in-up" : ""}`}
                 style={{ animationDelay: `${i * 0.06}s` }}
               >
-                <p className="mb-1.5 font-display text-base font-bold uppercase transition-colors group-hover:text-accent-amber sm:text-xl">
+                <Link
+                  href={cat.href}
+                  className="mb-1.5 font-display text-base font-bold uppercase text-brand-green transition-colors group-hover:text-accent-amber sm:text-xl"
+                >
                   {cat.label}
-                </p>
-                <p className="mb-2 line-clamp-3 flex-1 text-xs leading-snug text-brand-green-light sm:mb-3 sm:text-sm sm:line-clamp-none">
-                  {cat.blurb}
-                </p>
-                <span className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-wider text-accent-amber sm:text-xs">
-                  Explore <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
-                </span>
-              </Link>
+                </Link>
+                <ExpandableDescription
+                  text={cat.blurb}
+                  className="mb-2 flex-1 sm:mb-3"
+                  clampClassName="line-clamp-3"
+                  textClassName="text-xs leading-snug text-brand-green-light sm:text-sm"
+                />
+                <Link
+                  href={cat.href}
+                  className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-wider text-accent-amber sm:text-xs"
+                >
+                  Explore{" "}
+                  <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
+                </Link>
+              </article>
             ))}
             <div className="w-5 shrink-0 sm:hidden" aria-hidden="true" />
           </div>

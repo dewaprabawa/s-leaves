@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from "react"
 import Image from "next/image"
 import Link from "next/link"
+import { useSearchParams } from "next/navigation"
 import {
   ArrowRight,
   Clock3,
@@ -146,9 +147,17 @@ function ExperienceGridCard({ tour }: { tour: Tour }) {
 }
 
 export default function ExperiencesCatalogClient() {
-  const [query, setQuery] = useState("")
+  const searchParams = useSearchParams()
+  const [query, setQuery] = useState(
+    () => searchParams.get("q") || searchParams.get("search") || "",
+  )
   const [category, setCategory] = useState<TourCategoryId | "all">("all")
   const { items } = useConsultationInterests()
+
+  useEffect(() => {
+    const fromUrl = searchParams.get("q") || searchParams.get("search") || ""
+    setQuery(fromUrl)
+  }, [searchParams])
 
   // Mark the generic mobile WhatsApp bar so the consultation tray can sit above it.
   useEffect(() => {

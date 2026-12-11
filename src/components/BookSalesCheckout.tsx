@@ -24,7 +24,8 @@ import {
 import { GRIYA_BEJI_SALES, GRIYA_BEJI_VENUE, buildGriyaBejiWhatsAppUrl } from "@/data/griyaBeji"
 import { FEATURED_COMBOS, getComboListPrice, getComboCompareAtPrice } from "@/lib/combos"
 import { getCyclingPromoDisplay, formatTierPriceTable } from "@/lib/pricing"
-import { formatIdr } from "@/lib/whatsapp"
+import { formatIdr, buildWhatsAppPriceSendUrl } from "@/lib/whatsapp"
+import { SITE_URL } from "@/lib/seo"
 import { notifyActivityClick } from "@/lib/web3forms"
 
 type Props = {
@@ -65,9 +66,166 @@ export default function BookSalesCheckout({
   const melukatWhatsApp = buildMelukatWhatsAppUrl()
   const griyaWhatsApp = buildGriyaBejiWhatsAppUrl()
 
+  const isFocused = Boolean(
+    highlighted ||
+      highlightCooking ||
+      highlightCultureCombo ||
+      highlightSwingCookingCombo ||
+      highlightMelukat ||
+      highlightGriya ||
+      highlightComboId,
+  )
+
+  const showCombos = !isFocused || Boolean(highlightComboId)
+  const showCultureCombo = !isFocused || highlightCultureCombo
+  const showSwingCookingCombo = !isFocused || highlightSwingCookingCombo
+  const showAdventures = !isFocused || Boolean(highlighted)
+  const showCooking = !isFocused || highlightCooking
+  const showMelukat = !isFocused || highlightMelukat
+  const showGriya = !isFocused || highlightGriya
+
+  const visibleCombos = isFocused
+    ? FEATURED_COMBOS.filter((c) => c.id === highlightComboId)
+    : FEATURED_COMBOS
+  const visibleAdventures = isFocused && highlighted
+    ? sorted.filter((a) => a.id === highlighted)
+    : isFocused
+      ? []
+      : sorted
+
+  const focusedSticky = (() => {
+    if (highlightComboId) {
+      const combo = FEATURED_COMBOS.find((c) => c.id === highlightComboId)
+      if (!combo) return null
+      const price = getComboListPrice(combo)
+      return {
+        title: combo.name,
+        priceLabel: formatIdr(price),
+        pickupRule: "Pickup quoted on WhatsApp or self-meet — see combo notes",
+        pageUrl: `${SITE_URL}/book?combo=${combo.id}`,
+        bookActivityId: combo.primaryId,
+        mixIds: combo.mixIds,
+      }
+    }
+    if (highlightCultureCombo) {
+      return {
+        title: cultureCombo.name,
+        priceLabel: formatIdr(cultureCombo.totalFromIdr),
+        pickupRule: "Free Ubud pickup on both activities",
+        pageUrl: `${SITE_URL}/book?activity=${cultureCombo.id}`,
+        whatsappHref: cultureWhatsApp,
+      }
+    }
+    if (highlightSwingCookingCombo) {
+      return {
+        title: swingCookingCombo.name,
+        priceLabel: formatIdr(swingCookingCombo.totalFromIdr),
+        pickupRule: "Swing shuttle required · cooking free Ubud pickup",
+        pageUrl: `${SITE_URL}/book?activity=${swingCookingCombo.id}`,
+        whatsappHref: swingCookingWhatsApp,
+      }
+    }
+    if (highlightCooking) {
+      return {
+        title: COOKING_CLASS_SALES.name,
+        priceLabel: formatIdr(COOKING_CLASS_SALES.priceIdr),
+        pickupRule: "Free Ubud hotel pickup",
+        pageUrl: `${SITE_URL}/book?activity=${COOKING_CLASS_SALES.id}`,
+        whatsappHref: cookingWhatsApp,
+      }
+    }
+    if (highlightMelukat) {
+      return {
+        title: MELUKAT_SALES.name,
+        priceLabel: formatIdr(MELUKAT_SALES.priceIdr),
+        pickupRule: "Pickup quoted on WhatsApp or self-meet",
+        pageUrl: `${SITE_URL}/book?activity=${MELUKAT_SALES.id}`,
+        whatsappHref: melukatWhatsApp,
+      }
+    }
+    if (highlightGriya) {
+      return {
+        title: GRIYA_BEJI_SALES.name,
+        priceLabel: formatIdr(GRIYA_BEJI_SALES.priceIdr),
+        pickupRule: `Pickup IDR 400,000 or self-meet · ${GRIYA_BEJI_VENUE.area}`,
+        pageUrl: `${SITE_URL}/book?activity=${GRIYA_BEJI_SALES.id}`,
+        whatsappHref: griyaWhatsApp,
+      }
+    }
+    if (highlighted) {
+      const adv = ADVENTURES.find((a) => a.id === highlighted)
+      if (!adv) return null
+      const cyclingPromo = adv.id === "cycling" ? getCyclingPromoDisplay() : null
+      const price = cyclingPromo ? cyclingPromo.promoPrice : getAdventurePromoPrice(adv.id)
+      return {
+        title: adv.name,
+        priceLabel: formatIdr(price),
+        pickupRule: adv.freeUbudPickup
+          ? "Free Ubud hotel pickup"
+          : adv.pickupIncluded
+            ? "Hotel driver included"
+            : "Pickup IDR 400,000 Ubud / 650,000 south — or self-meet",
+        pageUrl: `${SITE_URL}/book?activity=${adv.id}`,
+        bookActivityId: adv.id,
+      }
+    }
+    return null
+  })()
+
+  const stickyWhatsAppHref =
+    focusedSticky?.whatsappHref ??
+    (focusedSticky
+      ? buildWhatsAppPriceSendUrl({
+          activity: focusedSticky.title,
+          priceLabel: focusedSticky.priceLabel,
+          pickupRule: focusedSticky.pickupRule,
+          pageUrl: focusedSticky.pageUrl,
+        })
+      : null)
+
   return (
-    <div className="space-y-8 md:space-y-10">
+    <div className={`space-y-8 md:space-y-10${isFocused ? " pb-28" : ""}`}>
+      {isFocused && focusedSticky ? (
+        <div className="rounded-2xl border border-accent-gold/40 bg-white p-4 md:p-5 shadow-sm flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4">
+          <div className="min-w-0 flex-1">
+            <p className="text-[11px] font-bold uppercase tracking-wider text-accent-gold-dark">
+              Selected for WhatsApp
+            </p>
+            <p className="font-display text-lg font-bold text-brand-green truncate">
+              {focusedSticky.title}
+            </p>
+            <p className="text-sm text-brand-green-light">
+              From {focusedSticky.priceLabel} · no payment to inquire
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-2 shrink-0">
+            {stickyWhatsAppHref ? (
+              <a
+                href={stickyWhatsAppHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() =>
+                  notifyActivityClick(focusedSticky.title, "book-page-focused-whatsapp")
+                }
+                className="inline-flex items-center justify-center gap-2 rounded-xl bg-brand-green text-sand px-4 py-3 text-xs font-bold uppercase tracking-wider hover:bg-brand-green-light transition-colors"
+              >
+                <MessageCircle className="w-4 h-4" />
+                Send this on WhatsApp
+              </a>
+            ) : null}
+            <Link
+              href="/book"
+              className="inline-flex items-center justify-center rounded-xl border border-brand-green/20 px-4 py-3 text-xs font-semibold text-brand-green hover:bg-brand-green/5 transition-colors"
+            >
+              Browse all activities
+            </Link>
+          </div>
+        </div>
+      ) : null}
+
+      {showCombos ? (
       <section id="combos" className="space-y-6 pt-4">
+        {!isFocused ? (
         <div>
           <p className="text-xs font-bold uppercase tracking-wider text-accent-gold-dark mb-1">
             Mix & match
@@ -81,8 +239,9 @@ export default function BookSalesCheckout({
             below.
           </p>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
-          {FEATURED_COMBOS.map((combo) => {
+        ) : null}
+        <div className={`grid grid-cols-1 gap-4 md:gap-6 ${isFocused ? "" : "md:grid-cols-2"}`}>
+          {visibleCombos.map((combo) => {
             const price = getComboListPrice(combo)
             const compareAt = getComboCompareAtPrice(combo)
             const isHighlighted = highlightComboId === combo.id
@@ -144,7 +303,9 @@ export default function BookSalesCheckout({
           })}
         </div>
       </section>
+      ) : null}
 
+      {showCultureCombo ? (
       <section
         id={cultureCombo.id}
         className={`scroll-mt-36 space-y-4 rounded-3xl border border-brand-green/10 bg-white p-5 md:p-8 shadow-sm ${
@@ -203,7 +364,9 @@ export default function BookSalesCheckout({
           </div>
         </div>
       </section>
+      ) : null}
 
+      {showSwingCookingCombo ? (
       <section
         id={swingCookingCombo.id}
         className={`scroll-mt-36 space-y-4 rounded-3xl border border-brand-green/10 bg-white p-5 md:p-8 shadow-sm ${
@@ -262,8 +425,10 @@ export default function BookSalesCheckout({
           </div>
         </div>
       </section>
+      ) : null}
 
-      {sorted.map((adv) => {
+      {showAdventures
+        ? visibleAdventures.map((adv) => {
         const cyclingPromo = adv.id === "cycling" ? getCyclingPromoDisplay() : null
         const price = cyclingPromo ? cyclingPromo.promoPrice : getAdventurePromoPrice(adv.id)
         const originalPrice = cyclingPromo ? cyclingPromo.standardPrice : getAdventureListPrice(adv.id)
@@ -389,8 +554,10 @@ export default function BookSalesCheckout({
             </div>
           </article>
         )
-      })}
+      })
+        : null}
 
+      {showCooking ? (
       <article
         id={COOKING_CLASS_SALES.id}
         className={`scroll-mt-36 grid grid-cols-1 md:grid-cols-[240px_minmax(0,1fr)] lg:grid-cols-[280px_minmax(0,1fr)_220px] gap-6 lg:gap-8 items-stretch ${
@@ -497,7 +664,9 @@ export default function BookSalesCheckout({
           </p>
         </div>
       </article>
+      ) : null}
 
+      {showMelukat ? (
       <article
         id={MELUKAT_SALES.id}
         className={`scroll-mt-36 grid grid-cols-1 md:grid-cols-[240px_minmax(0,1fr)] lg:grid-cols-[280px_minmax(0,1fr)_220px] gap-6 lg:gap-8 items-stretch ${
@@ -590,7 +759,9 @@ export default function BookSalesCheckout({
           </p>
         </div>
       </article>
+      ) : null}
 
+      {showGriya ? (
       <article
         id={GRIYA_BEJI_SALES.id}
         className={`scroll-mt-36 grid grid-cols-1 md:grid-cols-[240px_minmax(0,1fr)] lg:grid-cols-[280px_minmax(0,1fr)_220px] gap-6 lg:gap-8 items-stretch ${
@@ -683,6 +854,32 @@ export default function BookSalesCheckout({
           </p>
         </div>
       </article>
+      ) : null}
+
+      {isFocused && stickyWhatsAppHref && focusedSticky ? (
+        <div className="fixed inset-x-0 bottom-0 z-40 border-t border-brand-green/10 bg-white/95 backdrop-blur px-4 py-3 shadow-[0_-4px_20px_rgba(0,0,0,0.08)] [padding-bottom:max(0.75rem,env(safe-area-inset-bottom))]">
+          <div className="mx-auto flex max-w-7xl items-center gap-3">
+            <div className="min-w-0 flex-1">
+              <p className="text-[11px] font-medium text-brand-green-light leading-none">From</p>
+              <p className="font-display text-lg font-bold text-brand-green leading-tight truncate">
+                {focusedSticky.priceLabel}
+              </p>
+            </div>
+            <a
+              href={stickyWhatsAppHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() =>
+                notifyActivityClick(focusedSticky.title, "book-page-sticky-whatsapp")
+              }
+              className="flex shrink-0 items-center justify-center gap-1.5 h-11 rounded-full btn-gold-shimmer px-4 font-bold text-xs uppercase tracking-wider"
+            >
+              <MessageCircle className="w-4 h-4" />
+              Send this on WhatsApp
+            </a>
+          </div>
+        </div>
+      ) : null}
     </div>
   )
 }

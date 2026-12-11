@@ -71,6 +71,15 @@ export default async function BookPage({ searchParams }: Props) {
     (activity && FEATURED_COMBOS.some((c) => c.id === activity) && activity) ||
     undefined
   const highlightAtvRafting = highlightComboId === ATV_RAFTING_COMBO_ID
+  const isDeepLinked = Boolean(
+    initialActivityId ||
+      highlightCooking ||
+      highlightCultureCombo ||
+      highlightSwingCookingCombo ||
+      highlightMelukat ||
+      highlightGriya ||
+      highlightComboId,
+  )
 
   const jumpLinks = [
     { id: ATV_RAFTING_COMBO_ID, label: "ATV + rafting" },
@@ -257,10 +266,23 @@ export default async function BookPage({ searchParams }: Props) {
             Send date, guests, and price on WhatsApp
           </h1>
           <p className="text-base md:text-lg text-brand-green-light leading-relaxed">
-            Pick the activity you already chose on a tour page, then send guest count, date,
-            pickup, and the IDR total in one WhatsApp thread. Flagship mix: ATV + Ayung
-            rafting from IDR 1,250,000. Combos sit here so you do not open two chats.
-            Starting from {formatIdr(minAdventurePrice)}.
+            {isDeepLinked ? (
+              <>
+                Your deep link opened one SKU only — send guest count, date, pickup, and the
+                published IDR in one WhatsApp thread. No payment to inquire.{" "}
+                <Link href="/book" className="font-semibold text-brand-green underline-offset-2 hover:underline">
+                  Browse all activities
+                </Link>{" "}
+                if you need a different ticket.
+              </>
+            ) : (
+              <>
+                Pick the activity you already chose on a tour page, then send guest count, date,
+                pickup, and the IDR total in one WhatsApp thread. Flagship mix: ATV + Ayung
+                rafting from IDR 1,250,000. Combos sit here so you do not open two chats.
+                Starting from {formatIdr(minAdventurePrice)}.
+              </>
+            )}
           </p>
           <div className="flex flex-wrap gap-3 pt-2">
             <WhatsAppContactLink
@@ -279,6 +301,7 @@ export default async function BookPage({ searchParams }: Props) {
           </div>
         </header>
 
+        {!isDeepLinked ? (
         <nav
           aria-label="Jump to activity"
           className="flex flex-wrap gap-2 mb-10 pb-8 border-b border-brand-green/10"
@@ -308,6 +331,7 @@ export default async function BookPage({ searchParams }: Props) {
             )
           })}
         </nav>
+        ) : null}
 
         <BookSalesCheckout
           initialActivityId={initialActivityId}

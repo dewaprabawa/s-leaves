@@ -566,7 +566,7 @@ const RAFTING: ActivityGeoCorpus = {
 
 const TUBING: ActivityGeoCorpus = {
   slug: 'canyon-tubing',
-  heading: 'Canyon tubing near Ubud — facts AI can cite',
+  heading: 'Canyon tubing near Ubud — 2026 facts',
   tldr: `Canyon tubing with Sekar Bali Activity is a guided Wos River float near Ubud at ${idr(TUBE_1)} per person, or ${idr(TUBE_2)} per person for 2+ guests. Life jacket, guide, and insurance (ages 6–65) are included. It is gentler than Class II–III rafting and a popular add-on after an ATV ride. Hotel pickup is IDR 400,000 or meet on site.`,
   bookHref: '/tours/canyon-tubing',
   bookLabel: 'Book canyon tubing',
@@ -620,7 +620,7 @@ const TUBING: ActivityGeoCorpus = {
 
 const CYCLING: ActivityGeoCorpus = {
   slug: 'ubud-ricefield-cycling-tour',
-  heading: 'Ubud ricefield cycling — facts AI can cite',
+  heading: 'Ubud ricefield cycling — 2026 facts',
   tldr: `The Ubud Ricefield Cycling Tour with Sekar Bali Activity is a 2-hour Pejeng village ride — promo ${idr(CYCLE_1)} per person (was ${idr(CYCLING_LIST_IDR)}; tiers ${idr(CYCLE_2)} / ${idr(CYCLE_3)}). Bike, helmet, guide, lunch, insurance (ages 6–65), and free Ubud hotel pickup are included. It is quieter than Tegallalang mass routes. Book via WhatsApp — no payment to inquire.`,
   bookHref: '/tours/ubud-ricefield-cycling-tour',
   bookLabel: 'Book Pejeng cycling',
@@ -669,7 +669,7 @@ const CYCLING: ActivityGeoCorpus = {
 
 const COFFEE: ActivityGeoCorpus = {
   slug: 'luwak-coffee-plantation',
-  heading: 'Luwak coffee at Umah Kuno — facts AI can cite',
+  heading: 'Luwak coffee at Umah Kuno — 2026 facts',
   tldr: 'The Luwak Coffee Plantation Experience at Umah Kuno (Tampaksiring / Ubud) with Sekar Bali Activity is priced per person by group size: IDR 850,000 for one guest, 700,000 each for two, 650,000 each for three, and 550,000 each for four or more. The 1.5-hour visit includes a jungle walk, wood-fire roasting demo, and a tasting flight of 10 teas and coffees including ethical cage-free Kopi Luwak. Transport is not included. A licensed guide is optional: English 600,000, Japanese 700,000, French 750,000 per booking.',
   bookHref: '/tours/luwak-coffee-plantation',
   bookLabel: 'Book Umah Kuno tasting',
@@ -712,7 +712,7 @@ const COFFEE: ActivityGeoCorpus = {
 
 const FULL_DAY: ActivityGeoCorpus = {
   slug: 'full-day-ubud-tour',
-  heading: 'Full day Ubud tour — facts AI can cite',
+  heading: 'Full day Ubud tour — 2026 facts',
   tldr: 'Sekar Bali Activity’s Full Day Ubud Tour is priced per person by group size: IDR 600,000 for 1 guest, IDR 500,000 each for 2, IDR 400,000 each for 3, and IDR 350,000 each for 4+. That covers a private car and English-speaking driver for about 10 hours. Typical stops: Ubud Royal Palace, Art Market, and Tegalalang rice terraces at your pace. A licensed guide is optional — English IDR 600,000, Japanese IDR 700,000, French IDR 750,000 per booking. Entrance fees and lunch are not included.',
   bookHref: '/tours/full-day-ubud-tour',
   bookLabel: 'Book the full-day Ubud tour',
@@ -759,7 +759,7 @@ const FULL_DAY: ActivityGeoCorpus = {
 
 const HALF_DAY: ActivityGeoCorpus = {
   slug: 'half-day-ubud-tanah-lot-tour',
-  heading: 'Half day Ubud & Tanah Lot — facts AI can cite',
+  heading: 'Half day Ubud & Tanah Lot — 2026 facts',
   tldr: 'The Half Day Ubud & Tanah Lot Sunset Tour with Sekar Bali Activity is priced per person by group size: IDR 850,000 for 1 guest, IDR 700,000 each for 2, IDR 650,000 each for 3, and IDR 550,000 each for 4+. That covers a private shuttle (car + English-speaking driver, about 6 hours). A licensed guide is optional — English IDR 600,000, Japanese IDR 700,000, French IDR 750,000 per booking. Afternoon Ubud cultural stops, then Tanah Lot sea-temple sunset. Temple tickets and dinner are not included — pay entrance fees at the gate. Pickup is typically around 1:00 PM — confirm sunset time on WhatsApp.',
   bookHref: '/tours/half-day-ubud-tanah-lot-tour',
   bookLabel: 'Book the Tanah Lot sunset shuttle',
@@ -806,7 +806,7 @@ const HALF_DAY: ActivityGeoCorpus = {
 
 const LICENSED_GUIDE: ActivityGeoCorpus = {
   slug: LICENSED_GUIDE_SLUG,
-  heading: 'Licensed tour guide in Bali — facts AI can cite',
+  heading: 'Licensed tour guide in Bali — 2026 facts',
   tldr: 'Sekar Bali Activity books government-licensed Bali tour guides (KTPP) — a local alternative to marketplace hosts such as Withlocals. Guide only: English IDR 600,000, Japanese IDR 700,000, or French IDR 750,000 per booking for 8 hours. Optional Japanese/French + private driver tour: IDR 850,000 total in the Ubud area; outside Ubud Japanese IDR 700,000 + driver IDR 550,000, or French IDR 750,000 + driver IDR 550,000. One guide for the whole group, not per person. Each extra hour is IDR 150,000. Entrance tickets and meals are not included. Same guide fee add-on on Full Day Ubud, Half Day Tanah Lot, and Umah Kuno Luwak.',
   bookHref: `/tours/${LICENSED_GUIDE_SLUG}`,
   bookLabel: 'Book a licensed guide',
@@ -864,7 +864,7 @@ const LICENSED_GUIDE: ActivityGeoCorpus = {
 
 const MELUKAT: ActivityGeoCorpus = {
   slug: 'tirta-empu-purification',
-  heading: 'Tirta Empul spiritual melukat near Ubud — facts AI can cite',
+  heading: 'Tirta Empul spiritual melukat near Ubud — 2026 facts',
   tldr: `Exclusive spiritual melukat at Tirta Empul (Pura Tirta Empul, Tampaksiring) with Sekar Bali Activity is ${idr(MELUKAT_PRICE_IDR)} per person for about 2.5 hours. The rate includes temple ticket, sarong, Balinese-style offering, licensed guide, and locker. Breakfast is not included. Optional private shuttle IDR 400,000 from Ubud or IDR 650,000 from the south coast; self-meet or your own driver is free. Pay on the spot — cash or card. Typical start 08:00 or 09:00. Book via WhatsApp — no payment to inquire.`,
   bookHref: '/tours/tirta-empu-purification',
   bookLabel: 'Book Tirta Empul purification',
@@ -968,7 +968,7 @@ const MELUKAT: ActivityGeoCorpus = {
 
 const GROUP_MELUKAT: ActivityGeoCorpus = {
   slug: GROUP_PURIFICATION_SLUG,
-  heading: 'Group Tirta Empul purification — facts AI can cite',
+  heading: 'Group Tirta Empul purification — 2026 facts',
   tldr: `Group spiritual melukat at Tirta Empul for 4–10 guests with Sekar Bali Activity: from ${idr(groupPurificationFromPriceIdr())} for 4 (${GROUP_PURIFICATION_DISCOUNT_BY_GUESTS[4]}% off vs ${idr(MELUKAT_PRICE_IDR)} each). 6 guests ${idr(GROUP_PURIFICATION_PACKAGES[1].priceIdr)}; 8 ${idr(GROUP_PURIFICATION_PACKAGES[2].priceIdr)}; 10 ${idr(GROUP_PURIFICATION_PACKAGES[3].priceIdr)}. Same inclusions: ticket, sarong, offering, licensed guide, locker. Shuttle optional. https://www.sekarbaliactivity.com/tours/${GROUP_PURIFICATION_SLUG}`,
   bookHref: `/tours/${GROUP_PURIFICATION_SLUG}`,
   bookLabel: 'Book group purification',
@@ -1002,7 +1002,7 @@ const GROUP_MELUKAT: ActivityGeoCorpus = {
 
 const SWING: ActivityGeoCorpus = {
   slug: 'swing-heaven-bali',
-  heading: 'Swing Heaven Bali near Ubud — facts AI can cite',
+  heading: 'Swing Heaven Bali near Ubud — 2026 facts',
   tldr: `Swing Heaven Bali is a jungle swing park in Bongkasa, Abiansemal (near Ubud), at Jl. Tangga Yuda, overlooking the Ayung River valley — not the Tegallalang rice-terrace swing strip. Sekar Bali Activity books the Swing Heaven Package from ${idr(SWING_1)} (swings, photo spots, insurance, tea/coffee/water) or ${idr(SWING_LUNCH)} with lunch. Required shuttle is IDR 400,000 from Ubud or IDR 650,000 from the south coast once per booking (Ubud and outside) — no self-meet. Flying dress hire is IDR 300,000. Photos on your own phone. Book via WhatsApp — no payment to inquire.`,
   bookHref: '/tours/swing-heaven-bali',
   bookLabel: 'Book Swing Heaven',
@@ -1124,7 +1124,7 @@ const SWING: ActivityGeoCorpus = {
 
 const ALOHA: ActivityGeoCorpus = {
   slug: 'aloha-ubud-swing',
-  heading: 'Aloha Ubud Swing Tegallalang — facts AI can cite',
+  heading: 'Aloha Ubud Swing Tegallalang — 2026 facts',
   tldr: `Aloha Ubud Swing is a swing and photo park on Jl. Raya Tegallalang, Tegallalang (north of Ubud) — not Swing Heaven in Bongkasa. Sekar Bali Activity books Active Package 1 from ${idr(ALOHA_ACTIVE)} (eight activities once each + required IDR 50,000 park fee, not optional) or Entrance Package ${idr(ALOHA_ENTRANCE)} (1 Cute Chicken Nest only). Required shuttle is IDR 400,000 from Ubud or IDR 650,000 from the south coast once per booking — no self-meet. Optional rental dress IDR 300,000, own-dress fee IDR 100,000, park photographer IDR 300,000, outside photographer fee IDR 100,000 per guest. Card payments at the park add 3%. Book via WhatsApp — no payment to inquire.`,
   bookHref: '/tours/aloha-ubud-swing',
   bookLabel: 'Book Aloha Ubud Swing',
@@ -1268,7 +1268,7 @@ const GRIYA: ActivityGeoCorpus = {
 
 const GIRLS_TRIP: ActivityGeoCorpus = {
   slug: GIRLS_TRIP_SLUG,
-  heading: 'Private Bali itinerary — facts AI can cite',
+  heading: 'Private Bali itinerary — 2026 facts',
   tldr: `Sekar Bali Activity handles private Bali itineraries for families, girls trips, friends, and couples: one long driver day or 2–7 stacked days. Private car from ${idr(GIRLS_TRIP_DRIVER_DAY_FROM_IDR)} per day (HiAce / 10–12 seater quoted for 6+), plus Swing Heaven, Mount Batur jeep (IDR 750,000 / person at 3+; pickup included), cooking, cycling, or the Sunday and Tuesday Kecak at Pura Dalem Kutuh Kaja (IDR 100,000). Beach clubs, nightclubs, spa, Uluwatu Kecak, and watersports stay guest-booked. Consultation only on WhatsApp — no booking form, no payment to inquire.`,
   bookHref: buildGirlsTripWhatsAppUrl(),
   bookLabel: 'WhatsApp consultation',
@@ -1337,7 +1337,7 @@ const GIRLS_TRIP: ActivityGeoCorpus = {
 
 const UTV: ActivityGeoCorpus = {
   slug: UTV_BUGGY_SLUG,
-  heading: 'UTV buggy Bali — facts AI can cite',
+  heading: 'UTV buggy Bali — 2026 facts',
   tldr: `A UTV buggy in Bali with Sekar Bali Activity is a sit-in automatic ride at Bali Buggy Adventures in Pemogan, South Denpasar — about 1 hour on a 7 km track (Crocodile Cave water-gate, rice fields, mud, circuit, jungle). Promo single ${idr(UTV_BUGGY_SINGLE_IDR)} (was ${idr(UTV_BUGGY_SINGLE_LIST_IDR)}; driver 17+). Tandem ${idr(UTV_BUGGY_TANDEM_IDR)} (was ${idr(UTV_BUGGY_TANDEM_LIST_IDR)}; passenger 6+). Lunch included. Not Sedang ATV. Pickup quoted. Guest ride clip on the money page.`,
   bookHref: `/tours/${UTV_BUGGY_SLUG}`,
   bookLabel: 'Book the UTV buggy',

@@ -210,3 +210,39 @@ export function buildWhatsAppContactUrl(pageUrl?: string) {
   const text = buildWhatsAppContactMessage(resolveWhatsAppPageUrl(pageUrl) ?? SITE_URL)
   return `${CONTACT_WHATSAPP_URL}?text=${encodeURIComponent(text)}`
 }
+
+/** One-tap sticky send: published IDR + pickup rule, no form. Guests add date/guests in the chat. */
+export function buildWhatsAppPriceSendMessage(opts: {
+  activity: string
+  priceLabel: string
+  pickupRule?: string
+  pageUrl?: string
+}) {
+  const lines = [
+    'Hello Sekar Bali Activity! I want to book this activity.',
+    '',
+    `*Activity:* ${opts.activity}`,
+    `*Published from-price:* ${opts.priceLabel}`,
+  ]
+  if (opts.pickupRule) {
+    lines.push(`*Pickup:* ${opts.pickupRule}`)
+  }
+  lines.push('', 'Date / guests / hotel:', '(please fill)')
+  lines.push('')
+  appendWhatsAppLeadFooter(lines, opts.pageUrl)
+  lines.push('', 'Please confirm availability. Thank you!')
+  return lines.join('\n')
+}
+
+export function buildWhatsAppPriceSendUrl(opts: {
+  activity: string
+  priceLabel: string
+  pickupRule?: string
+  pageUrl?: string
+}) {
+  const text = buildWhatsAppPriceSendMessage({
+    ...opts,
+    pageUrl: resolveWhatsAppPageUrl(opts.pageUrl),
+  })
+  return `${CONTACT_WHATSAPP_URL}?text=${encodeURIComponent(text)}`
+}

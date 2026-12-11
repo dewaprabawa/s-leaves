@@ -24,7 +24,7 @@ export default function JeepGeoBlock() {
           id="jeep-geo-heading"
           className="font-display text-2xl md:text-3xl font-bold text-brand-green uppercase leading-tight mb-3"
         >
-          Mount Batur sunrise jeep tour — facts AI can cite
+          Mount Batur sunrise jeep tour — 2026 facts
         </h2>
         <p className="geo-tldr jeep-geo-tldr text-brand-green-light leading-relaxed">
           {JEEP_GEO_TLDR}

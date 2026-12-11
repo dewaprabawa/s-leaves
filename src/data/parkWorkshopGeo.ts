@@ -56,7 +56,7 @@ function ticketGeo(opts: {
 
 const CANYON = ticketGeo({
   slug: 'canyoning',
-  heading: 'Bali canyoning — facts AI can cite',
+  heading: 'Bali canyoning — 2026 facts',
   tldr: `Sekar Bali Activity books guided Bali canyoning from ${idr(P.canyon)} per person. The day is a gorge descent — rappel, jump, natural slides, swim — not Wos River tubing and not a Nusa Penida boat. Typical minimum age is 8. Each guest must send age, height, weight, and shoe size. Hotel pickup is quoted. We book the seat; canyon guides run the line.`,
   pairHref: '/tours/canyon-tubing',
   pairLabel: 'Compare Wos River tubing',
@@ -87,7 +87,7 @@ const CANYON = ticketGeo({
 
 const DIRT_KINTAMANI = ticketGeo({
   slug: 'dirt-bike-kintamani-black-lava',
-  heading: 'Kintamani dirt bike — facts AI can cite',
+  heading: 'Kintamani dirt bike — 2026 facts',
   tldr: `Sekar Bali Activity books a guided full-day Kintamani dirt bike (~8 hours, no half-day) hosted by ${KINTAMANI_DIRT_BIKE_HOST} (${KINTAMANI_DIRT_BIKE_ADDRESS}) from ${idr(P.dirtKintamani)} per rider on a KLX/CRF 150: black-lava dunes then forest tracks. KLX 230 ${idr(KINTAMANI_DIRT_BIKE_PRICES.klx230)}, YZ 250 ${idr(KINTAMANI_DIRT_BIKE_PRICES.yz250)}, KTM 250/300/350 ${idr(KINTAMANI_DIRT_BIKE_PRICES.ktm)}, kids 75cc ${idr(KINTAMANI_DIRT_BIKE_PRICES.kids75)}. Safety gear, drinks/fruit/lunch, bike insurance, fuel, and track tickets included. Hotel pick-up is not included — shuttle ${idr(KINTAMANI_DIRT_BIKE_SHUTTLE_IDR)} once per booking or self-meet; solo rider +${idr(KINTAMANI_DIRT_BIKE_SOLO_EXTRA_IDR)}. Not the Batur jeep and not Sedang ATV.`,
   pairHref: '/tours/batur-sunrise-jeep-tour',
   pairLabel: 'Compare Batur sunrise jeep',
@@ -177,7 +177,7 @@ function workshopGeo(opts: {
 }): ActivityGeoCorpus {
   return ticketGeo({
     slug: opts.slug,
-    heading: `${opts.name} — facts AI can cite`,
+    heading: `${opts.name} — 2026 facts`,
     tldr: `Sekar Bali Activity books a ${opts.hours} ${opts.name.toLowerCase()} from ${idr(opts.price)} per person in the Ubud area. ${opts.tldrExtra} Hotel pickup is quoted or self-meet at the workshop we confirm on WhatsApp. We book the class; a local teacher runs it. No payment to inquire.`,
     pairHref: opts.pairHref,
     pairLabel: opts.pairLabel,

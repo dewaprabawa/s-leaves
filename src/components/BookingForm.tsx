@@ -105,7 +105,7 @@ export default function BookingForm({ tour }: Props) {
   const handleNextStep = async () => {
     let fieldsToValidate: (keyof BookingFormData)[] = []
     if (step === 1) fieldsToValidate = ["date", "adults", "children", "infants"]
-    if (step === 2) fieldsToValidate = ["guestName", "guestType", "pickupLocation", "email", "phone"]
+    if (step === 2) fieldsToValidate = ["guestName", "guestType", "pickupLocation"]
 
     const isStepValid = await trigger(fieldsToValidate)
     if (!isStepValid) return
@@ -500,11 +500,12 @@ export default function BookingForm({ tour }: Props) {
 
             <div>
               <label className="flex items-center gap-2 text-sm font-medium text-brand-green mb-1.5">
-                <Mail className="w-4 h-4 text-accent-gold" /> Email Address
+                <Mail className="w-4 h-4 text-accent-gold" /> Email{" "}
+                <span className="font-normal text-brand-green-light">(optional)</span>
               </label>
               <input 
                 type="email" 
-                placeholder="john@example.com"
+                placeholder="you@email.com — optional booking copy"
                 {...register("email")}
                 className="w-full px-4 py-3 rounded-xl border border-brand-green/15 bg-sand focus:ring-2 focus:ring-accent-gold/40 outline-none transition-all dark:text-white"
               />
@@ -513,11 +514,12 @@ export default function BookingForm({ tour }: Props) {
 
             <div>
               <label className="flex items-center gap-2 text-sm font-medium text-brand-green mb-1.5">
-                <Phone className="w-4 h-4 text-accent-gold" /> Phone Number
+                <Phone className="w-4 h-4 text-accent-gold" /> Phone{" "}
+                <span className="font-normal text-brand-green-light">(optional)</span>
               </label>
               <input 
                 type="tel" 
-                placeholder="+1 (555) 000-0000"
+                placeholder="WhatsApp number if different — optional"
                 {...register("phone")}
                 className="w-full px-4 py-3 rounded-xl border border-brand-green/15 bg-sand focus:ring-2 focus:ring-accent-gold/40 outline-none transition-all dark:text-white"
               />

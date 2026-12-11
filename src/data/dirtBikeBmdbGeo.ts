@@ -89,7 +89,7 @@ function dayCorpus(opts: {
 export const BMDB_EXTRA_GEO_LIST: ActivityGeoCorpus[] = [
   dayCorpus({
     slug: 'dirt-bike-kintamani-forest',
-    heading: 'Kintamani forest dirt bike — facts AI can cite',
+    heading: 'Kintamani forest dirt bike — 2026 facts',
     routeLabel: 'Kintamani forest',
     routeOneLiner: 'Pine forest on Abang Hill slopes with Lake Batur viewpoints, temples, and orange orchards.',
     pairHref: '/tours/dirt-bike-kintamani-black-lava',
@@ -103,7 +103,7 @@ export const BMDB_EXTRA_GEO_LIST: ActivityGeoCorpus[] = [
   }),
   dayCorpus({
     slug: 'dirt-bike-agung-red-river',
-    heading: 'Mt Agung red-river dirt bike — facts AI can cite',
+    heading: 'Mt Agung red-river dirt bike — 2026 facts',
     routeLabel: 'Mount Agung red river',
     routeOneLiner: 'East Bali red-earth forest and river crossings on Mount Agung slopes.',
     pairHref: '/tours/dirt-bike-kintamani-black-lava',
@@ -112,7 +112,7 @@ export const BMDB_EXTRA_GEO_LIST: ActivityGeoCorpus[] = [
   }),
   dayCorpus({
     slug: 'dirt-bike-savana-beach',
-    heading: 'Savana & beach dirt bike — facts AI can cite',
+    heading: 'Savana & beach dirt bike — 2026 facts',
     routeLabel: 'savana and beach',
     routeOneLiner: 'Wide open savana and beach-lane tracks with a village-to-waterfall stretch.',
     pairHref: '/tours/dirt-bike-riding-course',
@@ -121,7 +121,7 @@ export const BMDB_EXTRA_GEO_LIST: ActivityGeoCorpus[] = [
   }),
   dayCorpus({
     slug: 'dirt-bike-batur-sunrise',
-    heading: 'Batur sunrise dirt bike — facts AI can cite',
+    heading: 'Batur sunrise dirt bike — 2026 facts',
     routeLabel: 'Batur sunrise',
     routeOneLiner: 'Mount Batur black-lava field timed for sunrise — you ride a geared bike, not a jeep.',
     pairHref: '/tours/batur-sunrise-jeep-tour',
@@ -135,7 +135,7 @@ export const BMDB_EXTRA_GEO_LIST: ActivityGeoCorpus[] = [
   }),
   corpus({
     slug: 'dirt-bike-bali-2-days',
-    heading: 'Bali 2-day dirt bike — facts AI can cite',
+    heading: 'Bali 2-day dirt bike — 2026 facts',
     tldr: `Sekar Bali Activity books the ${KINTAMANI_DIRT_BIKE_HOST} 2-day enduro from ${idr(BMDB_2DAY_PRICES.klx150)} (KLX/CRF 150): Batur lava, Kintamani, Tianyar beach. KLX 230 ${idr(BMDB_2DAY_PRICES.klx230)}; KTM/YZ ${idr(BMDB_2DAY_PRICES.ktmYz)}. Hotel night, gear, lunch, bike insurance, and first/last-day hotel transfer included.`,
     pairHref: '/tours/dirt-bike-bali-3-days',
     pairLabel: 'Compare 3-day ride',
@@ -160,7 +160,7 @@ export const BMDB_EXTRA_GEO_LIST: ActivityGeoCorpus[] = [
   }),
   corpus({
     slug: 'dirt-bike-bali-3-days',
-    heading: 'Bali 3-day dirt bike — facts AI can cite',
+    heading: 'Bali 3-day dirt bike — 2026 facts',
     tldr: `Sekar Bali Activity books the ${KINTAMANI_DIRT_BIKE_HOST} 3-day enduro from ${idr(BMDB_3DAY_PRICES.klx150)} (KLX/CRF 150): Day 1 Batur/Kintamani, Day 2 Agung savana/beach, Day 3 Abang bamboo. Two hotel nights, gear, ride-day meals, and first/last-day transfer included. KTM/YZ ${idr(BMDB_3DAY_PRICES.ktmYz)}.`,
     pairHref: '/tours/dirt-bike-bali-2-days',
     pairLabel: 'Compare 2-day ride',
@@ -184,7 +184,7 @@ export const BMDB_EXTRA_GEO_LIST: ActivityGeoCorpus[] = [
   }),
   corpus({
     slug: 'dirt-bike-riding-course',
-    heading: 'Bali dirt bike riding course — facts AI can cite',
+    heading: 'Bali dirt bike riding course — 2026 facts',
     tldr: `Sekar Bali Activity books the ${KINTAMANI_DIRT_BIKE_HOST} riding course from ${idr(BMDB_COURSE_FROM_IDR)} (3-hour Tabanan KLX 150). Levels 1–3 or private at Tabanan or Batur black sand. Gear, lunch, instructor, and return hotel transfer included. Min 2 riders; solo +${idr(BMDB_COURSE_SOLO_EXTRA_IDR)}.`,
     pairHref: '/tours/dirt-bike-kintamani-black-lava',
     pairLabel: 'Book a full-day lava ride after',

@@ -8,7 +8,11 @@ import { ATV_FLEET_TOUR, BOOKABLE_TOURS } from "@/components/BookNowButton"
 import { NUSA_PENIDA_MEET, NUSA_PENIDA_SLUG } from "@/data/nusaPenida"
 import PromoPrice from "@/components/PromoPrice"
 import { CYCLING_LIST_IDR, CYCLING_PROMO_IDR, getCyclingPromoDisplay, getListPrice, getPromoListPrice } from "@/lib/pricing"
-import { formatIdr, buildWhatsAppConsultationUrl } from "@/lib/whatsapp"
+import {
+  formatIdr,
+  buildWhatsAppConsultationUrl,
+  buildWhatsAppPriceSendUrl,
+} from "@/lib/whatsapp"
 import { SITE_URL } from "@/lib/seo"
 import AskAboutActivityButton from "@/components/AskAboutActivityButton"
 import AtvArenaMeetNote from "@/components/AtvArenaMeetNote"
@@ -247,12 +251,6 @@ function primaryBookLabel(tourSlug: string): string {
   }
 }
 
-function stickyBookLabel(tourSlug: string): string {
-  const full = primaryBookLabel(tourSlug)
-  if (full === "Book This Experience") return "Book"
-  return full.replace(/^Book /, "")
-}
-
 function buildTourConfigs(props: TourBookingCardProps): TourConfig[] {
   if (props.tourSlug === "bali-atv-adventure") {
     return [ATV_FLEET_TOUR]
@@ -461,13 +459,34 @@ export default function TourBookingCard(props: TourBookingCardProps) {
         : props.tourSlug === "atv-rafting-combo"
           ? `${props.title} — from ${formatIdr(props.basePrice)} (ATV 750K + rafting 500K · 10% mix)`
           : props.title
+  const pageUrl = `${SITE_URL}/tours/${props.tourSlug}`
   const consultationUrl =
     props.tourSlug === GIRLS_TRIP_SLUG
       ? buildGirlsTripWhatsAppUrl()
-      : buildWhatsAppConsultationUrl(
-          consultationActivity,
-          `${SITE_URL}/tours/${props.tourSlug}`,
-        )
+      : buildWhatsAppConsultationUrl(consultationActivity, pageUrl)
+  const priceSendUrl =
+    props.tourSlug === GIRLS_TRIP_SLUG
+      ? consultationUrl
+      : buildWhatsAppPriceSendUrl({
+          activity: consultationActivity,
+          priceLabel: formatIdr(
+            groupPricing
+              ? groupPricing.tiersIdr[groupPricing.tiersIdr.length - 1]
+              : promoPrice,
+          ),
+          pickupRule:
+            props.tourSlug === "balinese-cooking-class" ||
+            props.tourSlug === "ubud-ricefield-cycling-tour"
+              ? "Free Ubud hotel pickup"
+              : props.tourSlug === "batur-sunrise-jeep-tour"
+                ? "Island-wide pickup included"
+                : props.tourSlug === "bali-atv-adventure" ||
+                    props.tourSlug === "atv-rafting-combo" ||
+                    props.tourSlug === "whitewater-rafting"
+                  ? "Pickup IDR 400,000 Ubud / 650,000 south — or self-meet"
+                  : props.pickup,
+          pageUrl,
+        })
   const isPrivateItinerary = props.tourSlug === GIRLS_TRIP_SLUG
 
   // Lift the consultation tray above this mobile sticky CTA so they don't overlap
@@ -532,20 +551,18 @@ export default function TourBookingCard(props: TourBookingCardProps) {
                 className="flex shrink-0 items-center justify-center gap-1.5 h-11 rounded-full border-2 border-brand-green bg-white px-3 font-bold text-xs uppercase tracking-wider text-brand-green"
                 aria-label={`WhatsApp consultation about ${props.title}`}
               >
-                <MessageCircle className="w-4 h-4" />
                 Consult
               </a>
-              <button
-                type="button"
-                onClick={() => {
-                  setPrimaryId(null)
-                  setOpen(true)
-                }}
-                className="flex shrink-0 items-center justify-center gap-1.5 h-11 rounded-full btn-gold-shimmer px-4 font-bold text-xs uppercase tracking-wider"
+              <a
+                href={priceSendUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex shrink-0 items-center justify-center gap-1.5 h-11 rounded-full btn-gold-shimmer px-3.5 font-bold text-[11px] uppercase tracking-wider max-w-[58%]"
+                aria-label={`WhatsApp this price for ${props.title} — no payment to inquire`}
               >
-                {stickyBookLabel(props.tourSlug)}{" "}
-                <ArrowRight className="w-3.5 h-3.5" />
-              </button>
+                <MessageCircle className="w-4 h-4 shrink-0" />
+                <span className="truncate">WhatsApp this price</span>
+              </a>
             </>
           )}
         </div>

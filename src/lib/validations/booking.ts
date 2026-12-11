@@ -12,8 +12,17 @@ export const bookingSchema = z.object({
   guestType: z.enum(["Adult", "Child"]),
   childrenAges: z.string().max(100).optional(),
   pickupLocation: z.string().min(2, "Please enter your hotel or pickup location").max(200),
-  email: z.string().email("Please enter a valid email address"),
-  phone: z.string().min(8, "Please enter a valid phone number").max(20),
+  email: z
+    .string()
+    .email("Please enter a valid email address")
+    .optional()
+    .or(z.literal("")),
+  phone: z
+    .string()
+    .max(20)
+    .optional()
+    .or(z.literal(""))
+    .refine((v) => !v || v.length >= 8, "Please enter a valid phone number"),
   specialRequests: z.string().max(500).optional(),
   selectedActivityOption: z.string().optional(),
   selectedAddons: z.array(z.string()),

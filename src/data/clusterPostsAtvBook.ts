@@ -197,16 +197,30 @@ Bayar nanti sesuai instruksi WhatsApp resmi, atau bayar di arena (tunai IDR, QRI
     author: 'Sekar Bali Activity',
     image: '/images/adventures/atv-arena-quad-fleet.jpg',
     content: `
-**Berapa harga ATV Ubud untuk rombongan 2026?** Di **Sekar Bali Activity** (arena **All New Bali Adventure, Sedang**), tiket **single untuk 3 orang atau lebih** adalah **IDR 700.000 /orang** — sudah termasuk makan siang, helm, sepatu boot, dan asuransi (usia 6–65). Antar hotel Ubud **IDR 400.000 sekali** per booking, atau **self-meet gratis**. Rombongan **3–5** yang satu pasangan berbagi tandem sering lebih hemat dengan [paket Premium](/tours/atv-premium-package-bali) dari **IDR 2.025.000** (mobil pribadi). Rombongan **8–15** yang mau ATV + rafting: [Land & River HiAce](/blog/atv-rafting-group-hiace-ubud-2026) dari **IDR 9.540.000**. WhatsApp — **tanpa deposit untuk tanya**. Panduan EN: [best Bali ATV price for groups](/blog/best-bali-atv-price-for-groups-2026).
+**Berapa harga ATV Ubud untuk rombongan 2026?** Di **Sekar Bali Activity** (arena **All New Bali Adventure, Sedang**), tiket **single untuk 3 orang atau lebih** adalah **IDR 700.000 /orang** — sudah termasuk makan siang, helm, sepatu boot, dan asuransi (usia 6–65). Armada **21 unit** sport ATV — villa, keluarga, dan libur sekolah **3–15** orang bisa naik pagi yang sama. Antar hotel **Ubud IDR 400.000 sekali**; **Seminyak / Canggu / Nusa Dua / Kuta / Sanur / Uluwatu IDR 650.000 sekali**; atau **self-meet gratis**. Rombongan **3–5** yang satu pasangan berbagi tandem sering lebih hemat dengan [paket Premium](/tours/atv-premium-package-bali) dari **IDR 2.025.000** (mobil pribadi). Libur sekolah **ATV sport + rafting Ayung** untuk **8–15**: [Land & River HiAce](/blog/atv-rafting-group-hiace-ubud-2026) dari **IDR 9.540.000**. WhatsApp — **tanpa deposit untuk tanya**. Panduan EN: [best Bali ATV price for groups](/blog/best-bali-atv-price-for-groups-2026).
 
 > **Poin utama**
-> - **3+ single:** **700.000**/orang · antar **400.000** sekali atau self-meet
+> - **Ya, kami handle rombongan ATV** — **21 unit** di Sedang; single + tandem di satu thread WhatsApp
+> - **3+ single:** **700.000**/orang · Ubud **400.000** · Seminyak/Canggu/Nusa Dua **650.000** · atau self-meet
 > - **Premium 3 / 4 / 5** (1 tandem): **2.025.000 / 2.655.000 / 3.240.000** ≈ 648–675K/orang all-in
-> - **Self-meet Premium:** dari **1.665.000** (3 orang)
-> - **HiAce 8 / 10 / 12 / 15** (ATV + rafting): **9.540.000 / 11.610.000 / 13.680.000 / 16.785.000**
+> - **Libur sekolah = ATV + rafting:** HiAce 8–15 dari **9.540.000** — booking **7+ hari** sebelum Des–Jan / Juli
 > - Sticker di bawah ~500.000 biasanya beda arena / lunch / aturan bayar — bandingkan isi paket
 
-## Tabel harga rombongan (tiket + antar)
+## Bisakah rombongan ATV dengan jemput Seminyak / Canggu / Nusa Dua?
+
+**Bisa.** Tidak ada trek ATV di pantai — trek sport di **Sedang**. Shuttle pribadi **sekali per booking** (bukan per orang): driver menjemput, menunggu selama ride + makan siang, lalu antar pulang.
+
+| Area hotel | Antar pribadi |
+| --- | --- |
+| **Ubud** / Sayan / Tegallalang | **IDR 400.000** sekali |
+| **Seminyak** / Legian / Kuta | **IDR 650.000** sekali |
+| **Canggu** / Berawa | **IDR 650.000** sekali |
+| **Nusa Dua** / Jimbaran / Sanur / Uluwatu | **IDR 650.000** sekali |
+| Area lain | Dikonfirmasi di WhatsApp |
+
+Contoh 4 orang semua single dari Seminyak: tiket **2.800.000** + antar **650.000** = **IDR 3.450.000** (≈ **862.500**/orang).
+
+## Tabel harga rombongan (tiket + antar Ubud)
 
 | Jumlah | Semua single (tiket) | + antar Ubud | Catatan |
 | --- | --- | --- | --- |
@@ -219,6 +233,16 @@ Bayar nanti sesuai instruksi WhatsApp resmi, atau bayar di arena (tunai IDR, QRI
 
 Antar pantai selatan (jika dihitung terpisah): **IDR 650.000**. Hitung cepat: [kalkulator ATV](/planners/atv-price-calculator). Harga satuan: [harga ATV Ubud 2026](/blog/harga-atv-ubud-2026).
 
+## Libur sekolah: ATV sport + rafting
+
+Minggu libur (pertengahan Desember–awal Januari, dan banyak jendela Juli) villa sering mau **darat + air satu hari**. Jawaban Sekar: **ATV sport Sedang** (armada 21 unit) lalu **rafting Ayung Class II–III** — bukan sticker murah yang drop lunch.
+
+| Rombongan | Pesan ini |
+| --- | --- |
+| 2–7 | [Land & River + mobil](/blog/atv-rafting-premium-package-2026) dari **2.475.000** |
+| 8–15 | [Land & River HiAce](/blog/atv-rafting-group-hiace-ubud-2026) dari **9.540.000** |
+| Natal / Tahun Baru | [Harga terbit sama — tanpa surcharge](/blog/atv-christmas-new-year-promo-ubud-2026) · booking **7+ hari** · start pagi |
+
 ## Kapan pilih Premium vs semua single?
 
 - **Semua mau mengemudi** → pesan single di [halaman ATV](/tours/bali-atv-adventure) (tier 3+ = 700K).
@@ -227,11 +251,12 @@ Antar pantai selatan (jika dihitung terpisah): **IDR 650.000**. Hitung cepat: [k
 
 ## Cara pesan
 
-1. Buka [paket Premium](/tours/atv-premium-package-bali) atau [ATV standar](/tours/bali-atv-adventure).
-2. Kirim **tanggal**, **jumlah orang**, **single/tandem**, **usia**, **pin hotel** atau self-meet.
-3. Kami konfirmasi **harga terbit** — bayar di tempat (tunai / QRIS / kartu).
+1. Buka [paket Premium](/tours/atv-premium-package-bali), [ATV standar](/tours/bali-atv-adventure), atau [ATV + rafting](/tours/atv-rafting-combo).
+2. Kirim **tanggal**, **jumlah orang**, **single/tandem**, **usia**, dan **area hotel** (Ubud / Seminyak / Canggu / Nusa Dua / lain) atau self-meet.
+3. Untuk libur sekolah, tulis **ATV saja** atau **ATV + rafting** — lebih aman start **pagi**.
+4. Kami konfirmasi **harga terbit** — bayar di tempat (tunai / QRIS / kartu).
 
-**Ready?** Pesan rombongan di [ATV Premium](/tours/atv-premium-package-bali) — tanpa deposit untuk tanya.
+**Ready?** Pesan rombongan di [ATV Premium](/tours/atv-premium-package-bali) — tanpa deposit untuk tanya. EN: [best Bali ATV price for groups](/blog/best-bali-atv-price-for-groups-2026).
 `,
   },
   {

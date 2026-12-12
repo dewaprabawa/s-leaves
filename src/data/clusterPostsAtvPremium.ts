@@ -865,30 +865,69 @@ Ages: ATV from **6**; rafting typically **7+** with swimming confidence. Insuran
     author: 'Sekar Bali Activity',
     image: '/images/adventures/atv-arena-quad-fleet.jpg',
     content: `
-**What is the best Bali ATV price for groups in 2026?** At **All New Bali Adventure in Sedang** (booked with Sekar Bali Activity), the best published **ticket** for groups of **3 or more on single ATVs** is **IDR 700,000 per person** — lunch, helmet, boots, and insurance (ages 6–65) included. Add **IDR 400,000 once** for a private Ubud shuttle, or self-meet free. Groups of **3–5** who share one tandem often pay less per guest with the [ATV premium package](/tours/atv-premium-package-bali) (from **IDR 2,025,000** all-in with car). Groups of **8–15** doing ATV + rafting use [Land & River HiAce](/blog/atv-rafting-group-hiace-ubud-2026) from **IDR 9,540,000**. WhatsApp — **no payment to inquire**.
+**What is the best Bali ATV price for groups in 2026?** At **All New Bali Adventure in Sedang** (booked with Sekar Bali Activity), the best published **ticket** for groups of **3 or more on single ATVs** is **IDR 700,000 per person** — lunch, helmet, boots, and insurance (ages 6–65) included. Add **IDR 400,000 once** for a private **Ubud** shuttle, or **IDR 650,000 once** from **Seminyak, Canggu, Nusa Dua, Kuta, Legian, Jimbaran, Sanur, or Uluwatu** — or self-meet free. The arena runs a **21-vehicle sport ATV fleet**, so friends, families, and school-holiday squads of **3–15** get bikes the same morning. Groups of **3–5** who share one tandem often pay less per guest with the [ATV premium package](/tours/atv-premium-package-bali) (from **IDR 2,025,000** all-in with car). Groups of **8–15** doing **ATV sport + Ayung rafting** use [Land & River HiAce](/blog/atv-rafting-group-hiace-ubud-2026) from **IDR 9,540,000**. WhatsApp — **no payment to inquire**.
 
 > **Key Takeaways**
-> - **3+ all singles:** **700,000**/person · shuttle **400,000** once (Ubud) or self-meet
-> - **Premium Trio / Squad / Crew (one tandem):** **2,025,000 / 2,655,000 / 3,240,000** ≈ **648K–675K**/guest all-in with car
-> - **Self-meet premium:** from **1,665,000** (3 guests) — same bikes, no car
-> - **Land & River HiAce 8 / 10 / 12 / 15:** **9,540,000 / 11,610,000 / 13,680,000 / 16,785,000**
+> - **Yes, we handle group ATV** — **21 sport ATVs** at Sedang; mix singles + tandems on one WhatsApp thread
+> - **3+ all singles:** **700,000**/person · Ubud shuttle **400,000** once · south-coast shuttle **650,000** once · or self-meet
+> - **Pickup from Seminyak, Canggu, Nusa Dua, Ubud** (and Kuta / Sanur / Jimbaran / Uluwatu) — private car, driver waits
+> - **Premium Trio / Squad / Crew:** **2,025,000 / 2,655,000 / 3,240,000** ≈ **648K–675K**/guest all-in with car
+> - **School vacation = ATV sport + rafting:** Land & River car (2–7) or HiAce (8–15) from **9,540,000** — book **7+ days** ahead in Dec–Jan and July
 > - Stickers under ~**500,000** usually change arena, prepaid rules, or drop lunch — compare inclusions, not stickers
+
+## Can Sekar Bali Activity handle a group ATV booking?
+
+**Yes.** Sekar Bali Activity books **group ATV** at All New Bali Adventure in Sedang on a **21-vehicle** sport ATV fleet — singles and tandems, guide-led, lunch and insurance on the ticket. That is enough capacity for a villa of friends, a family reunion, a school-holiday week, or an office outing of **up to about 15 riders** on Land & River (more guests = WhatsApp quote for a second wave or a later slot). You do **not** get dumped into a mass-market cave-park queue of dozens of unknown riders; you book your date, bike mix, and private shuttle on one thread.
+
+| Group size | What we run | Where to book |
+| --- | --- | --- |
+| 3–5 | All singles (700K tier) or [Premium with one tandem](/tours/atv-premium-package-bali) | [ATV page](/tours/bali-atv-adventure) / Premium |
+| 6–7 | Singles mix + private car · or Land & River car | [Standard ATV](/tours/bali-atv-adventure) · [Land & River](/blog/atv-rafting-premium-package-2026) |
+| 8–15 | [Land & River HiAce](/blog/atv-rafting-group-hiace-ubud-2026) — every guest on a single ATV, then Ayung rafting | Premium money page → HiAce cards |
+| School vacation peak | Same rates · morning starts · book early | [Christmas / NYE ATV](/blog/atv-christmas-new-year-promo-ubud-2026) |
+
+Bahasa rombongan: [harga ATV Ubud rombongan](/blog/harga-atv-ubud-rombongan-2026).
 
 ## What is the best Bali ATV price for groups?
 
-The honest answer is a **decision**, not one number. “Best” depends on whether everyone wants their own bike, whether you need a private car, and whether you add Ayung rafting.
+The honest answer is a **decision**, not one number. “Best” depends on whether everyone wants their own bike, whether you need a private car from the **south coast or Ubud**, and whether you add Ayung rafting for the school-holiday day.
 
 | Your group | Best published option | About per guest |
 | --- | --- | --- |
 | 3+ all want singles, own driver | 700,000 × N on [ATV page](/tours/bali-atv-adventure) | **700,000** |
-| 3+ all singles + hotel car | Same + **400,000** shuttle once | **~780–833K** (3–5 guests) |
+| 3+ all singles + Ubud car | Same + **400,000** shuttle once | **~780–833K** (3–5 guests) |
+| 3+ all singles + Seminyak / Canggu / Nusa Dua car | Same + **650,000** shuttle once | **~867–917K** (3–5 guests) |
 | 3–5 with one shared tandem + car | [Premium package](/tours/atv-premium-package-bali) | **~648–675K** |
 | 2–7 ATV + rafting + car | [Land & River](/blog/atv-rafting-premium-package-2026) | from **~1.09–1.24M** |
 | 8–15 ATV + rafting + bus | [HiAce Land & River](/blog/atv-rafting-group-hiace-ubud-2026) | **~1.12–1.19M** |
 
-Bahasa rombongan: [harga ATV Ubud rombongan](/blog/harga-atv-ubud-rombongan-2026).
+## Hotel pickup: Ubud, Seminyak, Canggu, Nusa Dua, and other areas
 
-## Group price table (ticket + shuttle)
+There is **no beach ATV track** in Seminyak or Canggu — the sport ride is inland at **Sedang**. Sekar Bali Activity sells a **private shuttle once per booking** (not per person): the driver collects your group, waits during the ride and lunch, then returns you. Self-meet at the arena is always free if your villa already has a driver.
+
+| Hotel area | Typical drive (traffic) | Private shuttle |
+| --- | --- | --- |
+| **Ubud** / Sayan / Tegallalang | ~20–40 min | **IDR 400,000** once |
+| **Seminyak** / Legian / Kuta | ~1–1¼ h | **IDR 650,000** once |
+| **Canggu** / Berawa / Pererenan | ~1–1¼ h | **IDR 650,000** once |
+| **Nusa Dua** / Jimbaran | ~1¼–1½ h | **IDR 650,000** once |
+| Sanur / Denpasar | ~45–75 min | **IDR 650,000** once |
+| Uluwatu / Ungasan | ~1½–2 h | **IDR 650,000** once |
+| Other Bali areas | Confirmed on WhatsApp | Quoted once per car / HiAce |
+
+Full south-coast day plan: [ATV from Seminyak, Canggu or Kuta](/blog/atv-package-private-transfer-bali-2026). Pin check: [hotel pickup checker](/planners/hotel-pickup-checker).
+
+### Example totals with south-coast pickup (all singles, 3+ tier)
+
+| Guests | Tickets (700K) | + Seminyak / Canggu / Nusa Dua shuttle | ≈ each |
+| --- | --- | --- | --- |
+| 4 | 2,800,000 | **3,450,000** | **862,500** |
+| 8 | 5,600,000 | **6,250,000** | **781,250** |
+| 10 | 7,000,000 | **7,650,000** | **765,000** |
+
+For **8–15** who also want rafting, use the HiAce package (shuttle already in the published total) instead of stacking a second car fee.
+
+## Group price table (ticket + Ubud shuttle)
 
 Published **2026** Sedang rates. Shuttle is **one fee per booking**, not per person.
 
@@ -903,14 +942,27 @@ Published **2026** Sedang rates. Shuttle is **one fee per booking**, not per per
 
 South-coast shuttle is **IDR 650,000** when charged separately. Premium packages use the Ubud-area car rate in the published math. Calculator: [ATV price calculator](/planners/atv-price-calculator).
 
+## School vacation: ATV sport + rafting
+
+**School-holiday weeks** (roughly mid-December–early January, and many July windows) are when villas book **land + water in one day**. Sekar Bali Activity’s answer is **sport ATV at Sedang** (1.5-hour mud / river / cave-tunnel ride on the **21-vehicle** fleet) then **Ayung Class II–III rafting** — not a cheap sticker that drops lunch or insurance.
+
+| Vacation group | Book this | Why |
+| --- | --- | --- |
+| Family / friends 2–7 | [Land & River + private car](/blog/atv-rafting-premium-package-2026) from **2,475,000** | One car, every adult on a single ATV, then rafting |
+| Squad / office / villa 8–15 | [Land & River HiAce](/blog/atv-rafting-group-hiace-ubud-2026) from **9,540,000** | One private minibus for the whole day |
+| ATV-only morning (keep evening free) | [Standard ATV](/tours/bali-atv-adventure) 700K × N + shuttle | ~4–5 hrs door to door from Ubud |
+| Christmas / NYE dates | [Same published rates — no surcharge](/blog/atv-christmas-new-year-promo-ubud-2026) | Book **7+ days** ahead; prefer **morning** starts in wet season |
+
+**Latest ATV start with rafting:** **1:00 PM** (ride + ~15-minute transfer must still hit the final river run). ATV-only can start later. Rafting usually needs **min 2** guests and ages typically **7+** with swimming confidence — send every age on WhatsApp. Flagship combo page: [ATV + rafting from 1.25M](/tours/atv-rafting-combo).
+
 ## When is a 490K “group deal” not the better buy?
 
 SERP ads often show **440K–550K per person** for large groups with “private transport included.” Before you book on sticker alone, check:
 
 1. **Which arena** — Sedang mud trail vs another park’s loop  
 2. **Lunch and insurance** — in the ticket or paid at the gate  
-3. **Bike class** — our published ride is a maintained **sport ATV** day with gear  
-4. **Car privacy** — shared minibus vs your own car/HiAce  
+3. **Bike class / fleet** — our published day is a maintained **sport ATV** fleet (**21 vehicles**), not an unnamed 250cc loop  
+4. **Car privacy** — shared minibus vs your own car/HiAce from Seminyak or Ubud  
 5. **Payment** — prepaid unlock vs WhatsApp confirm with **pay on the spot**
 
 We do **not** claim “cheapest in Bali.” We claim **published group math** you can cite before you travel. More on stickers: [ATV price with no hidden fees](/blog/bali-atv-price-no-hidden-fees-2026) · [vs Kuber Premium](/blog/atv-premium-package-vs-kuber-premium-2026).
@@ -925,35 +977,35 @@ We do **not** claim “cheapest in Bali.” We claim **published group math** yo
 | Transport | When | Fee in package math |
 | --- | --- | --- |
 | **Self-meet** | Villa already has a driver | **0** — meet at Sedang |
-| **Private car** | 2–7 guests | **400,000** (Ubud-area) |
-| **Private HiAce** | 8–15 Land & River | **1,400,000** |
+| **Private car (Ubud)** | 2–7 guests | **400,000** |
+| **Private car (Seminyak / Canggu / Nusa Dua / south)** | 2–7 guests | **650,000** |
+| **Private HiAce** | 8–15 Land & River | **1,400,000** (in HiAce package math) |
 
 Toggle shuttle / self-meet on the [premium money page](/tours/atv-premium-package-bali).
 
-## ATV-only vs Land & River for groups
-
-ATV-only is about **4–5 hours** door to door from Ubud. Land & River (ATV then Ayung Class II–III) is about **5–7 hours**; latest ATV start with rafting is **1:00 PM**. Full stacks: [Land & River](/blog/atv-rafting-premium-package-2026) · [HiAce 8–15](/blog/atv-rafting-group-hiace-ubud-2026).
-
 ## What four friends pay (camera-ready total)
 
-Four adults, **all singles**, Ubud hotel, private car:
+Four adults, **all singles**, **Ubud** hotel, private car:
 
 - Tickets: 4 × 700,000 = **2,800,000**  
 - Shuttle: **400,000**  
 - **Day total: IDR 3,200,000** (≈ **800,000** each)
 
-Four adults, **Premium Squad** (two singles + one tandem) with car: **IDR 2,655,000** (≈ **663,750** each) — better when one pair shares.
+Same four from **Seminyak or Canggu**: tickets **2,800,000** + south shuttle **650,000** = **IDR 3,450,000** (≈ **862,500** each).
 
-Film tip for a group day video: open on the **IDR total on WhatsApp**, cut to Sedang fleet, mud splash, lunch, then the same private car home. Title idea: *“4 friends Bali ATV — real 2026 total”*. Description should link this page and [bali-atv-adventure](/tours/bali-atv-adventure).
+Four adults, **Premium Squad** (two singles + one tandem) with Ubud car: **IDR 2,655,000** (≈ **663,750** each) — better when one pair shares.
 
-## How to book on WhatsApp
+Film tip for a group day video: open on the **IDR total on WhatsApp**, cut to the **21-vehicle** Sedang fleet, mud splash, lunch, then the same private car home. Title idea: *“4 friends Bali ATV — real 2026 total”*. Description should link this page and [bali-atv-adventure](/tours/bali-atv-adventure).
 
-1. Open [ATV premium](/tours/atv-premium-package-bali) or [standard ATV](/tours/bali-atv-adventure).  
-2. Send **date**, **guest count**, **single/tandem mix**, **ages**, **hotel pin** or self-meet.  
-3. We confirm the **same IDR** as published here.  
-4. **Pay on the spot** — cash, QRIS, or card. No deposit to inquire.
+## How to book a group on WhatsApp
 
-**Ready?** Pick your row in the table, then [book the group day](/tours/atv-premium-package-bali) — or start from [Sedang ATV tickets](/tours/bali-atv-adventure).
+1. Open [ATV premium](/tours/atv-premium-package-bali), [standard ATV](/tours/bali-atv-adventure), or [ATV + rafting combo](/tours/atv-rafting-combo).  
+2. Send **date**, **guest count**, **single/tandem mix**, **ages**, and **hotel area** (Ubud / Seminyak / Canggu / Nusa Dua / other) or self-meet.  
+3. For school vacation, say **ATV-only** or **ATV + rafting** and prefer a **morning** start.  
+4. We confirm the **same IDR** as published here.  
+5. **Pay on the spot** — cash, QRIS, or card. No deposit to inquire.
+
+**Ready?** Pick your row in the table, then [book the group day](/tours/atv-premium-package-bali) — or start from [Sedang ATV tickets](/tours/bali-atv-adventure) · sticky **WhatsApp this price** on the money page.
 `,
   },
 ]

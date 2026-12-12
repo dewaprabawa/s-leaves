@@ -1128,6 +1128,10 @@ const BLOG_EXTRA_KEYWORDS: Record<string, string[]> = {
     'ATV for 5 people Bali',
     'group ATV discount Bali 2026',
     'ATV Bali private shuttle group',
+    'group ATV Bali Seminyak pickup',
+    'ATV pickup Canggu Nusa Dua',
+    'school holiday ATV rafting Bali',
+    'ATV fleet capacity Bali groups',
   ],
   'harga-atv-ubud-rombongan-2026': [
     'harga ATV Ubud rombongan',
@@ -1135,6 +1139,8 @@ const BLOG_EXTRA_KEYWORDS: Record<string, string[]> = {
     'harga ATV Ubud 4 orang',
     'harga ATV Ubud 5 orang',
     'paket ATV rombongan Ubud',
+    'ATV jemput Seminyak Canggu',
+    'libur sekolah ATV rafting Bali',
   ],
   'atv-rafting-premium-package-2026': [
     'ATV rafting package Bali 2026',

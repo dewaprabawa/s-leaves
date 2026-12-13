@@ -748,7 +748,7 @@ If you stay in **Canggu, Jimbaran, or Nusa Dua**, the motorbike shuttle is **IDR
 
 An International Driving Permit is recommended if you ride. Say **pillion** if you do not want to drive Bali traffic. Prefer air-con? The [Full Day Ubud Tour](/tours/full-day-ubud-tour) is a private car priced per person: **IDR 600,000** for one guest, **350,000** each for 4+.
 
-Want the day explained in Japanese? Book a [licensed Japanese-speaking guide](/blog/japanese-speaking-guide-bali-2026) — **IDR 700,000** per booking for 4 hours, or added to the Full Day Ubud Tour for the whole day.
+Want the day explained in Japanese? Book a [licensed Japanese-speaking guide](/blog/japanese-speaking-guide-bali-2026) — **IDR 950,000** per booking for 8 hours, or added to the Full Day Ubud Tour for the whole day.
 
 ## Paid targeting (fastest for these origin countries)
 
@@ -827,7 +827,7 @@ An International Driving Permit is **recommended** if you ride. Say pillion on W
 
 > **Key Takeaways**
 > - **IDR 600,000** (1 guest) · **1,000,000** (2) · **1,200,000** (3) · **1,400,000** (4) · private car · ~10 hours · mineral water
-> - Optional licensed guide for the whole day: English **600,000**, Japanese **700,000**, French **750,000** per booking
+> - Optional licensed guide for the whole day: English **850,000**, Japanese **950,000**, French **1,000,000** per booking
 > - You set the pace; the published order is a guide
 > - Palace, market, and Tegalalang tickets are paid on site
 > - Bali Swing near Tegalalang is optional and extra
@@ -843,7 +843,7 @@ An International Driving Permit is **recommended** if you ride. Say pillion on W
 | Palace / terrace / temple tickets | No |
 | Lunch | No |
 | Bali Swing | No — add at your own cost |
-| Licensed guide | Optional — English 600,000 · Japanese 700,000 · French 750,000 per booking |
+| Licensed guide | Optional — English 850,000 · Japanese 950,000 · French 1,000,000 per booking |
 
 The driver is not always a licensed guide. Add one if you want the palace, market, and terraces explained in English, Japanese, or French. Message WhatsApp with **guest count and hotel area**; larger groups may need a bigger vehicle.
 
@@ -892,7 +892,7 @@ Temple dress: shoulders and knees covered. Short [sarong guide](/blog/bali-templ
 
 > **Key Takeaways**
 > - **IDR 850,000** (1 guest) · **1,400,000** (2) · **1,950,000** (3) · **2,200,000** (4) · private shuttle · ~6 hours
-> - Optional licensed guide for the whole trip: English **600,000**, Japanese **700,000**, French **750,000** per booking
+> - Optional licensed guide for the whole trip: English **850,000**, Japanese **950,000**, French **1,000,000** per booking
 > - Temple tickets **not included** (Ubud stops + Tanah Lot)
 > - Typical pickup **around 1:00 PM** — we shift it with sunset season
 > - Bring a sarong or rent one on site
@@ -917,7 +917,7 @@ Exact times move with the season. We confirm the recommended pickup when you sen
 - **Dinner**
 - Sarong rental if you did not bring one
 - Personal shopping
-- A licensed guide — optional: English 600,000 · Japanese 700,000 · French 750,000 per booking
+- A licensed guide — optional: English 850,000 · Japanese 950,000 · French 1,000,000 per booking
 
 Driver, car, and mineral water **are** included. The driver is not always a licensed guide; add one if you want the temples explained in English, Japanese, or French. See [morning vs afternoon tours](/blog/morning-vs-afternoon-tours-bali) if you are choosing between a dawn jeep and a sunset coast.
 
@@ -950,7 +950,7 @@ Temple clothing: [Bali temple dress code](/blog/bali-temple-dress-code).
 
 > **Key Takeaways**
 > - **IDR 850,000** (1 guest) · **1,400,000** (2) · **1,950,000** (3) · **2,200,000** (4) · ~1.5 hours
-> - Optional licensed guide for the whole visit: English **600,000**, Japanese **700,000**, French **750,000** per booking
+> - Optional licensed guide for the whole visit: English **850,000**, Japanese **950,000**, French **1,000,000** per booking
 > - Sessions: **10:00–11:30** or **14:00–15:30**
 > - Umah Kuno is in **Tampaksiring**, about **25 minutes** from central Ubud
 > - Civets are **not caged** — beans are collected from the forest floor
@@ -964,7 +964,7 @@ Temple clothing: [Bali temple dress code](/blog/bali-temple-dress-code).
 | Wood-fire roasting demonstration | Extra food or bottled souvenirs |
 | Hands-on grinding at the mortar | Extra cups beyond the flight |
 | 10-drink tasting board + ethical Luwak | Parking or Grab fares |
-| Plantation host | Licensed guide — optional, English 600,000 · Japanese 700,000 · French 750,000 per booking |
+| Plantation host | Licensed guide — optional, English 850,000 · Japanese 950,000 · French 1,000,000 per booking |
 
 Kids can join the walk and grinding. Non-caffeinated chocolate and teas are available for them — say ages on WhatsApp.
 

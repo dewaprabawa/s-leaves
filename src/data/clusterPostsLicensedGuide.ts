@@ -9,17 +9,17 @@ export const LICENSED_GUIDE_CLUSTER_POSTS = [
     title: 'Licensed Tour Guide in Bali (2026): Price, Languages & How to Book a Guide Only',
     seoTitle: 'Licensed Tour Guide Bali 2026 | Price per Booking',
     excerpt:
-      'Book a government-licensed Bali tour guide: guide only English 600K / Japanese 700K / French 750K. Optional JP/FR + driver: 850K in Ubud (outside guide + 550K). Extra hour IDR 150,000.',
+      'Book a government-licensed Bali tour guide: guide only English 850K / Japanese 950K / French 1M. Optional JP/FR + driver: 1.1M in Ubud (outside guide + 550K). Extra hour IDR 150,000.',
     publishedAt: '2026-10-12',
     author: 'Sekar Bali Activity',
     image: '/images/guide/bali-guide-thumbs-up.jpg',
     content: `
-**How much is a licensed tour guide in Bali?** With Sekar Bali Activity, **guide only** is **IDR 600,000 in English, IDR 700,000 in Japanese, or IDR 750,000 in French** — per booking, for **8 hours**, not per person. Each extra hour is **IDR 150,000**. **Optional Japanese/French + private driver tour:** **IDR 850,000** in the **Ubud area**; outside Ubud **Japanese 700,000 + 550,000 driver**, or **French 750,000 + 550,000 driver**. [Book a licensed guide](/tours/licensed-tour-guide-bali) — WhatsApp, **no payment to inquire**.
+**How much is a licensed tour guide in Bali?** With Sekar Bali Activity, **guide only** is **IDR 850,000 in English, IDR 950,000 in Japanese, or IDR 1,000,000 in French** — per booking, for **8 hours**, not per person. Each extra hour is **IDR 150,000**. **Optional Japanese/French + private driver tour:** **IDR 1,100,000** in the **Ubud area**; outside Ubud **Japanese 950,000 + 550,000 driver**, or **French 1,000,000 + 550,000 driver**. [Book a licensed guide](/tours/licensed-tour-guide-bali) — WhatsApp, **no payment to inquire**.
 
 > **Key Takeaways**
-> - **Guide only (every language):** English 600K · Japanese 700K · French 750K for 8 hours
-> - **Optional JP/FR + driver (Ubud):** **IDR 850,000** total
-> - **Outside Ubud with-driver option:** Japanese 700K + 550K · French 750K + 550K
+> - **Guide only (every language):** English 850K · Japanese 950K · French 1M for 8 hours
+> - **Optional JP/FR + driver (Ubud):** **IDR 1,100,000** total
+> - **Outside Ubud with-driver option:** Japanese 950K + 550K · French 1M + 550K
 > - **Extra hour:** IDR 150,000, the same for every language
 > - **Licensed** means the guide holds a Bali **KTPP** guide ID card. Ask to see it
 > - **Worth it for:** real history, proven temple experience, and clear explanations — [is a guide worth it?](/blog/is-a-tour-guide-worth-it-bali-2026)
@@ -31,23 +31,23 @@ export const LICENSED_GUIDE_CLUSTER_POSTS = [
 ### Guide only
 | Language | 8 hours (per booking) | Extra hour |
 | --- | --- | --- |
-| English | **600,000** | 150,000 |
-| Japanese | **700,000** | 150,000 |
-| French | **750,000** | 150,000 |
+| English | **850,000** | 150,000 |
+| Japanese | **950,000** | 150,000 |
+| French | **1,000,000** | 150,000 |
 
 ### Optional tour: Japanese / French + private driver
 | Language | Ubud area | Outside Ubud |
 | --- | --- | --- |
-| Japanese + driver | **850,000** | **700,000** + **550,000** driver |
-| French + driver | **850,000** | **750,000** + **550,000** driver |
+| Japanese + driver | **1,100,000** | **950,000** + **550,000** driver |
+| French + driver | **1,100,000** | **1,000,000** + **550,000** driver |
 
 The price is for **one guide and your whole group**. Two guests or a family of five pay the same.
 
 **Worked examples:**
-- English guide only, 8 hours: **IDR 600,000**
-- Japanese guide only: **IDR 700,000**
-- Japanese + driver in Ubud: **IDR 850,000**
-- Japanese + driver outside Ubud: 700,000 + 550,000 = **IDR 1,250,000**
+- English guide only, 8 hours: **IDR 850,000**
+- Japanese guide only: **IDR 950,000**
+- Japanese + driver in Ubud: **IDR 1,100,000**
+- Japanese + driver outside Ubud: 950,000 + 550,000 = **IDR 1,500,000**
 
 Not included: entrance tickets, meals, and tips.
 
@@ -61,8 +61,8 @@ Most listings for a "Bali guide" are really a car charter: a driver who speaks s
 
 | Option | What you get | Best if |
 | --- | --- | --- |
-| **Licensed guide only** — [book here](/tours/licensed-tour-guide-bali) | Licensed guide, 8 hours, from IDR 600,000 per booking | You already have a car, a rented driver, or a villa driver |
-| **Licensed guide + our separate shuttle** | Licensed guide, plus a private car and driver for the whole guided day (up to 6 guests). Ubud area: day totals IDR 850,000; outside Ubud: guide + IDR 550,000 driver | You want your own route and need transport |
+| **Licensed guide only** — [book here](/tours/licensed-tour-guide-bali) | Licensed guide, 8 hours, from IDR 850,000 per booking | You already have a car, a rented driver, or a villa driver |
+| **Licensed guide + our separate shuttle** | Licensed guide, plus a private car and driver for the whole guided day (up to 6 guests). Ubud area: day totals IDR 1,100,000; outside Ubud: guide + IDR 550,000 driver | You want your own route and need transport |
 | **Driver-guide charter** (elsewhere) | Car + driver who speaks English | You want transport and light commentary only |
 | **Our tour + licensed guide add-on** | Private car and driver, plus a licensed guide for the **whole tour** at the same flat price | You need a car and a proper guide in one booking |
 
@@ -91,43 +91,43 @@ Tell us your route in the notes: temples, the Ubud palace and art market, rice t
 ## Japanese and French guides
 
 Fewer licensed guides in Bali work in Japanese or French than in English, so send your date early. Language guides:
-- [Japanese-speaking guide in Bali](/blog/japanese-speaking-guide-bali-2026) — guide only 700K · with driver 850K in Ubud
+- [Japanese-speaking guide in Bali](/blog/japanese-speaking-guide-bali-2026) — guide only 950K · with driver 1.1M in Ubud
 - [Japanese guide Bali price](/blog/japanese-guide-bali-price-2026) · [+ private driver](/blog/japanese-guide-with-private-driver-bali-2026) · [Ubud day](/blog/japanese-licensed-guide-ubud-day-2026) · [Tirta Empul in Japanese](/blog/tirta-empul-with-japanese-guide-2026)
-- [French-speaking guide in Bali](/blog/french-speaking-guide-bali-2026) — IDR 850,000 with driver in Ubud
+- [French-speaking guide in Bali](/blog/french-speaking-guide-bali-2026) — IDR 1,100,000 with driver in Ubud
 
 Not sure you need one? Read [is a tour guide worth it in Bali?](/blog/is-a-tour-guide-worth-it-bali-2026) and [temples with a guide vs without](/blog/bali-temples-with-a-guide-2026).
 
-**Ready?** [Book a licensed guide in Bali](/tours/licensed-tour-guide-bali) — English, Japanese, or French, from IDR 600,000 per booking.
+**Ready?** [Book a licensed guide in Bali](/tours/licensed-tour-guide-bali) — English, Japanese, or French, from IDR 850,000 per booking.
 `,
   },
   {
     slug: 'japanese-speaking-guide-bali-2026',
     title: 'Japanese-Speaking Guide in Bali (2026): Licensed Guide Price & How to Book',
-    seoTitle: 'Japanese Speaking Guide Bali 2026 | From IDR 700K',
+    seoTitle: 'Japanese Speaking Guide Bali 2026 | From IDR 950K',
     excerpt:
-      'Book a government-licensed Japanese-speaking guide: guide only IDR 700,000 for 8 hours, or optional + private driver IDR 850,000 in Ubud (outside 700K + 550K). 日本語の要約あり。',
+      'Book a government-licensed Japanese-speaking guide: guide only IDR 950,000 for 8 hours, or optional + private driver IDR 1,100,000 in Ubud (outside 950K + 550K). 日本語の要約あり。',
     publishedAt: '2026-10-12',
     author: 'Sekar Bali Activity',
     image: '/images/guide/licensed-guide-bali.jpg',
     content: `
-**How much is a Japanese-speaking guide in Bali?** A government-licensed Japanese-speaking guide from Sekar Bali Activity is **IDR 700,000 per booking for 8 hours** — guide only, not per person. Each extra hour is **IDR 150,000**. **Optional + private driver tour:** **IDR 850,000** in Ubud; outside Ubud **IDR 700,000 + IDR 550,000** driver. [Book a Japanese-speaking guide](/tours/licensed-tour-guide-bali) — WhatsApp, **no payment to inquire**.
+**How much is a Japanese-speaking guide in Bali?** A government-licensed Japanese-speaking guide from Sekar Bali Activity is **IDR 950,000 per booking for 8 hours** — guide only, not per person. Each extra hour is **IDR 150,000**. **Optional + private driver tour:** **IDR 1,100,000** in Ubud; outside Ubud **IDR 950,000 + IDR 550,000** driver. [Book a Japanese-speaking guide](/tours/japanese-tour-guide-bali) — WhatsApp, **no payment to inquire**.
 
 > **日本語の要約**
 > - バリ島の**政府公認ガイド（日本語）**を手配できます（**ガイドのみ**も可）
-> - **ガイドのみ：8時間 IDR 700,000**（1予約あたり）
-> - **オプション：ガイド＋ドライバー** — ウブド **IDR 850,000** / ウブド以外 **700,000 + 550,000**
+> - **ガイドのみ：8時間 IDR 950,000**（1予約あたり）
+> - **オプション：ガイド＋ドライバー** — ウブド **IDR 1,100,000** / ウブド以外 **950,000 + 550,000**
 > - 延長：**1時間 IDR 150,000**
 > - 入場料、食事は含まれません
-> - 決まったコースがよければ [ウブド1日ツアー](/tours/full-day-ubud-tour) に日本語ガイドを追加（ツアーに車込み・ガイド料金 IDR 700,000）
+> - 決まったコースがよければ [ウブド1日ツアー](/tours/full-day-ubud-tour) に日本語ガイドを追加（ツアーに車込み・ガイド料金 IDR 950,000）
 > - お問い合わせはWhatsApp（英語）で受け付けています
 
 ## Japanese-speaking guide price (2026 IDR)
 
 | Option | 8 hours (per booking) |
 | --- | --- |
-| Guide only | **700,000** |
-| Guide + private driver (Ubud) | **850,000** |
-| Guide + driver (outside Ubud) | **700,000 + 550,000 = 1,250,000** |
+| Guide only | **950,000** |
+| Guide + private driver (Ubud) | **1,100,000** |
+| Guide + driver (outside Ubud) | **950,000 + 550,000 = 1,500,000** |
 | Extra hour | **150,000** |
 
 One guide for your whole group. A couple and a family of four pay the same price.
@@ -138,10 +138,10 @@ Many Bali offers for Japanese travelers are a **car charter with a Japanese-spea
 
 | Option | Best if |
 | --- | --- |
-| **Licensed Japanese guide only** — IDR 700,000 / 8 hrs | You already have a car or hotel driver |
-| **Japanese guide + private driver (Ubud)** — IDR 850,000 | You want licensed commentary and a car from an Ubud hotel |
-| **Japanese guide + driver (outside Ubud)** — 700K + 550K | Same with-driver option from Canggu, Seminyak, Sanur, and nearby |
-| **[Full Day Ubud Tour](/tours/full-day-ubud-tour) + Japanese guide** | Set Ubud route — car already included; guide add-on IDR 700,000 |
+| **Licensed Japanese guide only** — IDR 950,000 / 8 hrs | You already have a car or hotel driver |
+| **Japanese guide + private driver (Ubud)** — IDR 1,100,000 | You want licensed commentary and a car from an Ubud hotel |
+| **Japanese guide + driver (outside Ubud)** — 950K + 550K | Same with-driver option from Canggu, Seminyak, Sanur, and nearby |
+| **[Full Day Ubud Tour](/tours/full-day-ubud-tour) + Japanese guide** | Set Ubud route — car already included; guide add-on IDR 950,000 |
 
 On our tours, the guide price covers the full scheduled tour. The IDR 150,000 hourly rate only applies if the day runs past the tour's normal length.
 
@@ -163,41 +163,41 @@ Fewer licensed guides work in Japanese than in English, so send your date early.
 
 ### More Japanese guide guides
 - [Japanese guide Bali price](/blog/japanese-guide-bali-price-2026) — full 2026 rate card
-- [Japanese guide + private driver](/blog/japanese-guide-with-private-driver-bali-2026) — the IDR 850,000 Ubud option
+- [Japanese guide + private driver](/blog/japanese-guide-with-private-driver-bali-2026) — the IDR 1,100,000 Ubud option
 - [Japanese licensed guide Ubud day](/blog/japanese-licensed-guide-ubud-day-2026) — sample temple itinerary
 - [Tirta Empul with a Japanese guide](/blog/tirta-empul-with-japanese-guide-2026) — melukat in Japanese
 
-**Ready?** [Book a Japanese-speaking licensed guide](/tours/licensed-tour-guide-bali) — guide only IDR 700,000, or + driver IDR 850,000 in Ubud.
+**Ready?** [Book a Japanese-speaking licensed guide](/tours/japanese-tour-guide-bali) — guide only IDR 950,000, or + driver IDR 1,100,000 in Ubud.
 `,
   },
   {
     slug: 'french-speaking-guide-bali-2026',
     title: 'French-Speaking Guide in Bali (2026): Licensed Guide Price & How to Book',
-    seoTitle: 'French Speaking Guide Bali 2026 | From IDR 750K',
+    seoTitle: 'French Speaking Guide Bali 2026 | From IDR 1M',
     excerpt:
-      'Book a government-licensed French-speaking guide: guide only IDR 750,000 for 8 hours, or optional + private driver IDR 850,000 in Ubud (outside 750K + 550K). Résumé en français.',
+      'Book a government-licensed French-speaking guide: guide only IDR 1,000,000 for 8 hours, or optional + private driver IDR 1,100,000 in Ubud (outside 1M + 550K). Résumé en français.',
     publishedAt: '2026-10-12',
     author: 'Sekar Bali Activity',
     image: '/images/guide/licensed-guide-bali.jpg',
     content: `
-**How much is a French-speaking guide in Bali?** A government-licensed French-speaking guide from Sekar Bali Activity is **IDR 750,000 per booking for 8 hours** — guide only, not per person. Each extra hour is **IDR 150,000**. **Optional + private driver tour:** **IDR 850,000** in Ubud; outside Ubud **IDR 750,000 + IDR 550,000** driver. [Book a French-speaking guide](/tours/licensed-tour-guide-bali) — WhatsApp, **no payment to inquire**.
+**How much is a French-speaking guide in Bali?** A government-licensed French-speaking guide from Sekar Bali Activity is **IDR 1,000,000 per booking for 8 hours** — guide only, not per person. Each extra hour is **IDR 150,000**. **Optional + private driver tour:** **IDR 1,100,000** in Ubud; outside Ubud **IDR 1,000,000 + IDR 550,000** driver. [Book a French-speaking guide](/tours/licensed-tour-guide-bali) — WhatsApp, **no payment to inquire**.
 
 > **Résumé en français**
 > - Guide **officiel francophone** à Bali (carte KTPP) — **guide seul** possible
-> - **Guide seul : IDR 750 000 pour 8 heures**, par réservation
-> - **Option guide + chauffeur :** Ubud **IDR 850 000** / hors Ubud **750 000 + 550 000**
+> - **Guide seul : IDR 1 000 000 pour 8 heures**, par réservation
+> - **Option guide + chauffeur :** Ubud **IDR 1 100 000** / hors Ubud **1 000 000 + 550 000**
 > - Heure supplémentaire : **IDR 150 000**
 > - Entrées et repas non inclus
-> - Circuit fixe ? Ajoutez le guide à notre [journée complète à Ubud](/tours/full-day-ubud-tour) — voiture déjà incluse, supplément guide IDR 750 000
+> - Circuit fixe ? Ajoutez le guide à notre [journée complète à Ubud](/tours/full-day-ubud-tour) — voiture déjà incluse, supplément guide IDR 1 000 000
 > - Demandes par WhatsApp (en anglais)
 
 ## French-speaking guide price (2026 IDR)
 
 | Option | 8 hours (per booking) |
 | --- | --- |
-| Guide only | **750,000** |
-| Guide + private driver (Ubud) | **850,000** |
-| Guide + driver (outside Ubud) | **750,000 + 550,000 = 1,300,000** |
+| Guide only | **1,000,000** |
+| Guide + private driver (Ubud) | **1,100,000** |
+| Guide + driver (outside Ubud) | **1,000,000 + 550,000 = 1,550,000** |
 | Extra hour | **150,000** |
 
 One guide for your whole group — the price does not change with group size.
@@ -208,10 +208,10 @@ Many French travelers book a **driver** for the day and expect commentary on the
 
 | Option | Best if |
 | --- | --- |
-| **Licensed French guide only** — IDR 750,000 / 8 hrs | You already have a car or villa driver |
-| **French guide + private driver (Ubud)** — IDR 850,000 | You want licensed French commentary and a car from an Ubud hotel |
-| **French guide + driver (outside Ubud)** — 750K + 550K | Same with-driver option from Canggu, Seminyak, Sanur, and nearby |
-| **[Full Day Ubud Tour](/tours/full-day-ubud-tour) + French guide** | Set Ubud route — car already included; guide add-on IDR 750,000 |
+| **Licensed French guide only** — IDR 1,000,000 / 8 hrs | You already have a car or villa driver |
+| **French guide + private driver (Ubud)** — IDR 1,100,000 | You want licensed French commentary and a car from an Ubud hotel |
+| **French guide + driver (outside Ubud)** — 1M + 550K | Same with-driver option from Canggu, Seminyak, Sanur, and nearby |
+| **[Full Day Ubud Tour](/tours/full-day-ubud-tour) + French guide** | Set Ubud route — car already included; guide add-on IDR 1,000,000 |
 
 On our tours, the guide price covers the full scheduled tour. The IDR 150,000 hourly rate only applies if the day runs past the tour's normal length.
 
@@ -236,7 +236,7 @@ Bali's 2025 code of conduct for foreign visitors, [Governor Circular No. 7 of 20
 
 Fewer licensed guides work in French than in English, so send your date early.
 
-**Ready?** [Book a French-speaking licensed guide](/tours/licensed-tour-guide-bali) — guide only IDR 750,000, or + driver IDR 850,000 in Ubud.
+**Ready?** [Book a French-speaking licensed guide](/tours/licensed-tour-guide-bali) — guide only IDR 1,000,000, or + driver IDR 1,100,000 in Ubud.
 `,
   },
   {
@@ -244,12 +244,12 @@ Fewer licensed guides work in French than in English, so send your date early.
     title: 'Is a Tour Guide Worth It in Bali? Real History, Proven Guides & Clear Explanations (2026)',
     seoTitle: 'Is a Tour Guide Worth It in Bali? Real History',
     excerpt:
-      'Yes for culture days — a genuine KTPP-licensed guide explains real Bali history (not tourist myths), with proven temple experience and clear commentary. From IDR 600,000 per booking. When you can skip one.',
+      'Yes for culture days — a genuine KTPP-licensed guide explains real Bali history (not tourist myths), with proven temple experience and clear commentary. From IDR 850,000 per booking. When you can skip one.',
     publishedAt: '2026-10-12',
     author: 'Sekar Bali Activity',
     image: '/images/guide/bali-guide-thumbs-up.jpg',
     content: `
-**Is a tour guide worth it in Bali?** Yes — **if your days include temples, ceremonies, villages, or rice terraces**, and you want **real history explained clearly** by a **genuine licensed guide with proven experience** — not recycled tourist myths or a driver who stays in the car park. A driver gets you there; a licensed guide walks in with you, tells you what you are looking at, and handles the small things (dress, timing, etiquette) that otherwise eat into your holiday. For beach days and short hops, you do not need one. Sekar Bali Activity books [licensed guides](/tours/licensed-tour-guide-bali) in English, Japanese, or French from **IDR 600,000 per booking for 8 hours** — not per person.
+**Is a tour guide worth it in Bali?** Yes — **if your days include temples, ceremonies, villages, or rice terraces**, and you want **real history explained clearly** by a **genuine licensed guide with proven experience** — not recycled tourist myths or a driver who stays in the car park. A driver gets you there; a licensed guide walks in with you, tells you what you are looking at, and handles the small things (dress, timing, etiquette) that otherwise eat into your holiday. For beach days and short hops, you do not need one. Sekar Bali Activity books [licensed guides](/tours/licensed-tour-guide-bali) in English, Japanese, or French from **IDR 850,000 per booking for 8 hours** — not per person.
 
 > **Key Takeaways**
 > - **Worth it when:** you want **real history**, not false “legend for tourists,” explained well
@@ -257,7 +257,7 @@ Fewer licensed guides work in French than in English, so send your date early.
 > - **Proven experience:** temple courtyards and holy springs walked often, not a first-day script
 > - **Driver ≠ guide:** most drivers wait outside; a guide comes inside with you
 > - **Skip a guide** for beach clubs, shopping, and short Grab/Gojek trips
-> - **Price:** 600K / 700K / 750K per booking for 8 hours, +150K per extra hour
+> - **Price:** 850K / 950K / 1M per booking for 8 hours, +150K per extra hour
 
 ## Why this price is worth it (real history, not false history)
 
@@ -323,11 +323,11 @@ A guide pays off most on **culture days**: temples, holy springs, Ubud palace an
 
 | Option | Price | Notes |
 | --- | --- | --- |
-| [Licensed guide](/tours/licensed-tour-guide-bali) — English | **600,000** | Guide only, 8 hours |
-| Japanese + driver (Ubud) | **850,000** | Guide + private driver |
-| French + driver (Ubud) | **850,000** | Guide + private driver |
-| Japanese outside Ubud | **700,000 + 550,000** | Guide + required driver |
-| French outside Ubud | **750,000 + 550,000** | Guide + required driver |
+| [Licensed guide](/tours/licensed-tour-guide-bali) — English | **850,000** | Guide only, 8 hours |
+| Japanese + driver (Ubud) | **1,100,000** | Guide + private driver |
+| French + driver (Ubud) | **1,100,000** | Guide + private driver |
+| Japanese outside Ubud | **950,000 + 550,000** | Guide + required driver |
+| French outside Ubud | **1,000,000 + 550,000** | Guide + required driver |
 | Extra hour | **150,000** | Any language |
 | [Full Day Ubud Tour](/tours/full-day-ubud-tour) + guide | Tour from 350,000 pp (4+) + guide flat | Car, driver, and guide for the whole 10-hour day |
 
@@ -335,7 +335,7 @@ The guide price is **per booking**, so it gets cheaper per person the bigger you
 
 Full details on licensing and booking: [licensed tour guide in Bali](/blog/licensed-tour-guide-bali-2026).
 
-**Ready?** [Book a licensed guide](/tours/licensed-tour-guide-bali) — English, Japanese, or French, from IDR 600,000 per booking. WhatsApp, **no payment to inquire**.
+**Ready?** [Book a licensed guide](/tours/licensed-tour-guide-bali) — English, Japanese, or French, from IDR 850,000 per booking. WhatsApp, **no payment to inquire**.
 `,
   },
   {
@@ -343,12 +343,12 @@ Full details on licensing and booking: [licensed tour guide in Bali](/blog/licen
     title: 'Bali Temples With a Guide vs Without: What You Miss (2026)',
     seoTitle: 'Bali Temples With a Guide vs Without | What You Miss',
     excerpt:
-      'Visiting Bali temples alone is easy — understanding them is not. What a licensed guide explains at Tirta Empul, Ubud palace, and village temples: courtyards, offerings, fountain order, odalan ceremonies, and etiquette. Guide from IDR 600,000 per booking.',
+      'Visiting Bali temples alone is easy — understanding them is not. What a licensed guide explains at Tirta Empul, Ubud palace, and village temples: courtyards, offerings, fountain order, odalan ceremonies, and etiquette. Guide from IDR 850,000 per booking.',
     publishedAt: '2026-10-12',
     author: 'Sekar Bali Activity',
     image: '/images/melukat/tirta-empu-gallery-01-2026-11.jpg',
     content: `
-**Should you visit Bali temples with a guide?** You can visit without one — buy a ticket, borrow a sarong, take photos. But you will miss **why** the temple is laid out the way it is, **what** the offerings mean, and **how** to take part in rituals like holy-spring purification. A licensed guide fills those gaps in your language. Sekar Bali Activity books [licensed guides](/tours/licensed-tour-guide-bali) from **IDR 600,000** (English guide only) or **IDR 850,000** (Japanese/French with private driver in Ubud).
+**Should you visit Bali temples with a guide?** You can visit without one — buy a ticket, borrow a sarong, take photos. But you will miss **why** the temple is laid out the way it is, **what** the offerings mean, and **how** to take part in rituals like holy-spring purification. A licensed guide fills those gaps in your language. Sekar Bali Activity books [licensed guides](/tours/licensed-tour-guide-bali) from **IDR 850,000** (English guide only) or **IDR 1,100,000** (Japanese/French with private driver in Ubud).
 
 > **Key Takeaways**
 > - **Without a guide:** you see the temple. **With a guide:** you understand it and can take part
@@ -411,11 +411,11 @@ Full checklist: [Bali temple dress code](/blog/bali-temple-dress-code).
 | 15:00 | Rice terraces | The *subak* irrigation system — UNESCO World Heritage since 2012 |
 | 16:00 | Back to your hotel | Within the 8 hours — extra time is IDR 150,000 per hour |
 
-Entrance tickets and transport are not included in the guide price. Have a car already? Book the [guide only](/tours/licensed-tour-guide-bali). Need a car? Add private shuttle in the same booking (Ubud area: day totals IDR 850,000; outside Ubud: guide + IDR 550,000 driver), or add the guide to the [Full Day Ubud Tour](/tours/full-day-ubud-tour) for the whole day at the same flat price.
+Entrance tickets and transport are not included in the guide price. Have a car already? Book the [guide only](/tours/licensed-tour-guide-bali). Need a car? Add private shuttle in the same booking (Ubud area: day totals IDR 1,100,000; outside Ubud: guide + IDR 550,000 driver), or add the guide to the [Full Day Ubud Tour](/tours/full-day-ubud-tour) for the whole day at the same flat price.
 
 More on why a guide is worth it: [8 ways a licensed guide makes your holiday better](/blog/is-a-tour-guide-worth-it-bali-2026).
 
-**Ready?** [Book a licensed temple guide](/tours/licensed-tour-guide-bali) — English IDR 600,000 guide only, or Japanese/French IDR 850,000 with private driver in Ubud.
+**Ready?** [Book a licensed temple guide](/tours/licensed-tour-guide-bali) — English IDR 850,000 guide only, or Japanese/French IDR 1,100,000 with private driver in Ubud.
 `,
   },
   {
@@ -428,7 +428,7 @@ More on why a guide is worth it: [8 ways a licensed guide makes your holiday bet
     author: 'Sekar Bali Activity',
     image: '/images/adventures/full-day-ubud-tour.jpg',
     content: `
-**Is a local guide a good idea on your first trip to Bali?** Yes — for **one or two culture days**. First-timers lose the most time and energy on things a guide solves in minutes: what to wear at temples, what order to visit stops, how rituals work, and what is worth the drive. You do not need a guide every day. Book one for your Ubud and temple day, and enjoy the rest on your own. Sekar Bali Activity's [licensed guides](/tours/licensed-tour-guide-bali) start at **IDR 600,000 per booking for 8 hours**.
+**Is a local guide a good idea on your first trip to Bali?** Yes — for **one or two culture days**. First-timers lose the most time and energy on things a guide solves in minutes: what to wear at temples, what order to visit stops, how rituals work, and what is worth the drive. You do not need a guide every day. Book one for your Ubud and temple day, and enjoy the rest on your own. Sekar Bali Activity's [licensed guides](/tours/licensed-tour-guide-bali) start at **IDR 850,000 per booking for 8 hours**.
 
 > **Key Takeaways**
 > - **Use a guide for 1–2 culture days**, not the whole trip
@@ -480,15 +480,15 @@ One or two guided days give you the context that makes the rest of the trip make
 
 | Option | Price (IDR) |
 | --- | --- |
-| English guide, 8 hours | **600,000 per booking** |
-| Japanese + driver (Ubud), 8 hours | **850,000 per booking** |
-| French + driver (Ubud), 8 hours | **850,000 per booking** |
-| Japanese outside Ubud | **700,000 + 550,000 driver** |
-| French outside Ubud | **750,000 + 550,000 driver** |
+| English guide, 8 hours | **850,000 per booking** |
+| Japanese + driver (Ubud), 8 hours | **1,100,000 per booking** |
+| French + driver (Ubud), 8 hours | **1,100,000 per booking** |
+| Japanese outside Ubud | **950,000 + 550,000 driver** |
+| French outside Ubud | **1,000,000 + 550,000 driver** |
 | Extra hour | 150,000 |
 | Full Day Ubud Tour (car + driver) | 600,000 solo → 350,000 each for 4+, guide add-on extra |
 
-Not included: entrance tickets and meals. Transport is optional — add private shuttle (Ubud area: day totals IDR 850,000; outside Ubud: guide + IDR 550,000 driver). More detail: [licensed tour guide in Bali](/blog/licensed-tour-guide-bali-2026) · [is a tour guide worth it?](/blog/is-a-tour-guide-worth-it-bali-2026) · [temples with a guide vs without](/blog/bali-temples-with-a-guide-2026).
+Not included: entrance tickets and meals. Transport is optional — add private shuttle (Ubud area: day totals IDR 1,100,000; outside Ubud: guide + IDR 550,000 driver). More detail: [licensed tour guide in Bali](/blog/licensed-tour-guide-bali-2026) · [is a tour guide worth it?](/blog/is-a-tour-guide-worth-it-bali-2026) · [temples with a guide vs without](/blog/bali-temples-with-a-guide-2026).
 
 **Ready?** [Book a local licensed guide](/tours/licensed-tour-guide-bali) for your culture day — WhatsApp, **no payment to inquire**.
 `,
@@ -498,18 +498,18 @@ Not included: entrance tickets and meals. Transport is optional — add private 
     title: 'Withlocals Bali Guide Alternative (2026): Licensed Guide Only vs Marketplace Locals',
     seoTitle: 'Withlocals Bali Alternative | Licensed Guide 2026',
     excerpt:
-      'Looking for a Withlocals Bali guide alternative? Sekar Bali Activity books government-licensed guides (KTPP): English 600,000 guide only; Japanese/French 850,000 with private driver in Ubud (outside: guide + 550,000 driver). Honest comparison of marketplace locals vs a licensed guide.',
+      'Looking for a Withlocals Bali guide alternative? Sekar Bali Activity books government-licensed guides (KTPP): English 850,000 guide only; Japanese/French 1,100,000 with private driver in Ubud (outside: guide + 550,000 driver). Honest comparison of marketplace locals vs a licensed guide.',
     publishedAt: '2026-10-16',
     author: 'Sekar Bali Activity',
     image: '/images/guide/bali-guide-thumbs-up.jpg',
     content: `
-**Looking for a Withlocals Bali guide alternative?** Withlocals is a global marketplace of local hosts in Bali — about 15 private guides on their Bali guides page, plus packaged experiences like street food walks, island day trips by car, and Ubud day trips, with first-party reviews and multi-currency checkout. Sekar Bali Activity is a **Bali operator** that books **government-licensed tour guides** (*pramuwisata*) at **published IDR prices**: English **IDR 600,000** guide only; Japanese and French **IDR 850,000** with private driver in Ubud (outside: Japanese **700,000 + 550,000** driver, or French **750,000 + 550,000** driver), for **8 hours**, not per person. Extra hour **IDR 150,000**. [Book a licensed guide](/tours/licensed-tour-guide-bali) — **no payment to inquire**.
+**Looking for a Withlocals Bali guide alternative?** Withlocals is a global marketplace of local hosts in Bali — about 15 private guides on their Bali guides page, plus packaged experiences like street food walks, island day trips by car, and Ubud day trips, with first-party reviews and multi-currency checkout. Sekar Bali Activity is a **Bali operator** that books **government-licensed tour guides** (*pramuwisata*) at **published IDR prices**: English **IDR 850,000** guide only; Japanese and French **IDR 1,100,000** with private driver in Ubud (outside: Japanese **950,000 + 550,000** driver, or French **1,000,000 + 550,000** driver), for **8 hours**, not per person. Extra hour **IDR 150,000**. [Book a licensed guide](/tours/licensed-tour-guide-bali) — **no payment to inquire**.
 
 > **Key Takeaways**
 > - **Withlocals:** marketplace hosts + ready-made experiences, reviews, app checkout in your currency
 > - **Sekar Bali Activity:** government-licensed **KTPP** guides, clear **IDR per booking**, WhatsApp confirmation
-> - **English from IDR 600,000** guide only for 8 hours — keep your villa driver, or add our shuttle
-> - **Japanese / French IDR 850,000** with private driver in Ubud (outside: guide + 550,000 driver)
+> - **English from IDR 850,000** guide only for 8 hours — keep your villa driver, or add our shuttle
+> - **Japanese / French IDR 1,100,000** with private driver in Ubud (outside: guide + 550,000 driver)
 > - Best for temples, ceremonies, Ubud palace and villages — not for browsing dozens of host profiles
 
 ---
@@ -522,8 +522,8 @@ Not included: entrance tickets and meals. Transport is optional — add private 
 | **Licensing** | Marketed as private / local guides — check each host’s credentials | **KTPP** guide ID under Bali Provincial Regulation No. 5 of 2016 |
 | **How you book** | Platform / app, multi-currency checkout | WhatsApp via [our guide page](/tours/licensed-tour-guide-bali) — no payment to inquire |
 | **Price model** | Set per experience or host (often EUR / USD on the platform) | **Published IDR per booking**, not per person |
-| **English guide, 8 hours** | Varies by host and product | **IDR 600,000** guide only |
-| **Japanese / French** | Japanese listed among guide languages; French less visible on the Bali guides filters | **IDR 850,000** with private driver in Ubud |
+| **English guide, 8 hours** | Varies by host and product | **IDR 850,000** guide only |
+| **Japanese / French** | Japanese listed among guide languages; French less visible on the Bali guides filters | **IDR 1,100,000** with private driver in Ubud |
 | **Guide without a car** | Many Bali products are day trips **by car** with a local | English yes — **guide only**; Japanese/French require a driver |
 | **Private shuttle** | Usually bundled inside a car day-trip product | Optional separate shuttle (car + driver) at published Ubud / outside rates |
 | **Reviews** | Strong first-party review counts on experience cards | We do not invent review counts on this site |
@@ -560,8 +560,8 @@ Many Bali listings — on Withlocals and elsewhere — are **car day trips with 
 
 | Need | Book |
 | --- | --- |
-| Licensed explanation at temples, you already have a driver | [Licensed guide only](/tours/licensed-tour-guide-bali) from IDR 600,000 |
-| Licensed guide + private car for your group | Guide + optional shuttle (Ubud day totals IDR 850,000; outside guide + IDR 550,000) |
+| Licensed explanation at temples, you already have a driver | [Licensed guide only](/tours/licensed-tour-guide-bali) from IDR 850,000 |
+| Licensed guide + private car for your group | Guide + optional shuttle (Ubud day totals IDR 1,100,000; outside guide + IDR 550,000) |
 | Set Ubud route + car, optional guide | [Full Day Ubud Tour](/tours/full-day-ubud-tour) |
 | Still deciding if a guide is worth it | [Is a tour guide worth it in Bali?](/blog/is-a-tour-guide-worth-it-bali-2026) · [temples with a guide vs without](/blog/bali-temples-with-a-guide-2026) |
 
@@ -579,30 +579,30 @@ Many Bali listings — on Withlocals and elsewhere — are **car day trips with 
 
 **Does Withlocals use licensed Bali guides?** Some hosts may be licensed; the marketplace markets “private” / “local” guides. With us, licensing is the product: every guide we book for this service is a **KTPP** holder — ask to see the card.
 
-**How much is a licensed guide vs a Withlocals day trip?** Our English licensed guide is **IDR 600,000 per booking for 8 hours**. Withlocals rates vary by experience and currency — compare the live product page for the date you want.
+**How much is a licensed guide vs a Withlocals day trip?** Our English licensed guide is **IDR 850,000 per booking for 8 hours**. Withlocals rates vary by experience and currency — compare the live product page for the date you want.
 
-**Can I book Japanese or French?** Yes — both include a private driver: **IDR 850,000** in Ubud for 8 hours (outside: Japanese 700K + 550K, French 750K + 550K). Language guides: [Japanese](/blog/japanese-speaking-guide-bali-2026) · [French](/blog/french-speaking-guide-bali-2026).
+**Can I book Japanese or French?** Yes — both include a private driver: **IDR 1,100,000** in Ubud for 8 hours (outside: Japanese 950K + 550K, French 1M + 550K). Language guides: [Japanese](/blog/japanese-speaking-guide-bali-2026) · [French](/blog/french-speaking-guide-bali-2026).
 
-**Ready?** [Book a licensed Bali guide](/tours/licensed-tour-guide-bali) — English, Japanese, or French, from IDR 600,000 per booking. Prefer a set route first? Start with the [Full Day Ubud Tour](/tours/full-day-ubud-tour) and add the guide.
+**Ready?** [Book a licensed Bali guide](/tours/licensed-tour-guide-bali) — English, Japanese, or French, from IDR 850,000 per booking. Prefer a set route first? Start with the [Full Day Ubud Tour](/tours/full-day-ubud-tour) and add the guide.
 `,
   },
 
   {
     slug: 'japanese-guide-bali-price-2026',
     title: 'Japanese Guide Bali Price (2026): Licensed Guide Only vs + Driver',
-    seoTitle: 'Japanese Guide Bali Price 2026 | 700K or 850K',
+    seoTitle: 'Japanese Guide Bali Price 2026 | 950K or 1.1M',
     excerpt:
-      'Japanese licensed guide price in Bali 2026: guide only IDR 700,000 for 8 hours, or + private driver IDR 850,000 in Ubud (outside 700K + 550K). Extra hour 150K. 料金表あり。',
+      'Japanese licensed guide price in Bali 2026: guide only IDR 950,000 for 8 hours, or + private driver IDR 1,100,000 in Ubud (outside 950K + 550K). Extra hour 150K. 料金表あり。',
     publishedAt: '2026-10-17',
     author: 'Sekar Bali Activity',
     image: '/images/guide/licensed-guide-bali.jpg',
     content: `
-**How much is a Japanese guide in Bali in 2026?** Sekar Bali Activity books a **government-licensed Japanese-speaking guide (KTPP)** at published IDR: **guide only IDR 700,000** for **8 hours** per booking, or the **optional + private driver** tour at **IDR 850,000** in the **Ubud area** (outside Ubud: **IDR 700,000 + IDR 550,000** driver). Each extra hour is **IDR 150,000**. Not per person. [Book a Japanese guide](/tours/licensed-tour-guide-bali) — WhatsApp, **no payment to inquire**.
+**How much is a Japanese guide in Bali in 2026?** Sekar Bali Activity books a **government-licensed Japanese-speaking guide (KTPP)** at published IDR: **guide only IDR 950,000** for **8 hours** per booking, or the **optional + private driver** tour at **IDR 1,100,000** in the **Ubud area** (outside Ubud: **IDR 950,000 + IDR 550,000** driver). Each extra hour is **IDR 150,000**. Not per person. [Book a Japanese guide](/tours/japanese-tour-guide-bali) — WhatsApp, **no payment to inquire**.
 
 > **日本語の料金まとめ**
-> - **ガイドのみ：** 8時間 **IDR 700,000**（1予約・人数に関係なし）
-> - **ガイド＋専用車（ウブド）：** **IDR 850,000**
-> - **ウブド以外＋ドライバー：** **700,000 + 550,000 = IDR 1,250,000**
+> - **ガイドのみ：** 8時間 **IDR 950,000**（1予約・人数に関係なし）
+> - **ガイド＋専用車（ウブド）：** **IDR 1,100,000**
+> - **ウブド以外＋ドライバー：** **950,000 + 550,000 = IDR 1,250,000**
 > - **延長：** 1時間 **IDR 150,000**
 > - 入場料・食事は別途
 > - 詳しい手配： [日本語ガイドのページ](/blog/japanese-speaking-guide-bali-2026)
@@ -611,18 +611,18 @@ Many Bali listings — on Withlocals and elsewhere — are **car day trips with 
 
 | Option | Price (IDR) | What you get |
 | --- | --- | --- |
-| **Guide only** | **700,000** | Licensed Japanese commentary, 8 hours — you already have a car or villa driver |
-| **Guide + private driver (Ubud)** | **850,000** | Same guide + car for the day from an Ubud-area hotel (up to 6 guests) |
-| **Guide + driver (outside Ubud)** | **700,000 + 550,000** | Canggu, Seminyak, Sanur, Jimbaran, and nearby — hotel pin sets the zone |
+| **Guide only** | **950,000** | Licensed Japanese commentary, 8 hours — you already have a car or villa driver |
+| **Guide + private driver (Ubud)** | **1,100,000** | Same guide + car for the day from an Ubud-area hotel (up to 6 guests) |
+| **Guide + driver (outside Ubud)** | **950,000 + 550,000** | Canggu, Seminyak, Sanur, Jimbaran, and nearby — hotel pin sets the zone |
 | **Extra hour** | **150,000** | Same rate whether guide-only or with-driver |
 
 One price for the **whole group**. A couple and a family of five pay the same guide fee.
 
 ## Worked examples
 
-- **Japanese couple in Ubud, already have a villa driver:** guide only → **IDR 700,000**
-- **Same couple, need a car too:** with-driver tour → **IDR 850,000** total
-- **Family of four in Canggu, need car + Japanese guide:** 700,000 + 550,000 → **IDR 1,250,000**
+- **Japanese couple in Ubud, already have a villa driver:** guide only → **IDR 950,000**
+- **Same couple, need a car too:** with-driver tour → **IDR 1,100,000** total
+- **Family of four in Canggu, need car + Japanese guide:** 950,000 + 550,000 → **IDR 1,250,000**
 - **Day runs to 10 hours:** add 2 × 150,000 → **+ IDR 300,000**
 
 Not included: temple tickets, meals, tips. Bigger groups (van) get a WhatsApp quote for the vehicle.
@@ -631,15 +631,15 @@ Not included: temple tickets, meals, tips. Bigger groups (van) get a WhatsApp qu
 
 | You already have… | Book | Total in Ubud |
 | --- | --- | --- |
-| Villa driver / rented car | [Guide only](/tours/licensed-tour-guide-bali) | **700,000** |
-| Nothing — need car + guide | Japanese + private driver option | **850,000** |
-| Prefer a fixed Ubud route | [Full Day Ubud Tour](/tours/full-day-ubud-tour) + Japanese guide add-on | Tour price + **700,000** |
+| Villa driver / rented car | [Guide only](/tours/licensed-tour-guide-bali) | **950,000** |
+| Nothing — need car + guide | Japanese + private driver option | **1,100,000** |
+| Prefer a fixed Ubud route | [Full Day Ubud Tour](/tours/full-day-ubud-tour) + Japanese guide add-on | Tour price + **950,000** |
 
 Deep dive on the with-driver option: [Japanese guide with private driver](/blog/japanese-guide-with-private-driver-bali-2026). Sample temple day: [Japanese guide Ubud day](/blog/japanese-licensed-guide-ubud-day-2026).
 
 ## Why Japanese costs more than English
 
-Fewer licensed Bali guides work in Japanese than in English. The **guide-only** rate is **IDR 700,000** (English is **IDR 600,000**). The **Ubud with-driver** total is still capped at **IDR 850,000** — same published day total as French — so the driver line adjusts by language. Full licence notes: [licensed tour guide in Bali](/blog/licensed-tour-guide-bali-2026).
+Fewer licensed Bali guides work in Japanese than in English. The **guide-only** rate is **IDR 950,000** (English is **IDR 850,000**). The **Ubud with-driver** total is still capped at **IDR 1,100,000** — same published day total as French — so the driver line adjusts by language. Full licence notes: [licensed tour guide in Bali](/blog/licensed-tour-guide-bali-2026).
 
 ## How to book at this price
 
@@ -648,26 +648,26 @@ Fewer licensed Bali guides work in Japanese than in English. The **guide-only** 
 3. Drop your hotel pin — that sets Ubud vs outside for the driver fee.
 4. Confirm on WhatsApp. Desk messages in English; your guide speaks Japanese.
 
-**Ready?** [Book at the published Japanese guide price](/tours/licensed-tour-guide-bali) — from IDR 700,000 per booking.
+**Ready?** [Book at the published Japanese guide price](/tours/japanese-tour-guide-bali) — from IDR 950,000 per booking.
 `,
   },
 
   {
     slug: 'japanese-guide-with-private-driver-bali-2026',
-    title: 'Japanese Guide with Private Driver in Bali (2026): IDR 850,000 in Ubud',
-    seoTitle: 'Japanese Guide + Driver Bali | IDR 850K Ubud',
+    title: 'Japanese Guide with Private Driver in Bali (2026): IDR 1,100,000 in Ubud',
+    seoTitle: 'Japanese Guide + Driver Bali | IDR 1.1M Ubud',
     excerpt:
-      'Book a licensed Japanese guide with private car and driver: IDR 850,000 in Ubud for 8 hours (outside: 700K guide + 550K driver). Up to 6 guests. Guide-only still available at 700K.',
+      'Book a licensed Japanese guide with private car and driver: IDR 1,100,000 in Ubud for 8 hours (outside: 700K guide + 550K driver). Up to 6 guests. Guide-only still available at 700K.',
     publishedAt: '2026-10-17',
     author: 'Sekar Bali Activity',
     image: '/images/guide/bali-guide-thumbs-up.jpg',
     content: `
-**Want a Japanese guide and a private car in one booking?** Sekar Bali Activity’s **Japanese + private driver** tour option is **IDR 850,000** for **8 hours** in the **Ubud area** — one published total for the licensed guide and the car (up to **6 guests**). Outside Ubud: **IDR 700,000** guide + **IDR 550,000** driver. Prefer guide only? That stays **IDR 700,000**. [Book Japanese + driver](/tours/licensed-tour-guide-bali) — WhatsApp, **no payment to inquire**.
+**Want a Japanese guide and a private car in one booking?** Sekar Bali Activity’s **Japanese + private driver** tour option is **IDR 1,100,000** for **8 hours** in the **Ubud area** — one published total for the licensed guide and the car (up to **6 guests**). Outside Ubud: **IDR 950,000** guide + **IDR 550,000** driver. Prefer guide only? That stays **IDR 950,000**. [Book Japanese + driver](/tours/japanese-tour-guide-bali) — WhatsApp, **no payment to inquire**.
 
 > **Key Takeaways**
-> - **Ubud with-driver total:** **IDR 850,000** (guide + car)
-> - **Outside Ubud:** **700,000 + 550,000 = IDR 1,250,000**
-> - **Guide only still available:** **IDR 700,000** if you already have transport
+> - **Ubud with-driver total:** **IDR 1,100,000** (guide + car)
+> - **Outside Ubud:** **950,000 + 550,000 = IDR 1,250,000**
+> - **Guide only still available:** **IDR 950,000** if you already have transport
 > - **Extra hour:** IDR 150,000
 > - **Van / bigger groups:** vehicle quoted on WhatsApp
 > - Full price list: [Japanese guide Bali price](/blog/japanese-guide-bali-price-2026)
@@ -688,7 +688,7 @@ The driver handles the road; the **licensed guide** walks into temples and villa
 Your **hotel pin** sets the driver zone:
 
 - **Ubud area** → day total **IDR 850,000**
-- **Outside Ubud** (Canggu, Seminyak, Sanur, Jimbaran, Nusa Dua, and similar) → guide **700,000** + driver **550,000**
+- **Outside Ubud** (Canggu, Seminyak, Sanur, Jimbaran, Nusa Dua, and similar) → guide **950,000** + driver **550,000**
 
 Same logic as the French with-driver option. Overview: [Japanese-speaking guide in Bali](/blog/japanese-speaking-guide-bali-2026).
 
@@ -713,7 +713,7 @@ Morning temples (Ubud palace, Saraswati, or a village *pura*), mid-day rice terr
 3. Add extra hours if you already know the day will run long.
 4. Confirm on WhatsApp (desk in English; guide in Japanese).
 
-**Ready?** [Book Japanese guide + private driver](/tours/licensed-tour-guide-bali) — **IDR 850,000** in Ubud.
+**Ready?** [Book Japanese guide + private driver](/tours/licensed-tour-guide-bali) — **IDR 1,100,000** in Ubud.
 `,
   },
 
@@ -722,18 +722,18 @@ Morning temples (Ubud palace, Saraswati, or a village *pura*), mid-day rice terr
     title: 'Japanese Licensed Guide Ubud Day (2026): Sample Temple & Culture Itinerary',
     seoTitle: 'Japanese Guide Ubud Day 2026 | Sample Itinerary',
     excerpt:
-      'Sample 8-hour Ubud day with a licensed Japanese guide: palace, temples, rice terraces, optional Tirta Empul. Guide only 700K, or + driver 850K in Ubud. 日本語の行程例あり。',
+      'Sample 8-hour Ubud day with a licensed Japanese guide: palace, temples, rice terraces, optional Tirta Empul. Guide only 950K, or + driver 1.1M in Ubud. 日本語の行程例あり。',
     publishedAt: '2026-10-17',
     author: 'Sekar Bali Activity',
     image: '/images/guide/licensed-guide-bali.jpg',
     content: `
-**What does a day with a Japanese licensed guide in Ubud look like?** Below is a **sample 8-hour culture day** — not a fixed package. You choose the stops; the guide explains in Japanese and keeps temple etiquette calm. Sekar Bali Activity: **guide only IDR 700,000**, or **Japanese + private driver IDR 850,000** in Ubud. [Book the Japanese guide](/tours/licensed-tour-guide-bali) — WhatsApp, **no payment to inquire**.
+**What does a day with a Japanese licensed guide in Ubud look like?** Below is a **sample 8-hour culture day** — not a fixed package. You choose the stops; the guide explains in Japanese and keeps temple etiquette calm. Sekar Bali Activity: **guide only IDR 950,000**, or **Japanese + private driver IDR 1,100,000** in Ubud. [Book the Japanese guide](/tours/japanese-tour-guide-bali) — WhatsApp, **no payment to inquire**.
 
 > **日本語の行程イメージ（例）**
 > - 午前：ウブド王宮・サラワティ寺院・市場
 > - 昼前後：棚田またはコーヒー農園
 > - 午後：ティルタエンプル（メラカット）または村の寺院
-> - **ガイドのみ 700,000** / **車付きウブド 850,000**（8時間）
+> - **ガイドのみ 950,000** / **車付きウブド 1,100,000**（8時間）
 > - 入場料は現地払い
 
 ## Sample itinerary (flexible)
@@ -748,14 +748,14 @@ Morning temples (Ubud palace, Saraswati, or a village *pura*), mid-day rice terr
 | 13:30–15:30 | Tirta Empul **or** a quieter village temple | Fountain order, offerings, what to skip — see [melukat with Japanese guide](/blog/tirta-empul-with-japanese-guide-2026) |
 | 15:30–16:00 | Return / extend | Extra hour **IDR 150,000** if you want more stops |
 
-Prefer a **set car route** instead of building your own? Use the [Full Day Ubud Tour](/tours/full-day-ubud-tour) and add the Japanese guide (**IDR 700,000**) — car already included.
+Prefer a **set car route** instead of building your own? Use the [Full Day Ubud Tour](/tours/full-day-ubud-tour) and add the Japanese guide (**IDR 950,000**) — car already included.
 
 ## Guide only or with driver for this day?
 
 | Stay | Best booking for this sample day |
 | --- | --- |
-| Ubud villa with driver | Guide only **700,000** |
-| Ubud hotel, need a car | Japanese + driver **850,000** |
+| Ubud villa with driver | Guide only **950,000** |
+| Ubud hotel, need a car | Japanese + driver **1,100,000** |
 | Canggu / Seminyak | Japanese + driver outside (**700K + 550K**) |
 
 Price detail: [Japanese guide Bali price](/blog/japanese-guide-bali-price-2026) · with-driver product: [Japanese guide + private driver](/blog/japanese-guide-with-private-driver-bali-2026).
@@ -771,7 +771,7 @@ English signs at temples are short. A licensed Japanese guide can explain **offe
 3. Booking desk on WhatsApp is in **English**; the guide on the day speaks **Japanese**.
 4. More for Japan / Korea / China visitors booking in English: [Bali tours for Japanese travelers](/blog/bali-tours-for-japanese-chinese-travelers-2026).
 
-**Ready?** [Book a Japanese licensed guide for your Ubud day](/tours/licensed-tour-guide-bali) — from IDR 700,000 per booking.
+**Ready?** [Book a Japanese licensed guide for your Ubud day](/tours/licensed-tour-guide-bali) — from IDR 950,000 per booking.
 `,
   },
 
@@ -780,24 +780,24 @@ English signs at temples are short. A licensed Japanese guide can explain **offe
     title: 'Tirta Empul with a Japanese Guide (2026): Melukat Explained in Japanese',
     seoTitle: 'Tirta Empul Japanese Guide 2026 | Melukat',
     excerpt:
-      'Visit Tirta Empul melukat with a licensed Japanese guide: fountain order, offerings, and etiquette in Japanese. Guide only from IDR 700,000, or pair with our private melukat package.',
+      'Visit Tirta Empul melukat with a licensed Japanese guide: fountain order, offerings, and etiquette in Japanese. Guide only from IDR 950,000, or pair with our private melukat package.',
     publishedAt: '2026-10-17',
     author: 'Sekar Bali Activity',
     image: '/images/guide/bali-guide-thumbs-up.jpg',
     content: `
-**Can you do Tirta Empul melukat with a Japanese-speaking guide?** Yes. Sekar Bali Activity books a **government-licensed Japanese guide** who explains the **holy-spring purification** — fountain order, which spouts to skip, offerings, and dress — in Japanese. Guide only from **IDR 700,000** for 8 hours (or **+ driver IDR 850,000** in Ubud). Prefer the **Tirta Empul spiritual melukat** (IDR 780,000 — ticket, sarong, offering, licensed guide, locker)? See [Tirta Empul Purification](/tours/tirta-empu-purification). [Book the Japanese guide](/tours/licensed-tour-guide-bali) — WhatsApp, **no payment to inquire**.
+**Can you do Tirta Empul melukat with a Japanese-speaking guide?** Yes. Sekar Bali Activity books a **government-licensed Japanese guide** who explains the **holy-spring purification** — fountain order, which spouts to skip, offerings, and dress — in Japanese. Guide only from **IDR 950,000** for 8 hours (or **+ driver IDR 1,100,000** in Ubud). Prefer the **Tirta Empul spiritual melukat** (IDR 780,000 — ticket, sarong, offering, licensed guide, locker)? See [Tirta Empul Purification](/tours/tirta-empu-purification). [Book the Japanese guide](/tours/japanese-tour-guide-bali) — WhatsApp, **no payment to inquire**.
 
 > **日本語のポイント**
 > - ティルタエンプルの**メラカット**を日本語で説明できる**政府公認ガイド**を手配
 > - どの水口を使うか・避けるか、サロンの着方、供物の意味を事前に説明
-> - **ガイドのみ IDR 700,000**（8時間）／ウブドで車付き **IDR 850,000**
+> - **ガイドのみ IDR 950,000**（8時間）／ウブドで車付き **IDR 1,100,000**
 > - 専用メラカット（送迎・朝食込み）は別パッケージ：[浄化ツアー](/tours/tirta-empu-purification)
 
 ## Two ways to book Tirta Empul in Japanese
 
 | Option | Best if | From-price |
 | --- | --- | --- |
-| **Japanese licensed guide** (this page’s product) | You want Japanese explanation for Tirta Empul **plus** other Ubud stops the same day | Guide only **700,000** / + driver **850,000** Ubud |
+| **Japanese licensed guide** (this page’s product) | You want Japanese explanation for Tirta Empul **plus** other Ubud stops the same day | Guide only **950,000** / + driver **1,100,000** Ubud |
 | **[Tirta Empul spiritual melukat](/tours/tirta-empu-purification)** | You want a focused ~2.5 hour purification with licensed guide, offering, sarong, locker (no breakfast) | **IDR 780,000** per person (ask WhatsApp if you need Japanese commentary layered on) |
 
 Many Japanese couples book the **licensed Japanese guide** for a full culture day that **includes** Tirta Empul after the palace and rice terraces — see [Japanese Ubud day itinerary](/blog/japanese-licensed-guide-ubud-day-2026).
@@ -816,8 +816,8 @@ More temple context (all languages): [Bali temples with a guide vs without](/blo
 
 | Add-on | IDR |
 | --- | --- |
-| Japanese guide only (8 hours — room for other stops) | **700,000** per booking |
-| Japanese + private driver (Ubud) | **850,000** |
+| Japanese guide only (8 hours — room for other stops) | **950,000** per booking |
+| Japanese + private driver (Ubud) | **1,100,000** |
 | Extra hour | **150,000** |
 | Temple entrance | Paid at the gate (not in guide fee) |
 

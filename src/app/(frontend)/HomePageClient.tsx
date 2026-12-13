@@ -16,8 +16,16 @@ import {
   resolveBookableTour,
 } from "@/components/BookNowButton"
 import HomeActivitySearch from "@/components/HomeActivitySearch"
+import LocaleToggle from "@/components/LocaleToggle"
 import PromoPrice from "@/components/PromoPrice"
 import { notifyActivityClick } from "@/lib/web3forms"
+import { useJapaneseLocale } from "@/hooks/useJapaneseLocale"
+import { DISCOVERY_CATEGORY_JA, getAdventureJa } from "@/data/tourJa"
+import {
+  cardUi,
+  tourDisplayShort,
+  tourDisplayTitle,
+} from "@/lib/tourLocale"
 import {
   ArrowRight,
   MapPin,
@@ -442,15 +450,18 @@ function browseStarRating(tour: Tour): string | null {
 
 /** Airbnb-style listing card for mobile horizontal rows (and matching desktop browse). */
 function AirbnbBrowseCard({ tour }: { tour: Tour }) {
+  const { isJa } = useJapaneseLocale()
+  const ui = cardUi(isJa)
+  const title = tourDisplayTitle(tour, isJa)
   const favorite = guestFavoriteLabel(tour)
   const { price, was } = browsePriceLabel(tour)
   const rating = browseStarRating(tour)
 
   return (
-    <article className="group h-full">
+    <article className="group h-full" lang={isJa ? "ja" : undefined}>
       <Link
         href={`/tours/${tour.slug}`}
-        onClick={() => notifyActivityClick(tour.title, "experience-card")}
+        onClick={() => notifyActivityClick(title, "experience-card")}
         className="block focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-gold"
       >
         <div className="relative mb-2 aspect-[5/4] overflow-hidden rounded-[14px] bg-brand-green/5">
@@ -469,7 +480,7 @@ function AirbnbBrowseCard({ tour }: { tour: Tour }) {
         </div>
         <div className="flex items-start justify-between gap-2">
           <h3 className="min-w-0 flex-1 truncate text-[15px] font-semibold leading-snug text-brand-green">
-            {tour.title}
+            {title}
           </h3>
           {rating ? (
             <span className="inline-flex shrink-0 items-center gap-0.5 pt-0.5 text-[13px] font-medium text-brand-green">
@@ -479,8 +490,9 @@ function AirbnbBrowseCard({ tour }: { tour: Tour }) {
           ) : null}
         </div>
         <p className="mt-0.5 truncate text-[13px] leading-snug text-brand-green-light">
-          {tour.area || getTourCategoryLabel(tour.category)}
-          {tour.duration ? ` · ${tour.duration}` : ""}
+          {isJa
+            ? tourDisplayShort(tour, true)
+            : `${tour.area || getTourCategoryLabel(tour.category)}${tour.duration ? ` · ${tour.duration}` : ""}`}
         </p>
         <p className="mt-1 text-[13px] leading-snug text-brand-green">
           {was ? (
@@ -489,7 +501,7 @@ function AirbnbBrowseCard({ tour }: { tour: Tour }) {
             </>
           ) : null}
           <span className="font-semibold underline decoration-brand-green/80 underline-offset-2">{price}</span>
-          <span className="text-brand-green-light"> / guest</span>
+          <span className="text-brand-green-light">{ui.perGuest}</span>
         </p>
       </Link>
     </article>
@@ -566,6 +578,8 @@ function ExpandableDescription({
 }
 
 export default function Home() {
+  const { isJa } = useJapaneseLocale()
+  const ui = cardUi(isJa)
   const [visibleSections, setVisibleSections] = useState<Set<string>>(new Set())
   const [bookingTour, setBookingTour] = useState<TourConfig | null>(null)
   const [bookingTourOptions, setBookingTourOptions] = useState<TourConfig[] | undefined>()
@@ -693,6 +707,9 @@ export default function Home() {
       {/* ═══ CATEGORY DISCOVERY ═══ */}
       <section id="experiences" data-animate className="bg-white px-4 pb-5 pt-1 text-brand-green sm:px-6 md:pb-6 md:pt-2 lg:px-8">
         <div className="mx-auto max-w-7xl">
+          <div className="mb-3 flex justify-end">
+            <LocaleToggle compact />
+          </div>
           <div className={`mb-3 flex items-start justify-between gap-3 ${isVisible("experiences") ? "animate-fade-in-up" : ""}`}>
             <div>
               <p className="mb-1.5 text-sm font-semibold uppercase tracking-[0.15em] text-accent-amber">
@@ -707,9 +724,12 @@ export default function Home() {
           {/* Mobile: Airbnb-style mood chips; desktop: mood tiles */}
           <div className="-mx-4 flex gap-3 overflow-x-auto pb-1 snap-x snap-proximity scroll-pl-6 scroll-pr-5 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-x-3 sm:gap-y-5 sm:overflow-visible sm:px-0 sm:pb-0 sm:snap-none lg:grid-cols-3 xl:grid-cols-5">
             <div className="w-6 shrink-0 sm:hidden" aria-hidden="true" />
-            {DISCOVERY_CATEGORIES.map((cat, i) => (
+            {DISCOVERY_CATEGORIES.map((cat, i) => {
+              const jaCat = isJa ? DISCOVERY_CATEGORY_JA[cat.id] : undefined
+              return (
               <article
                 key={cat.id}
+                lang={isJa ? "ja" : undefined}
                 className={`group flex w-[72%] max-w-[260px] shrink-0 snap-start flex-col rounded-2xl border border-black/10 bg-white px-3.5 py-3.5 transition-colors hover:border-accent-gold sm:h-full sm:w-auto sm:max-w-none sm:shrink sm:rounded-xl sm:px-4 sm:py-4 ${isVisible("experiences") ? "animate-fade-in-up" : ""}`}
                 style={{ animationDelay: `${i * 0.06}s` }}
               >
@@ -717,10 +737,10 @@ export default function Home() {
                   href={cat.href}
                   className="mb-1.5 font-display text-base font-bold uppercase text-brand-green transition-colors group-hover:text-accent-amber sm:text-xl"
                 >
-                  {cat.label}
+                  {jaCat?.label ?? cat.label}
                 </Link>
                 <ExpandableDescription
-                  text={cat.blurb}
+                  text={jaCat?.blurb ?? cat.blurb}
                   className="mb-2 flex-1 sm:mb-3"
                   clampClassName="line-clamp-3"
                   textClassName="text-xs leading-snug text-brand-green-light sm:text-sm"
@@ -729,11 +749,11 @@ export default function Home() {
                   href={cat.href}
                   className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-wider text-accent-amber sm:text-xs"
                 >
-                  Explore{" "}
+                  {isJa ? "見る" : "Explore"}{" "}
                   <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
                 </Link>
               </article>
-            ))}
+            )})}
             <div className="w-5 shrink-0 sm:hidden" aria-hidden="true" />
           </div>
         </div>
@@ -894,9 +914,17 @@ export default function Home() {
               const isCycling = adv.id === "cycling"
               const price = isCycling ? CYCLING_PROMO_IDR : getPromoListPrice(adv.id)
               const original = isCycling ? CYCLING_LIST_IDR : getListPrice(adv.id)
+              const jaAdv = isJa ? getAdventureJa(adv.id) : undefined
+              const advName = jaAdv?.name ?? adv.name
+              const advTagline = jaAdv?.tagline ?? adv.tagline
+              const advPax = jaAdv?.paxLabel ?? adv.paxLabel
+              const advDesc = jaAdv?.description ?? adv.description
+              const advHighlights = jaAdv?.highlights ?? adv.highlights
+              const advDuration = jaAdv?.duration ?? adv.duration
               return (
                 <article
                   key={adv.id}
+                  lang={isJa ? "ja" : undefined}
                   className={`adventure-card group relative flex h-auto min-h-full w-[72%] max-w-[260px] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-brand-green/8 bg-white sm:w-auto sm:max-w-none sm:shrink sm:rounded-none ${isVisible("adventures") ? "animate-fade-in-up" : ""}`}
                   style={{ animationDelay: `${i * 0.08}s` }}
                 >
@@ -916,16 +944,16 @@ export default function Home() {
                     </div>
                     {adv.id === "jeep-sunrise" || adv.id === "kintamani-day" ? (
                       <div className="absolute top-3 left-3 rounded-full bg-white px-2.5 py-1 text-[11px] font-semibold leading-none text-brand-green shadow-sm sm:rounded-none sm:bg-accent-gold sm:px-2.5 sm:py-1 sm:text-[10px] sm:font-bold sm:uppercase sm:tracking-wider sm:text-white sm:shadow-none">
-                        Private
+                        {ui.private}
                       </div>
                     ) : isCycling ? (
                       <div className="absolute top-3 left-3 rounded-full bg-white px-2.5 py-1 text-[11px] font-semibold leading-none text-brand-green shadow-sm sm:rounded-none sm:bg-brand-green sm:px-2.5 sm:py-1 sm:text-[10px] sm:font-bold sm:uppercase sm:tracking-wider sm:text-sand sm:shadow-none">
-                        Promo
+                        {ui.promo}
                       </div>
                     ) : null}
                     <div className="absolute bottom-3 left-3 flex items-center gap-1.5 text-sm font-medium text-sand">
                       <Clock3 className="h-3.5 w-3.5" />
-                      <span>{adv.duration}</span>
+                      <span>{advDuration}</span>
                     </div>
                     <div className="absolute bottom-3 right-3 flex h-9 w-9 items-center justify-center rounded-full bg-accent-gold text-white shadow-lg sm:h-10 sm:w-10">
                       <IconComponent className="h-4 w-4" />
@@ -933,14 +961,14 @@ export default function Home() {
                   </div>
                   <div className="flex flex-1 flex-col p-3 sm:p-5">
                     <h3 className="mb-0.5 line-clamp-2 font-display text-base font-bold uppercase leading-snug text-brand-green sm:text-xl">
-                      {adv.name}
+                      {advName}
                     </h3>
                     <span className="line-clamp-1 text-xs font-medium text-brand-green-light sm:text-sm">
-                      {adv.tagline} · {adv.paxLabel}
+                      {advTagline} · {advPax}
                     </span>
-                    <ExpandableDescription text={adv.description} />
+                    <ExpandableDescription text={advDesc} />
                     <div className="mb-2 flex min-h-[2.5rem] flex-wrap content-start gap-x-2 gap-y-1 sm:mb-3 sm:min-h-[2.75rem] sm:gap-x-3 sm:gap-y-1.5">
-                      {adv.highlights.map((h) => (
+                      {advHighlights.map((h) => (
                         <span key={h} className="inline-flex items-center gap-1 text-[11px] font-semibold text-brand-green">
                           <Check className="h-3 w-3 text-accent-gold" />
                           {h}
@@ -950,10 +978,10 @@ export default function Home() {
                     <div className="mt-auto flex flex-row gap-2 sm:flex-col">
                       <Link
                         href={`/tours/${adv.tourSlug}`}
-                        onClick={() => notifyActivityClick(adv.name, "view-details")}
+                        onClick={() => notifyActivityClick(advName, "view-details")}
                         className="flex h-9 flex-1 items-center justify-center gap-1 border-2 border-brand-green/15 px-2 text-[10px] font-bold uppercase tracking-wider text-brand-green transition-colors hover:border-brand-green/30 hover:bg-sand sm:h-10 sm:w-full sm:gap-2 sm:text-xs"
                       >
-                        View Details
+                        {ui.viewDetails}
                       </Link>
                       <button
                         type="button"
@@ -961,8 +989,12 @@ export default function Home() {
                         className="flex h-9 flex-1 items-center justify-center gap-1 bg-brand-green px-2 text-[10px] font-bold uppercase tracking-wider text-sand transition-colors hover:bg-ink-soft sm:h-10 sm:w-full sm:gap-2 sm:text-xs"
                       >
                         {adv.id === "jeep-sunrise" || adv.id === "kintamani-day"
-                          ? "Book private"
-                          : "Book now"}{" "}
+                          ? isJa
+                            ? "貸切予約"
+                            : "Book private"
+                          : isJa
+                            ? "今すぐ予約"
+                            : "Book now"}{" "}
                         <ArrowRight className="h-3.5 w-3.5" />
                       </button>
                     </div>

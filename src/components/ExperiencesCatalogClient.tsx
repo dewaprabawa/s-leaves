@@ -15,10 +15,10 @@ import {
 import {
   TOURS,
   TOUR_CATEGORY_LABELS,
-  getTourCategoryLabel,
   type Tour,
   type TourCategoryId,
 } from "@/data/tours"
+import { getTourJa } from "@/data/tourJa"
 import { COOKING_GEO_ENTITY } from "@/data/cookingGeo"
 import WhatsAppContactLink from "@/components/WhatsAppContactLink"
 import { buildWhatsAppConsultationUrl, formatIdr } from "@/lib/whatsapp"
@@ -28,7 +28,15 @@ import { SITE_URL } from "@/lib/seo"
 import AskAboutActivityButton from "@/components/AskAboutActivityButton"
 import TravelerRecommendBadge from "@/components/TravelerRecommendBadge"
 import InsuranceBadge, { isInsuredTour } from "@/components/InsuranceBadge"
+import LocaleToggle from "@/components/LocaleToggle"
 import { useConsultationInterests } from "@/hooks/useConsultationInterests"
+import { useJapaneseLocale } from "@/hooks/useJapaneseLocale"
+import {
+  cardUi,
+  tourCategoryLabel,
+  tourDisplayDuration,
+  tourDisplayTitle,
+} from "@/lib/tourLocale"
 
 /** Preferred display order — only categories with at least one tour are shown */
 const CATEGORY_ORDER: TourCategoryId[] = ["food", "village", "adventure", "day-tour", "culture"]
@@ -36,19 +44,25 @@ const CATEGORY_ORDER: TourCategoryId[] = ["food", "village", "adventure", "day-t
 function matchesQuery(tour: Tour, query: string) {
   const q = query.trim().toLowerCase()
   if (!q) return true
+  const ja = getTourJa(tour.slug)
   const haystack = [
     tour.title,
     tour.shortDescription,
     tour.area ?? "",
-    getTourCategoryLabel(tour.category),
+    TOUR_CATEGORY_LABELS[tour.category],
+    ja?.title ?? "",
+    ja?.short ?? "",
   ]
     .join(" ")
     .toLowerCase()
   return q.split(/\s+/).filter(Boolean).every((term) => haystack.includes(term))
 }
 
-function ExperienceGridCard({ tour }: { tour: Tour }) {
+function ExperienceGridCard({ tour, isJa }: { tour: Tour; isJa: boolean }) {
   const isCookingClass = tour.slug === "balinese-cooking-class"
+  const ui = cardUi(isJa)
+  const title = tourDisplayTitle(tour, isJa)
+  const ja = getTourJa(tour.slug)
 
   return (
     <div className="group relative flex flex-col overflow-hidden rounded-2xl border border-brand-green/10 bg-white shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg">
@@ -67,34 +81,34 @@ function ExperienceGridCard({ tour }: { tour: Tour }) {
           />
         ) : tour.slug === "ubud-ricefield-cycling-tour" ? (
           <span className="absolute left-2.5 top-2.5 z-10 bg-brand-green px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-sand">
-            Promo
+            {ui.promo}
           </span>
         ) : tour.slug === "batur-sunrise-jeep-tour" ? (
           <span className="absolute left-2.5 top-2.5 z-10 bg-accent-gold px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white">
-            Private
+            {ui.private}
           </span>
         ) : tour.slug === "ubud-kecak-dance" ? (
           <span className="absolute left-2.5 top-2.5 z-10 bg-accent-gold px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white">
-            Most picked
+            {ui.mostPicked}
           </span>
         ) : null}
         {isInsuredTour(tour.slug) ? <InsuranceBadge slug={tour.slug} variant="card" /> : null}
       </Link>
 
       <a
-        href={buildWhatsAppConsultationUrl(tour.title, `${SITE_URL}/tours/${tour.slug}`)}
+        href={buildWhatsAppConsultationUrl(title, `${SITE_URL}/tours/${tour.slug}`)}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label={`WhatsApp consultation about ${tour.title}`}
+        aria-label={`WhatsApp consultation about ${title}`}
         className="absolute right-2.5 top-2.5 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-white text-[#25D366] shadow-md transition-transform hover:scale-110"
       >
         <MessageCircle className="h-4.5 w-4.5" fill="currentColor" strokeWidth={0} />
       </a>
 
-      <Link href={`/tours/${tour.slug}`} className="flex flex-1 flex-col gap-1.5 p-3.5">
+      <Link href={`/tours/${tour.slug}`} className="flex flex-1 flex-col gap-1.5 p-3.5" lang={isJa ? "ja" : undefined}>
         <div className="flex items-center justify-between gap-2">
           <span className="text-[10px] font-bold uppercase tracking-wider text-accent-gold-dark">
-            {getTourCategoryLabel(tour.category)}
+            {tourCategoryLabel(tour.category, isJa)}
           </span>
           {isCookingClass ? (
             <span className="inline-flex items-center gap-1 text-[11px] font-bold text-brand-green">
@@ -107,7 +121,10 @@ function ExperienceGridCard({ tour }: { tour: Tour }) {
           ) : null}
         </div>
 
-        <h3 className="line-clamp-2 font-bold leading-snug text-brand-green">{tour.title}</h3>
+        <h3 className="line-clamp-2 font-bold leading-snug text-brand-green">{title}</h3>
+        {isJa && ja?.short ? (
+          <p className="line-clamp-1 text-xs text-brand-green-light">{ja.short}</p>
+        ) : null}
 
         {tour.area ? (
           <span className="inline-flex items-center gap-1 text-xs text-brand-green-light">
@@ -118,12 +135,12 @@ function ExperienceGridCard({ tour }: { tour: Tour }) {
 
         <span className="inline-flex items-center gap-1 text-xs text-brand-green-light">
           <Clock3 className="h-3.5 w-3.5 shrink-0" />
-          {tour.duration}
+          {tourDisplayDuration(tour, isJa)}
         </span>
 
         <div className="mt-auto pt-2 border-t border-brand-green/8">
           <span className="block text-[10px] font-bold uppercase tracking-wider text-brand-green-light">
-            From
+            {ui.from}
           </span>
           {tour.slug === "ubud-ricefield-cycling-tour" ? (
             <PromoPrice
@@ -140,7 +157,7 @@ function ExperienceGridCard({ tour }: { tour: Tour }) {
         </div>
       </Link>
       <div className="px-3.5 pb-3.5">
-        <AskAboutActivityButton slug={tour.slug} title={tour.title} variant="chip" className="w-full justify-center" />
+        <AskAboutActivityButton slug={tour.slug} title={title} variant="chip" className="w-full justify-center" />
       </div>
     </div>
   )
@@ -148,6 +165,8 @@ function ExperienceGridCard({ tour }: { tour: Tour }) {
 
 export default function ExperiencesCatalogClient() {
   const searchParams = useSearchParams()
+  const { isJa } = useJapaneseLocale()
+  const ui = cardUi(isJa)
   const [query, setQuery] = useState(
     () => searchParams.get("q") || searchParams.get("search") || "",
   )
@@ -200,17 +219,24 @@ export default function ExperiencesCatalogClient() {
       </div>
       ) : null}
 
-      {/* Search */}
-      <div className="relative">
-        <Search className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-brand-green-light" />
-        <input
-          type="search"
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-          placeholder="Search cooking class, ATV, cycling, jeep tour…"
-          autoComplete="off"
-          className="h-12 w-full rounded-full border border-brand-green/15 bg-white pl-11 pr-4 text-sm text-brand-green placeholder:text-brand-green-light/70 shadow-sm outline-none transition-colors focus:border-accent-gold"
-        />
+      {/* Search + language */}
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
+        <div className="relative flex-1">
+          <Search className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-brand-green-light" />
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder={
+              isJa
+                ? "料理教室、ATV、サイクリング、ジープ…"
+                : "Search cooking class, ATV, cycling, jeep tour…"
+            }
+            autoComplete="off"
+            className="h-12 w-full rounded-full border border-brand-green/15 bg-white pl-11 pr-4 text-sm text-brand-green placeholder:text-brand-green-light/70 shadow-sm outline-none transition-colors focus:border-accent-gold"
+          />
+        </div>
+        <LocaleToggle className="self-end sm:self-auto" />
       </div>
 
       {/* Category chips */}
@@ -224,7 +250,7 @@ export default function ExperiencesCatalogClient() {
               : "bg-white text-brand-green-light border border-brand-green/15 hover:border-accent-gold/40"
           }`}
         >
-          All
+          {isJa ? "すべて" : "All"}
         </button>
         {categories.map((id) => (
           <button
@@ -237,7 +263,7 @@ export default function ExperiencesCatalogClient() {
                 : "bg-white text-brand-green-light border border-brand-green/15 hover:border-accent-gold/40"
             }`}
           >
-            {TOUR_CATEGORY_LABELS[id]}
+            {tourCategoryLabel(id, isJa)}
           </button>
         ))}
       </div>
@@ -246,10 +272,16 @@ export default function ExperiencesCatalogClient() {
       <div className="flex items-center justify-between gap-3">
         <p className="text-sm font-semibold text-brand-green-light">
           <span className="text-brand-green">{filteredTours.length}</span>{" "}
-          {filteredTours.length === 1 ? "experience" : "experiences"}
+          {isJa
+            ? "件の体験"
+            : filteredTours.length === 1
+              ? "experience"
+              : "experiences"}
           {items.length > 0 ? (
             <span className="ml-2 text-brand-green">
-              · {items.length} on your consultation list
+              {isJa
+                ? `· 相談リスト ${items.length} 件`
+                : `· ${items.length} on your consultation list`}
             </span>
           ) : null}
         </p>
@@ -262,7 +294,7 @@ export default function ExperiencesCatalogClient() {
             }}
             className="text-xs font-bold uppercase tracking-wide text-accent-gold-dark hover:underline"
           >
-            Clear filters
+            {isJa ? "クリア" : "Clear filters"}
           </button>
         ) : null}
       </div>
@@ -270,21 +302,26 @@ export default function ExperiencesCatalogClient() {
       {/* Grid */}
       {filteredTours.length === 0 ? (
         <div className="rounded-2xl border border-brand-green/10 bg-white py-16 text-center shadow-sm">
-          <p className="font-bold text-brand-green">No experiences match your search</p>
+          <p className="font-bold text-brand-green">
+            {isJa ? "一致する体験がありません" : "No experiences match your search"}
+          </p>
           <p className="mt-2 text-sm text-brand-green-light">
-            Try a different keyword, or message us directly on WhatsApp.
+            {isJa
+              ? "別のキーワードを試すか、WhatsAppで直接ご相談ください。"
+              : "Try a different keyword, or message us directly on WhatsApp."}
           </p>
           <WhatsAppContactLink
             pageUrl="/experiences"
             className="mt-6 inline-flex items-center gap-2 rounded-full bg-brand-green px-6 py-3 text-xs font-bold uppercase tracking-wider text-sand"
           >
-            <MessageCircle className="h-4 w-4" /> Chat on WhatsApp
+            <MessageCircle className="h-4 w-4" />{" "}
+            {isJa ? "WhatsAppで相談" : "Chat on WhatsApp"}
           </WhatsAppContactLink>
         </div>
       ) : (
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 sm:gap-4">
           {filteredTours.map((tour) => (
-            <ExperienceGridCard key={tour.id} tour={tour} />
+            <ExperienceGridCard key={tour.id} tour={tour} isJa={isJa} />
           ))}
         </div>
       )}

@@ -5,7 +5,13 @@ import { createPortal } from "react-dom"
 import Image from "next/image"
 import { useRouter } from "next/navigation"
 import { Search, ArrowRight, X } from "lucide-react"
-import { searchTours, getTourCategoryLabel, type Tour } from "@/data/tours"
+import { searchTours, type Tour } from "@/data/tours"
+import { useJapaneseLocale } from "@/hooks/useJapaneseLocale"
+import {
+  cardUi,
+  tourCategoryLabel,
+  tourDisplayTitle,
+} from "@/lib/tourLocale"
 
 type Props = {
   className?: string
@@ -40,6 +46,7 @@ function SearchResultsList({
   onBrowse,
   onQuickChip,
   onHover,
+  isJa,
 }: {
   query: string
   results: Tour[]
@@ -48,12 +55,14 @@ function SearchResultsList({
   onBrowse: () => void
   onQuickChip?: (chipQuery: string) => void
   onHover?: (index: number) => void
+  isJa: boolean
 }) {
+  const ui = cardUi(isJa)
   if (query.trim().length < 2) {
     return (
       <div className="p-4">
         <p className="mb-3 text-[11px] font-bold uppercase tracking-wider text-brand-green-light">
-          Popular searches
+          {isJa ? "人気の検索" : "Popular searches"}
         </p>
         <div className="flex flex-wrap gap-2">
           {QUICK_SEARCHES.map((chip) => (
@@ -72,7 +81,7 @@ function SearchResultsList({
           onClick={onBrowse}
           className="mt-4 inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-accent-gold-dark"
         >
-          Browse all experiences
+          {isJa ? "すべての体験を見る" : "Browse all experiences"}
           <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
         </button>
       </div>
@@ -82,13 +91,17 @@ function SearchResultsList({
   if (results.length === 0) {
     return (
       <div className="px-4 py-5">
-        <p className="text-sm text-brand-green-light">No exact match for “{query.trim()}”.</p>
+        <p className="text-sm text-brand-green-light">
+          {isJa
+            ? `「${query.trim()}」に一致する結果がありません。`
+            : `No exact match for “${query.trim()}”.`}
+        </p>
         <button
           type="button"
           onClick={onBrowse}
           className="mt-3 inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-accent-gold-dark"
         >
-          Browse all experiences
+          {isJa ? "すべての体験を見る" : "Browse all experiences"}
           <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
         </button>
       </div>
@@ -97,7 +110,7 @@ function SearchResultsList({
 
   return (
     <>
-      <ul className="py-1">
+      <ul className="py-1" lang={isJa ? "ja" : undefined}>
         {results.map((tour, index) => (
           <li key={tour.id}>
             <button
@@ -119,11 +132,11 @@ function SearchResultsList({
               </span>
               <span className="min-w-0 flex-1">
                 <span className="block truncate text-[15px] font-semibold text-brand-green">
-                  {tour.title}
+                  {tourDisplayTitle(tour, isJa)}
                 </span>
                 <span className="mt-0.5 block truncate text-xs text-brand-green-light">
-                  {getTourCategoryLabel(tour.category)}
-                  {tour.area ? ` · ${tour.area}` : ""} · from IDR{" "}
+                  {tourCategoryLabel(tour.category, isJa)}
+                  {tour.area ? ` · ${tour.area}` : ""} · {ui.from} IDR{" "}
                   {tour.basePrice.toLocaleString("id-ID")}
                 </span>
               </span>
@@ -138,7 +151,7 @@ function SearchResultsList({
           onClick={onBrowse}
           className="inline-flex min-h-11 w-full items-center justify-center gap-1.5 text-sm font-semibold text-accent-gold-dark"
         >
-          See all matches
+          {isJa ? "すべての一致を見る" : "See all matches"}
           <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
         </button>
       </div>
@@ -148,6 +161,7 @@ function SearchResultsList({
 
 export default function HomeActivitySearch({ className = "" }: Props) {
   const router = useRouter()
+  const { isJa } = useJapaneseLocale()
   const isMobile = useIsMobileSearch()
   const [query, setQuery] = useState("")
   const [results, setResults] = useState<Tour[]>([])
@@ -254,6 +268,7 @@ export default function HomeActivitySearch({ className = "" }: Props) {
             inputRef.current?.focus()
           }}
           onHover={setActiveIndex}
+          isJa={isJa}
         />
       </div>
     ) : null
@@ -338,6 +353,7 @@ export default function HomeActivitySearch({ className = "" }: Props) {
                   activeIndex={activeIndex}
                   onSelect={goTo}
                   onBrowse={() => browseAll()}
+                  isJa={isJa}
                 />
               )}
             </div>

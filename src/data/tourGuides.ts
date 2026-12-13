@@ -65,6 +65,28 @@ export const TOUR_RELATED_GUIDES: Record<string, TourRelatedGuide[]> = {
       blurb: 'How tandem riding works and who should share a bike.',
     },
   ],
+  'japanese-tour-guide-bali': [
+    {
+      title: '日本語ガイド料金',
+      href: '/blog/japanese-guide-bali-price-2026',
+      blurb: '2026年料金表：ガイドのみ95万 · ウブド車付き110万。',
+    },
+    {
+      title: 'ガイド＋専用車',
+      href: '/blog/japanese-guide-with-private-driver-bali-2026',
+      blurb: 'ウブド合計 IDR 1,100,000 — 車と公認日本語ガイド。',
+    },
+    {
+      title: 'ウブド1日の行程例',
+      href: '/blog/japanese-licensed-guide-ubud-day-2026',
+      blurb: '王宮・棚田・ティルタ・エンプルのサンプル行程。',
+    },
+    {
+      title: '全言語の公認ガイド',
+      href: '/tours/licensed-tour-guide-bali',
+      blurb: '英語・日本語・フランス語の料金比較。',
+    },
+  ],
   'licensed-tour-guide-bali': [
     {
       title: 'Licensed tour guide in Bali 2026',
@@ -72,19 +94,24 @@ export const TOUR_RELATED_GUIDES: Record<string, TourRelatedGuide[]> = {
       blurb: 'Prices per booking, what the KTPP licence means, and guide-only vs driver-guide.',
     },
     {
+      title: '日本語ガイド専用ページ',
+      href: '/tours/japanese-tour-guide-bali',
+      blurb: 'ガイドのみ 950K · ウブド車付き 1.1M · カスタムツアー可。',
+    },
+    {
       title: 'Japanese-speaking guide',
       href: '/blog/japanese-speaking-guide-bali-2026',
-      blurb: 'Guide only 700K · optional + driver 850K in Ubud — Japanese summary.',
+      blurb: 'Guide only 950K · optional + driver 1.1M in Ubud — Japanese summary.',
     },
     {
       title: 'Japanese guide Bali price',
       href: '/blog/japanese-guide-bali-price-2026',
-      blurb: '2026 rate card: 700K guide only, 850K with driver in Ubud.',
+      blurb: '2026 rate card: 950K guide only, 1.1M with driver in Ubud.',
     },
     {
       title: 'Japanese guide + private driver',
       href: '/blog/japanese-guide-with-private-driver-bali-2026',
-      blurb: 'IDR 850,000 Ubud day total — car and licensed Japanese guide.',
+      blurb: 'IDR 1,100,000 Ubud day total — car and licensed Japanese guide.',
     },
     {
       title: 'Japanese guide Ubud day',

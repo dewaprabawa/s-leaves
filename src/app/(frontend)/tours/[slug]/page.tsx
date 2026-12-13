@@ -63,6 +63,7 @@ import {
   GUIDE_UBUD_WITH_DRIVER_IDR,
   GUIDE_WITH_DRIVER_LANGUAGES,
   guideWithDriverTotalIdr,
+  JAPANESE_GUIDE_SLUG,
   LICENSED_GUIDE_PRICES_IDR,
   LICENSED_GUIDE_SLUG,
 } from "@/data/licensedGuide"
@@ -219,7 +220,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       images: [ogImage],
       type: "website",
       siteName: SITE_NAME,
-      locale: "en_US",
+      locale: tour.slug === JAPANESE_GUIDE_SLUG ? "ja_JP" : "en_US",
     },
     twitter: {
       card: "summary_large_image",
@@ -861,8 +862,16 @@ function buildTourSchema(tour: Tour) {
     }
   }
 
-  if (tour.slug === LICENSED_GUIDE_SLUG) {
-    const guideOnlyOffers = GUIDE_LANGUAGES.map((lang) => ({
+  if (tour.slug === LICENSED_GUIDE_SLUG || tour.slug === JAPANESE_GUIDE_SLUG) {
+    const languages =
+      tour.slug === JAPANESE_GUIDE_SLUG
+        ? GUIDE_LANGUAGES.filter((lang) => lang.key === "japanese")
+        : GUIDE_LANGUAGES
+    const withDriverKeys =
+      tour.slug === JAPANESE_GUIDE_SLUG
+        ? (["japanese"] as const)
+        : GUIDE_WITH_DRIVER_LANGUAGES
+    const guideOnlyOffers = languages.map((lang) => ({
       "@type": "Offer" as const,
       name: `${lang.name}-speaking licensed guide — ${GUIDE_ONLY_HOURS} hours (guide only)`,
       priceSpecification: {
@@ -874,7 +883,7 @@ function buildTourSchema(tour: Tour) {
       availability: "https://schema.org/InStock",
       url: `${SITE_URL}/tours/${tour.slug}`,
     }))
-    const withDriverOffers = GUIDE_WITH_DRIVER_LANGUAGES.map((key) => {
+    const withDriverOffers = withDriverKeys.map((key) => {
       const lang = GUIDE_LANGUAGES.find((l) => l.key === key)!
       return {
         "@type": "Offer" as const,
@@ -1518,12 +1527,19 @@ export default async function TourPage({ params }: Props) {
                       {formatIdr(ATV_RAFTING_PREMIUM_PACKAGES[0].priceIdr)} · HiAce from{" "}
                       {formatIdr(ATV_RAFTING_HIACE_PACKAGES[0].priceIdr)} · per package
                     </span>
+                  ) : tour.slug === JAPANESE_GUIDE_SLUG ? (
+                    <span className="text-sm font-bold text-brand-green">
+                      ガイドのみ {formatIdr(LICENSED_GUIDE_PRICES_IDR.japanese)} · ウブド車付き{" "}
+                      {formatIdr(GUIDE_UBUD_WITH_DRIVER_IDR)} · 以外ガイド＋
+                      {formatIdr(GUIDE_OUTSIDE_DRIVER_IDR)} · {GUIDE_ONLY_HOURS}時間 · 延長{" "}
+                      {formatIdr(GUIDE_EXTRA_HOUR_IDR)}／時 · カスタムツアー可
+                    </span>
                   ) : tour.slug === LICENSED_GUIDE_SLUG ? (
                     <span className="text-sm font-bold text-brand-green">
                       Guide only from {formatIdr(LICENSED_GUIDE_PRICES_IDR.english)} · Japanese/French
                       + driver {formatIdr(GUIDE_UBUD_WITH_DRIVER_IDR)} (Ubud) · outside guide +{" "}
                       {formatIdr(GUIDE_OUTSIDE_DRIVER_IDR)} · {GUIDE_ONLY_HOURS} hrs · +
-                      {formatIdr(GUIDE_EXTRA_HOUR_IDR)} / extra hour
+                      {formatIdr(GUIDE_EXTRA_HOUR_IDR)} / extra hour · custom tours welcome
                     </span>
                   ) : groupTiers ? (
                     <span className="text-sm font-bold text-brand-green">
@@ -1619,7 +1635,10 @@ export default async function TourPage({ params }: Props) {
                           ? "About Griya Beji Waterfall near Ubud"
                         : "About This Experience"}
               </h2>
-              <article className="prose prose-lg prose-slate max-w-none prose-headings:font-display prose-headings:text-brand-green prose-headings:uppercase prose-a:text-brand-green">
+              <article
+                lang={tour.slug === JAPANESE_GUIDE_SLUG ? "ja" : undefined}
+                className="prose prose-lg prose-slate max-w-none prose-headings:font-display prose-headings:text-brand-green prose-headings:uppercase prose-a:text-brand-green"
+              >
                 <ReactMarkdown remarkPlugins={[remarkGfm]}>
                   {tour.fullDescription}
                 </ReactMarkdown>

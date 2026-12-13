@@ -30,6 +30,8 @@ const MONEY_TOUR_SLUGS = new Set([
   'canyoning',
   'utv-buggy-bali-adventure',
   'bali-motorbike-traveling-trip',
+  'licensed-tour-guide-bali',
+  'japanese-tour-guide-bali',
 ])
 
 const HIGH_BLOG_SLUGS = new Set([

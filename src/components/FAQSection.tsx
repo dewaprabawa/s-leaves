@@ -69,7 +69,7 @@ const faqs = [
   },
   {
     question: "How much is the Luwak Coffee Plantation Experience?",
-    answer: "IDR 850,000 for one guest, 700,000 each for two, 650,000 each for three, and 550,000 each for four or more at Umah Kuno. A licensed guide is optional: English 600,000, Japanese 700,000, French 750,000 per booking. Includes the guided plantation walk, roasting demonstration, and tasting flight of 10 teas and coffees including ethical Kopi Luwak. Transport to Tampaksiring is not included."
+    answer: "IDR 850,000 for one guest, 700,000 each for two, 650,000 each for three, and 550,000 each for four or more at Umah Kuno. A licensed guide is optional: English 850,000, Japanese 950,000, French 1,000,000 per booking. Includes the guided plantation walk, roasting demonstration, and tasting flight of 10 teas and coffees including ethical Kopi Luwak. Transport to Tampaksiring is not included."
   },
   {
     question: "How much is the Tirta Empul spiritual melukat?",
@@ -89,7 +89,7 @@ const faqs = [
   },
   {
     question: "How much is a private full day or half day Ubud tour?",
-    answer: "Full Day Ubud Tour is IDR 600,000 for one guest, 500,000 each for two, 400,000 each for three, and 350,000 each for four or more — private car and English-speaking driver for about 10 hours (entrance fees and lunch not included). A licensed guide is optional: English 600,000, Japanese 700,000, French 750,000 per booking. Half Day Ubud & Tanah Lot Sunset Tour is IDR 850,000 for one guest, 700,000 each for two, 650,000 each for three, and 550,000 each for four or more — private shuttle for about 6 hours (temple tickets and dinner not included). Message WhatsApp for a guest-count quote."
+    answer: "Full Day Ubud Tour is IDR 600,000 for one guest, 500,000 each for two, 400,000 each for three, and 350,000 each for four or more — private car and English-speaking driver for about 10 hours (entrance fees and lunch not included). A licensed guide is optional: English 850,000, Japanese 950,000, French 1,000,000 per booking. Half Day Ubud & Tanah Lot Sunset Tour is IDR 850,000 for one guest, 700,000 each for two, 650,000 each for three, and 550,000 each for four or more — private shuttle for about 6 hours (temple tickets and dinner not included). Message WhatsApp for a guest-count quote."
   },
   {
     question: "How much is Swing Heaven Bali near Ubud?",

@@ -36,6 +36,7 @@ export type ActivityKeywordSlug =
   | 'bali-private-itinerary'
   | 'bali-motorbike-traveling-trip'
   | 'licensed-tour-guide-bali'
+  | 'japanese-tour-guide-bali'
   | 'atv-premium-package-bali'
   | 'ubud-kecak-dance'
 
@@ -311,6 +312,7 @@ export const KEYWORD_CLUSTERS: Record<ActivityKeywordSlug, KeywordCluster> = {
       'licensed guide Ubud',
       'guide only no driver Bali',
       'book licensed guide Bali WhatsApp',
+      'custom tour with guide Bali',
     ],
     compare: [
       'licensed guide vs driver guide Bali',
@@ -319,6 +321,28 @@ export const KEYWORD_CLUSTERS: Record<ActivityKeywordSlug, KeywordCluster> = {
       'Withlocals vs licensed guide Bali',
       'Withlocals Bali guide alternative',
       'marketplace local guide vs KTPP Bali',
+    ],
+  },
+  'japanese-tour-guide-bali': {
+    head: [
+      'バリ島 日本語ガイド',
+      'バリ島 ガイド 料金',
+      '日本語ガイド バリ',
+      'Japanese speaking guide Bali',
+      'Japanese tour guide Bali',
+      'バリ 公認ガイド 日本語',
+    ],
+    book: [
+      'バリ島 日本語ガイド 予約',
+      'バリ島 カスタムツアー ガイド',
+      'Japanese guide Bali price',
+      'book Japanese guide Bali WhatsApp',
+      'カスタムツアー バリ 日本語',
+    ],
+    compare: [
+      '日本語ドライバー と ガイド 違い',
+      'Japanese guide vs Japanese driver Bali',
+      'バリ島 日本語ガイド ドライバー付き',
     ],
   },
   'half-day-ubud-tanah-lot-tour': {
@@ -642,6 +666,7 @@ export const ACTIVITY_KEYWORDS: Record<ActivityKeywordSlug, string[]> = {
   'bali-private-itinerary': flattenCluster(KEYWORD_CLUSTERS['bali-private-itinerary']),
   'bali-motorbike-traveling-trip': flattenCluster(KEYWORD_CLUSTERS['bali-motorbike-traveling-trip']),
   'licensed-tour-guide-bali': flattenCluster(KEYWORD_CLUSTERS['licensed-tour-guide-bali']),
+  'japanese-tour-guide-bali': flattenCluster(KEYWORD_CLUSTERS['japanese-tour-guide-bali']),
   'atv-premium-package-bali': flattenCluster(KEYWORD_CLUSTERS['atv-premium-package-bali']),
   'ubud-kecak-dance': flattenCluster(KEYWORD_CLUSTERS['ubud-kecak-dance']),
 }
@@ -1000,11 +1025,19 @@ const BLOG_TO_ACTIVITY: Record<string, ActivityKeywordSlug | ActivityKeywordSlug
   'best-atv-bali-small-groups-2026': 'bali-atv-adventure',
   'licensed-tour-guide-bali-2026': 'licensed-tour-guide-bali',
   'withlocals-bali-guide-alternative-2026': 'licensed-tour-guide-bali',
-  'japanese-speaking-guide-bali-2026': 'licensed-tour-guide-bali',
-  'japanese-guide-bali-price-2026': 'licensed-tour-guide-bali',
-  'japanese-guide-with-private-driver-bali-2026': 'licensed-tour-guide-bali',
-  'japanese-licensed-guide-ubud-day-2026': ['licensed-tour-guide-bali', 'full-day-ubud-tour'],
-  'tirta-empul-with-japanese-guide-2026': ['licensed-tour-guide-bali', 'tirta-empu-purification'],
+  'japanese-speaking-guide-bali-2026': ['japanese-tour-guide-bali', 'licensed-tour-guide-bali'],
+  'japanese-guide-bali-price-2026': ['japanese-tour-guide-bali', 'licensed-tour-guide-bali'],
+  'japanese-guide-with-private-driver-bali-2026': ['japanese-tour-guide-bali', 'licensed-tour-guide-bali'],
+  'japanese-licensed-guide-ubud-day-2026': [
+    'japanese-tour-guide-bali',
+    'licensed-tour-guide-bali',
+    'full-day-ubud-tour',
+  ],
+  'tirta-empul-with-japanese-guide-2026': [
+    'japanese-tour-guide-bali',
+    'licensed-tour-guide-bali',
+    'tirta-empu-purification',
+  ],
   'french-speaking-guide-bali-2026': 'licensed-tour-guide-bali',
   'is-a-tour-guide-worth-it-bali-2026': 'licensed-tour-guide-bali',
   'bali-temples-with-a-guide-2026': ['licensed-tour-guide-bali', 'tirta-empu-purification'],

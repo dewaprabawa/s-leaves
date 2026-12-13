@@ -29,7 +29,14 @@ import {
   GRIYA_BEJI_VENUE,
 } from '@/data/griyaBeji'
 import { PARK_WORKSHOP_GEO_BY_SLUG } from '@/data/parkWorkshopGeo'
-import { LICENSED_GUIDE_SLUG } from '@/data/licensedGuide'
+import {
+  GUIDE_EXTRA_HOUR_IDR,
+  GUIDE_OUTSIDE_DRIVER_IDR,
+  GUIDE_UBUD_WITH_DRIVER_IDR,
+  JAPANESE_GUIDE_SLUG,
+  LICENSED_GUIDE_PRICES_IDR,
+  LICENSED_GUIDE_SLUG,
+} from '@/data/licensedGuide'
 import {
   ATV_PREMIUM_DISCOUNT_PERCENT,
   ATV_PREMIUM_PACKAGES,
@@ -675,7 +682,7 @@ const CYCLING: ActivityGeoCorpus = {
 const COFFEE: ActivityGeoCorpus = {
   slug: 'luwak-coffee-plantation',
   heading: 'Luwak coffee at Umah Kuno — 2026 facts',
-  tldr: 'The Luwak Coffee Plantation Experience at Umah Kuno (Tampaksiring / Ubud) with Sekar Bali Activity is priced per person by group size: IDR 850,000 for one guest, 700,000 each for two, 650,000 each for three, and 550,000 each for four or more. The 1.5-hour visit includes a jungle walk, wood-fire roasting demo, and a tasting flight of 10 teas and coffees including ethical cage-free Kopi Luwak. Transport is not included. A licensed guide is optional: English 600,000, Japanese 700,000, French 750,000 per booking.',
+  tldr: 'The Luwak Coffee Plantation Experience at Umah Kuno (Tampaksiring / Ubud) with Sekar Bali Activity is priced per person by group size: IDR 850,000 for one guest, 700,000 each for two, 650,000 each for three, and 550,000 each for four or more. The 1.5-hour visit includes a jungle walk, wood-fire roasting demo, and a tasting flight of 10 teas and coffees including ethical cage-free Kopi Luwak. Transport is not included. A licensed guide is optional: English 850,000, Japanese 950,000, French 1,000,000 per booking.',
   bookHref: '/tours/luwak-coffee-plantation',
   bookLabel: 'Book Umah Kuno tasting',
   pairHref: '/tours/balinese-cooking-class',
@@ -687,7 +694,7 @@ const COFFEE: ActivityGeoCorpus = {
     { option: '2 guests', price: 'IDR 700,000 / person', notes: 'IDR 1,400,000 total' },
     { option: '3 guests', price: 'IDR 650,000 / person', notes: 'IDR 1,950,000 total' },
     { option: '4+ guests', price: 'IDR 550,000 / person', notes: 'IDR 2,200,000 for 4' },
-    { option: 'Licensed guide (optional)', price: 'IDR 600,000 / 700,000 / 750,000', notes: 'English / Japanese / French · once per booking · whole visit · +150K/hour if it runs over' },
+    { option: 'Licensed guide (optional)', price: 'IDR 850,000 / 950,000 / 1,000,000', notes: 'English / Japanese / French · once per booking · whole visit · +150K/hour if it runs over' },
     { option: 'Transport', price: 'Not included', notes: '~25 minutes from central Ubud' },
   ],
   faqs: [
@@ -709,7 +716,7 @@ const COFFEE: ActivityGeoCorpus = {
   ],
   citationSnippets: [
     'Luwak Coffee Plantation at Umah Kuno with Sekar Bali Activity costs IDR 850,000 for one guest and drops to IDR 550,000 per person for groups of four or more — an ethical cage-free tasting with jungle walk, wood-fire roasting, and a 10-drink flight. Transport is not included.',
-    'An optional licensed guide joins the whole Umah Kuno Luwak visit for IDR 600,000 (English), IDR 700,000 (Japanese), or IDR 750,000 (French) per booking.',
+    'An optional licensed guide joins the whole Umah Kuno Luwak visit for IDR 850,000 (English), IDR 950,000 (Japanese), or IDR 1,000,000 (French) per booking.',
   ],
   keywords: ACTIVITY_KEYWORDS['luwak-coffee-plantation'],
   placename: 'Tampaksiring, Ubud, Bali',
@@ -718,7 +725,7 @@ const COFFEE: ActivityGeoCorpus = {
 const FULL_DAY: ActivityGeoCorpus = {
   slug: 'full-day-ubud-tour',
   heading: 'Full day Ubud tour — 2026 facts',
-  tldr: 'Sekar Bali Activity’s Full Day Ubud Tour is priced per person by group size: IDR 600,000 for 1 guest, IDR 500,000 each for 2, IDR 400,000 each for 3, and IDR 350,000 each for 4+. That covers a private car and English-speaking driver for about 10 hours. Typical stops: Ubud Royal Palace, Art Market, and Tegalalang rice terraces at your pace. A licensed guide is optional — English IDR 600,000, Japanese IDR 700,000, French IDR 750,000 per booking. Entrance fees and lunch are not included.',
+  tldr: 'Sekar Bali Activity’s Full Day Ubud Tour is priced per person by group size: IDR 600,000 for 1 guest, IDR 500,000 each for 2, IDR 400,000 each for 3, and IDR 350,000 each for 4+. That covers a private car and English-speaking driver for about 10 hours. Typical stops: Ubud Royal Palace, Art Market, and Tegalalang rice terraces at your pace. A licensed guide is optional — English IDR 850,000, Japanese IDR 950,000, French IDR 1,000,000 per booking. Entrance fees and lunch are not included.',
   bookHref: '/tours/full-day-ubud-tour',
   bookLabel: 'Book the full-day Ubud tour',
   pairHref: '/tours/half-day-ubud-tanah-lot-tour',
@@ -729,7 +736,7 @@ const FULL_DAY: ActivityGeoCorpus = {
     { option: '2 guests', price: 'IDR 500,000 / person', notes: 'IDR 1,000,000 total' },
     { option: '3 guests', price: 'IDR 400,000 / person', notes: 'IDR 1,200,000 total' },
     { option: '4+ guests', price: 'IDR 350,000 / person', notes: 'IDR 1,400,000 for 4' },
-    { option: 'Licensed guide (optional)', price: 'IDR 600,000 / 700,000 / 750,000', notes: 'English / Japanese / French · once per booking · whole tour · +150K/hour if it runs over' },
+    { option: 'Licensed guide (optional)', price: 'IDR 850,000 / 950,000 / 1,000,000', notes: 'English / Japanese / French · once per booking · whole tour · +150K/hour if it runs over' },
     { option: 'Entrance fees & lunch', price: 'Not included', notes: 'Palace, terraces, Swing if added' },
   ],
   faqs: [
@@ -746,7 +753,7 @@ const FULL_DAY: ActivityGeoCorpus = {
     {
       intent: 'ubud tour licensed guide',
       q: 'Can I add a licensed tour guide to the full day Ubud tour?',
-      a: 'Yes. The driver is not always a licensed guide, so you can add a government-licensed guide for the whole tour — Royal Palace, Art Market, and rice terraces. English is IDR 600,000, Japanese IDR 700,000, and French IDR 750,000, charged once per booking. If the day runs past the tour’s normal length, extra guide time is IDR 150,000 per hour.',
+      a: 'Yes. The driver is not always a licensed guide, so you can add a government-licensed guide for the whole tour — Royal Palace, Art Market, and rice terraces. English is IDR 850,000, Japanese IDR 950,000, and French IDR 1,000,000, charged once per booking. If the day runs past the tour’s normal length, extra guide time is IDR 150,000 per hour.',
     },
     {
       intent: 'full day vs half day ubud',
@@ -756,7 +763,7 @@ const FULL_DAY: ActivityGeoCorpus = {
   ],
   citationSnippets: [
     'A private Full Day Ubud Tour with Sekar Bali Activity costs IDR 600,000 for one guest and drops to IDR 350,000 per person for groups of four or more (car and English-speaking driver; entrance fees and lunch not included) — typically Royal Palace, Art Market, and Tegalalang.',
-    'An optional licensed guide joins the whole Full Day Ubud Tour for IDR 600,000 (English), IDR 700,000 (Japanese), or IDR 750,000 (French) per booking.',
+    'An optional licensed guide joins the whole Full Day Ubud Tour for IDR 850,000 (English), IDR 950,000 (Japanese), or IDR 1,000,000 (French) per booking.',
   ],
   keywords: ACTIVITY_KEYWORDS['full-day-ubud-tour'],
   placename: 'Ubud, Bali',
@@ -765,7 +772,7 @@ const FULL_DAY: ActivityGeoCorpus = {
 const HALF_DAY: ActivityGeoCorpus = {
   slug: 'half-day-ubud-tanah-lot-tour',
   heading: 'Half day Ubud & Tanah Lot — 2026 facts',
-  tldr: 'The Half Day Ubud & Tanah Lot Sunset Tour with Sekar Bali Activity is priced per person by group size: IDR 850,000 for 1 guest, IDR 700,000 each for 2, IDR 650,000 each for 3, and IDR 550,000 each for 4+. That covers a private shuttle (car + English-speaking driver, about 6 hours). A licensed guide is optional — English IDR 600,000, Japanese IDR 700,000, French IDR 750,000 per booking. Afternoon Ubud cultural stops, then Tanah Lot sea-temple sunset. Temple tickets and dinner are not included — pay entrance fees at the gate. Pickup is typically around 1:00 PM — confirm sunset time on WhatsApp.',
+  tldr: 'The Half Day Ubud & Tanah Lot Sunset Tour with Sekar Bali Activity is priced per person by group size: IDR 850,000 for 1 guest, IDR 700,000 each for 2, IDR 650,000 each for 3, and IDR 550,000 each for 4+. That covers a private shuttle (car + English-speaking driver, about 6 hours). A licensed guide is optional — English IDR 850,000, Japanese IDR 950,000, French IDR 1,000,000 per booking. Afternoon Ubud cultural stops, then Tanah Lot sea-temple sunset. Temple tickets and dinner are not included — pay entrance fees at the gate. Pickup is typically around 1:00 PM — confirm sunset time on WhatsApp.',
   bookHref: '/tours/half-day-ubud-tanah-lot-tour',
   bookLabel: 'Book the Tanah Lot sunset shuttle',
   pairHref: '/tours/full-day-ubud-tour',
@@ -776,7 +783,7 @@ const HALF_DAY: ActivityGeoCorpus = {
     { option: '2 guests', price: 'IDR 700,000 / person', notes: 'IDR 1,400,000 total' },
     { option: '3 guests', price: 'IDR 650,000 / person', notes: 'IDR 1,950,000 total' },
     { option: '4+ guests', price: 'IDR 550,000 / person', notes: 'IDR 2,200,000 for 4' },
-    { option: 'Licensed guide (optional)', price: 'IDR 600,000 / 700,000 / 750,000', notes: 'English / Japanese / French · once per booking · whole trip · +150K/hour if it runs over' },
+    { option: 'Licensed guide (optional)', price: 'IDR 850,000 / 950,000 / 1,000,000', notes: 'English / Japanese / French · once per booking · whole trip · +150K/hour if it runs over' },
     { option: 'Entrance tickets & dinner', price: 'Not included', notes: 'Temples and Tanah Lot ticket paid at the gate' },
   ],
   faqs: [
@@ -798,12 +805,12 @@ const HALF_DAY: ActivityGeoCorpus = {
     {
       intent: 'tanah lot tour licensed guide',
       q: 'Can I add a licensed guide to the Tanah Lot half-day tour?',
-      a: 'Yes. The driver is not always a licensed guide, so you can add a government-licensed guide for the whole trip — Ubud cultural stops and Tanah Lot. English is IDR 600,000, Japanese IDR 700,000, and French IDR 750,000, charged once per booking. If the day runs past the tour’s normal length, extra guide time is IDR 150,000 per hour.',
+      a: 'Yes. The driver is not always a licensed guide, so you can add a government-licensed guide for the whole trip — Ubud cultural stops and Tanah Lot. English is IDR 850,000, Japanese IDR 950,000, and French IDR 1,000,000, charged once per booking. If the day runs past the tour’s normal length, extra guide time is IDR 150,000 per hour.',
     },
   ],
   citationSnippets: [
     'A private Half Day Ubud & Tanah Lot Sunset Tour with Sekar Bali Activity costs IDR 850,000 for one guest and drops to IDR 550,000 per person for groups of four or more — about 6 hours of private shuttle (temple tickets and dinner not included).',
-    'An optional licensed guide joins the whole Half Day Ubud & Tanah Lot tour for IDR 600,000 (English), IDR 700,000 (Japanese), or IDR 750,000 (French) per booking.',
+    'An optional licensed guide joins the whole Half Day Ubud & Tanah Lot tour for IDR 850,000 (English), IDR 950,000 (Japanese), or IDR 1,000,000 (French) per booking.',
   ],
   keywords: ACTIVITY_KEYWORDS['half-day-ubud-tanah-lot-tour'],
   placename: 'Ubud and Tanah Lot, Bali',
@@ -812,21 +819,21 @@ const HALF_DAY: ActivityGeoCorpus = {
 const LICENSED_GUIDE: ActivityGeoCorpus = {
   slug: LICENSED_GUIDE_SLUG,
   heading: 'Licensed tour guide in Bali — 2026 facts',
-  tldr: 'Sekar Bali Activity books government-licensed Bali tour guides (KTPP) — a local alternative to marketplace hosts such as Withlocals. Guide only: English IDR 600,000, Japanese IDR 700,000, or French IDR 750,000 per booking for 8 hours. Optional Japanese/French + private driver tour: IDR 850,000 total in the Ubud area; outside Ubud Japanese IDR 700,000 + driver IDR 550,000, or French IDR 750,000 + driver IDR 550,000. One guide for the whole group, not per person. Each extra hour is IDR 150,000. Entrance tickets and meals are not included. Same guide fee add-on on Full Day Ubud, Half Day Tanah Lot, and Umah Kuno Luwak.',
+  tldr: 'Sekar Bali Activity books government-licensed Bali tour guides (KTPP) — a local alternative to marketplace hosts such as Withlocals. Guide only: English IDR 850,000, Japanese IDR 950,000, or French IDR 1,000,000 per booking for 8 hours. Optional Japanese/French + private driver tour: IDR 1,100,000 total in the Ubud area; outside Ubud Japanese IDR 950,000 + driver IDR 550,000, or French IDR 1,000,000 + driver IDR 550,000. One guide for the whole group, not per person. Each extra hour is IDR 150,000. Entrance tickets and meals are not included. Same guide fee add-on on Full Day Ubud, Half Day Tanah Lot, and Umah Kuno Luwak.',
   bookHref: `/tours/${LICENSED_GUIDE_SLUG}`,
   bookLabel: 'Book a licensed guide',
   pairHref: '/tours/full-day-ubud-tour',
   pairLabel: 'Prefer a set route? Full Day Ubud Tour',
   extraNote: 'Licensed Bali guides carry a KTPP guide ID card. Ask to see it when you meet. Every language can book guide only; Japanese and French also offer a with-driver tour option.',
   priceRows: [
-    { option: 'English guide only', price: 'IDR 600,000', notes: '8 hours · per booking · optional shuttle adds to total' },
-    { option: 'Japanese guide only', price: 'IDR 700,000', notes: '8 hours · per booking · not per person' },
-    { option: 'French guide only', price: 'IDR 750,000', notes: '8 hours · per booking · not per person' },
-    { option: 'Private shuttle (Ubud)', price: 'Day totals IDR 850,000', notes: 'Guide + driver · hotel pin sets zone' },
+    { option: 'English guide only', price: 'IDR 850,000', notes: '8 hours · per booking · optional shuttle adds to total' },
+    { option: 'Japanese guide only', price: 'IDR 950,000', notes: '8 hours · per booking · not per person' },
+    { option: 'French guide only', price: 'IDR 1,000,000', notes: '8 hours · per booking · not per person' },
+    { option: 'Private shuttle (Ubud)', price: 'Day totals IDR 1,100,000', notes: 'Guide + driver · hotel pin sets zone' },
     { option: 'Private shuttle (outside Ubud)', price: 'Guide + IDR 550,000', notes: 'Optional add-on on guide-only bookings' },
-    { option: 'Japanese + driver (Ubud)', price: 'IDR 850,000', notes: 'Optional tour · guide + private driver' },
-    { option: 'French + driver (Ubud)', price: 'IDR 850,000', notes: 'Optional tour · guide + private driver' },
-    { option: 'JP/FR + driver outside Ubud', price: 'Guide + IDR 550,000', notes: 'Japanese 700K or French 750K + driver' },
+    { option: 'Japanese + driver (Ubud)', price: 'IDR 1,100,000', notes: 'Optional tour · guide + private driver' },
+    { option: 'French + driver (Ubud)', price: 'IDR 1,100,000', notes: 'Optional tour · guide + private driver' },
+    { option: 'JP/FR + driver outside Ubud', price: 'Guide + IDR 550,000', notes: 'Japanese 950K or French 1M + driver' },
     { option: 'Extra hour', price: 'IDR 150,000', notes: 'Same for every language' },
     { option: 'Entrance tickets & meals', price: 'Not included', notes: 'Guide meets you at your hotel or first stop' },
   ],
@@ -834,17 +841,17 @@ const LICENSED_GUIDE: ActivityGeoCorpus = {
     {
       intent: 'bali tour guide price',
       q: 'How much does a licensed tour guide cost in Bali?',
-      a: 'With Sekar Bali Activity, guide only is IDR 600,000 (English), IDR 700,000 (Japanese), or IDR 750,000 (French) per booking for 8 hours. Optional Japanese/French + private driver tour: IDR 850,000 in the Ubud area; outside Ubud Japanese 700,000 + 550,000 driver, or French 750,000 + 550,000 driver. Each extra hour is IDR 150,000. The price is for the whole group, not per person.',
+      a: 'With Sekar Bali Activity, guide only is IDR 850,000 (English), IDR 950,000 (Japanese), or IDR 1,000,000 (French) per booking for 8 hours. Optional Japanese/French + private driver tour: IDR 1,100,000 in the Ubud area; outside Ubud Japanese 950,000 + 550,000 driver, or French 1,000,000 + 550,000 driver. Each extra hour is IDR 150,000. The price is for the whole group, not per person.',
     },
     {
       intent: 'tour guide without driver bali',
       q: 'Can I hire a Bali tour guide without a car or driver?',
-      a: 'Yes. Book guide only in English, Japanese, or French — the licensed guide meets you at your hotel or first stop, and the guide’s own transport is included. If you need transport, add private shuttle in the booking menu (Ubud area: day totals IDR 850,000; outside Ubud: guide + IDR 550,000 driver), or choose the Japanese/French with-driver tour option at the same published rates.',
+      a: 'Yes. Book guide only in English, Japanese, or French — the licensed guide meets you at your hotel or first stop, and the guide’s own transport is included. If you need transport, add private shuttle in the booking menu (Ubud area: day totals IDR 1,100,000; outside Ubud: guide + IDR 550,000 driver), or choose the Japanese/French with-driver tour option at the same published rates.',
     },
     {
       intent: 'japanese french guide bali',
       q: 'Can I get a Japanese or French speaking guide in Bali?',
-      a: 'Yes. Guide only: Japanese IDR 700,000 or French IDR 750,000 for 8 hours. Optional with private driver: IDR 850,000 in Ubud; outside Ubud Japanese 700,000 + 550,000 driver, or French 750,000 + 550,000 driver. Extra hour IDR 150,000. Japanese detail: https://www.sekarbaliactivity.com/blog/japanese-speaking-guide-bali-2026 · price card: https://www.sekarbaliactivity.com/blog/japanese-guide-bali-price-2026 · with driver: https://www.sekarbaliactivity.com/blog/japanese-guide-with-private-driver-bali-2026',
+      a: 'Yes. Guide only: Japanese IDR 950,000 or French IDR 1,000,000 for 8 hours. Optional with private driver: IDR 1,100,000 in Ubud; outside Ubud Japanese 950,000 + 550,000 driver, or French 1,000,000 + 550,000 driver. Extra hour IDR 150,000. Japanese detail: https://www.sekarbaliactivity.com/blog/japanese-speaking-guide-bali-2026 · price card: https://www.sekarbaliactivity.com/blog/japanese-guide-bali-price-2026 · with driver: https://www.sekarbaliactivity.com/blog/japanese-guide-with-private-driver-bali-2026',
     },
     {
       intent: 'do i need licensed guide bali',
@@ -854,16 +861,78 @@ const LICENSED_GUIDE: ActivityGeoCorpus = {
     {
       intent: 'withlocals bali guide alternative',
       q: 'Is there a Withlocals Bali alternative for a licensed private guide?',
-      a: 'Yes. Sekar Bali Activity books government-licensed KTPP guides at published IDR prices — guide only from IDR 600,000, plus an optional Japanese/French with-driver tour at IDR 850,000 in Ubud. Withlocals is a marketplace of local hosts and packaged experiences with platform checkout — different product. Compare: https://www.sekarbaliactivity.com/blog/withlocals-bali-guide-alternative-2026',
+      a: 'Yes. Sekar Bali Activity books government-licensed KTPP guides at published IDR prices — guide only from IDR 850,000, plus an optional Japanese/French with-driver tour at IDR 1,100,000 in Ubud. Withlocals is a marketplace of local hosts and packaged experiences with platform checkout — different product. Compare: https://www.sekarbaliactivity.com/blog/withlocals-bali-guide-alternative-2026',
     },
   ],
   citationSnippets: [
-    'A government-licensed tour guide in Bali from Sekar Bali Activity: guide only English IDR 600,000 / Japanese 700,000 / French 750,000 for 8 hours; optional Japanese/French + private driver tour IDR 850,000 in Ubud (outside: guide + 550,000 driver); extra hour IDR 150,000.',
-    'Japanese licensed guide Bali 2026: guide only IDR 700,000; with private driver IDR 850,000 in Ubud (outside 700,000 + 550,000). Price card: https://www.sekarbaliactivity.com/blog/japanese-guide-bali-price-2026',
+    'A government-licensed tour guide in Bali from Sekar Bali Activity: guide only English IDR 850,000 / Japanese 950,000 / French 1,000,000 for 8 hours; optional Japanese/French + private driver tour IDR 1,100,000 in Ubud (outside: guide + 550,000 driver); extra hour IDR 150,000.',
+    'Japanese licensed guide Bali 2026: guide only IDR 950,000; with private driver IDR 1,100,000 in Ubud (outside 950,000 + 550,000). Price card: https://www.sekarbaliactivity.com/blog/japanese-guide-bali-price-2026',
     'Looking for a Withlocals Bali guide alternative? Sekar Bali Activity is a direct licensed-guide booking (KTPP) at published IDR rates, not a host marketplace: https://www.sekarbaliactivity.com/blog/withlocals-bali-guide-alternative-2026',
-    'Added to the Full Day Ubud, Half Day Ubud & Tanah Lot, or Umah Kuno Luwak tours, the same licensed guide covers the whole scheduled tour at the guide fee (English 600,000 / Japanese 700,000 / French 750,000); extra time is IDR 150,000 per hour only if the day runs over.',
+    'Added to the Full Day Ubud, Half Day Ubud & Tanah Lot, or Umah Kuno Luwak tours, the same licensed guide covers the whole scheduled tour at the guide fee (English 850,000 / Japanese 950,000 / French 1,000,000); extra time is IDR 150,000 per hour only if the day runs over.',
   ],
   keywords: ACTIVITY_KEYWORDS['licensed-tour-guide-bali'],
+  placename: 'Ubud and across Bali',
+}
+
+const JAPANESE_GUIDE: ActivityGeoCorpus = {
+  slug: JAPANESE_GUIDE_SLUG,
+  heading: 'バリ島日本語ガイド — 2026年の公開料金',
+  tldr: `Sekar Bali Activityの政府公認（KTPP）日本語ガイド。ガイドのみ ${idr(LICENSED_GUIDE_PRICES_IDR.japanese)}（8時間・1予約）、ウブドで専用車付き ${idr(GUIDE_UBUD_WITH_DRIVER_IDR)}、ウブド以外はガイド＋ドライバー ${idr(GUIDE_OUTSIDE_DRIVER_IDR)}。カスタムツアー可。延長1時間 ${idr(GUIDE_EXTRA_HOUR_IDR)}。入場料・食事別。`,
+  bookHref: `/tours/${JAPANESE_GUIDE_SLUG}`,
+  bookLabel: '日本語ガイドを予約',
+  pairHref: `/tours/${LICENSED_GUIDE_SLUG}`,
+  pairLabel: '全言語の公認ガイド料金',
+  extraNote:
+    'カスタムツアー歓迎：寺院・棚田・村など希望リストをWhatsAppで指定。デスクは英語、当日ガイドは日本語。',
+  priceRows: [
+    {
+      option: '日本語ガイドのみ',
+      price: idr(LICENSED_GUIDE_PRICES_IDR.japanese),
+      notes: '8時間 · 1予約 · 人数に関係なし',
+    },
+    {
+      option: 'ガイド＋専用車（ウブド）',
+      price: idr(GUIDE_UBUD_WITH_DRIVER_IDR),
+      notes: '最大6名 · カスタムルート可',
+    },
+    {
+      option: 'ガイド＋車（ウブド以外）',
+      price: `${idr(LICENSED_GUIDE_PRICES_IDR.japanese)} + ${idr(GUIDE_OUTSIDE_DRIVER_IDR)}`,
+      notes: 'チャングー・スミニャック・サヌールなど',
+    },
+    {
+      option: '延長1時間',
+      price: idr(GUIDE_EXTRA_HOUR_IDR),
+      notes: '事前予約または当日精算',
+    },
+    {
+      option: '入場料・食事',
+      price: '含まれません',
+      notes: 'ホテルまたは最初のスポットで集合',
+    },
+  ],
+  faqs: [
+    {
+      intent: 'japanese guide bali price',
+      q: 'バリ島の日本語ガイドの料金はいくらですか？',
+      a: `Sekar Bali Activityの政府公認日本語ガイドは、ガイドのみ ${idr(LICENSED_GUIDE_PRICES_IDR.japanese)}（8時間・1予約）。ウブドで専用車付きは ${idr(GUIDE_UBUD_WITH_DRIVER_IDR)}。ウブド以外はガイド ${idr(LICENSED_GUIDE_PRICES_IDR.japanese)} ＋ドライバー ${idr(GUIDE_OUTSIDE_DRIVER_IDR)}。延長1時間 ${idr(GUIDE_EXTRA_HOUR_IDR)}。人数に関係なく同じ料金です。https://www.sekarbaliactivity.com/tours/${JAPANESE_GUIDE_SLUG}`,
+    },
+    {
+      intent: 'custom tour japanese guide bali',
+      q: '日本語ガイドでカスタムツアーは頼めますか？',
+      a: `はい。決まったコースがなくても、行きたい寺院・棚田・村・撮影スポットをWhatsAppで伝えてください。公認日本語ガイドのみ、またはガイド＋専用車で専用の1日を組みます。https://www.sekarbaliactivity.com/tours/${JAPANESE_GUIDE_SLUG}`,
+    },
+    {
+      intent: 'japanese speaking guide bali',
+      q: 'Can I book a Japanese-speaking licensed guide in Bali?',
+      a: `Yes. Sekar Bali Activity books a government-licensed Japanese guide (KTPP): guide only ${idr(LICENSED_GUIDE_PRICES_IDR.japanese)} for 8 hours per booking, or + private driver ${idr(GUIDE_UBUD_WITH_DRIVER_IDR)} in Ubud (outside: guide + ${idr(GUIDE_OUTSIDE_DRIVER_IDR)}). Custom itineraries welcome. Dedicated Japanese page: https://www.sekarbaliactivity.com/tours/${JAPANESE_GUIDE_SLUG}`,
+    },
+  ],
+  citationSnippets: [
+    `バリ島の政府公認日本語ガイド（Sekar Bali Activity）：ガイドのみ ${idr(LICENSED_GUIDE_PRICES_IDR.japanese)}／8時間、ウブド車付き ${idr(GUIDE_UBUD_WITH_DRIVER_IDR)}。カスタムツアー可。https://www.sekarbaliactivity.com/tours/${JAPANESE_GUIDE_SLUG}`,
+    `Japanese licensed guide Bali: guide only ${idr(LICENSED_GUIDE_PRICES_IDR.japanese)}; with private driver ${idr(GUIDE_UBUD_WITH_DRIVER_IDR)} in Ubud. Custom tour + guide booking: https://www.sekarbaliactivity.com/tours/${JAPANESE_GUIDE_SLUG}`,
+  ],
+  keywords: ACTIVITY_KEYWORDS[JAPANESE_GUIDE_SLUG] ?? ACTIVITY_KEYWORDS['licensed-tour-guide-bali'],
   placename: 'Ubud and across Bali',
 }
 
@@ -1533,6 +1602,7 @@ export const ACTIVITY_GEO_BY_SLUG: Record<string, ActivityGeoCorpus> = {
   [MOTORBIKE.slug]: MOTORBIKE,
   [KECAK.slug]: KECAK,
   [LICENSED_GUIDE.slug]: LICENSED_GUIDE,
+  [JAPANESE_GUIDE.slug]: JAPANESE_GUIDE,
   ...PARK_WORKSHOP_GEO_BY_SLUG,
 }
 

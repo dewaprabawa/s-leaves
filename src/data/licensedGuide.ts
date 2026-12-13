@@ -1,4 +1,6 @@
 export const LICENSED_GUIDE_SLUG = "licensed-tour-guide-bali"
+/** Dedicated Japanese-language money page for JP search / WhatsApp. */
+export const JAPANESE_GUIDE_SLUG = "japanese-tour-guide-bali"
 
 /**
  * Licensed guide fee per booking — covers GUIDE_ONLY_HOURS, or the whole scheduled
@@ -6,9 +8,9 @@ export const LICENSED_GUIDE_SLUG = "licensed-tour-guide-bali"
  * All languages can book guide only.
  */
 export const LICENSED_GUIDE_PRICES_IDR = {
-  english: 600_000,
-  japanese: 700_000,
-  french: 750_000,
+  english: 850_000,
+  japanese: 950_000,
+  french: 1_000_000,
 } as const
 
 export type GuideLanguageKey = keyof typeof LICENSED_GUIDE_PRICES_IDR
@@ -46,7 +48,7 @@ export const GUIDE_WITH_DRIVER_LANGUAGES: readonly GuideLanguageKey[] = [
   "french",
 ]
 
-export const GUIDE_UBUD_WITH_DRIVER_IDR = 850_000
+export const GUIDE_UBUD_WITH_DRIVER_IDR = 1_100_000
 export const GUIDE_OUTSIDE_DRIVER_IDR = 550_000
 
 export function guideOffersWithDriverOption(lang: GuideLanguageKey): boolean {
@@ -113,17 +115,17 @@ function formatGuideIdr(amount: number) {
 
 export const GUIDE_MEET_COPY = {
   title: "Guide meets you at your hotel or first stop",
-  body: "The guide's own transport is included. Need a car too? Tick private shuttle — Ubud and outside rates are published — or choose the Japanese/French with-driver tour option. Drop your hotel or first-stop pin below.",
+  body: "The guide's own transport is included. Need a car too? Tick private shuttle — Ubud and outside rates are published — or choose the Japanese/French with-driver tour option. Drop your hotel or first-stop pin below. Prefer a custom day? Tell us your temples, rice terraces, or villages on WhatsApp.",
   short: "Guide meets you here (guide transport included)",
 }
 
 export const GUIDE_WITH_DRIVER_MEET_COPY = {
   title: "Private driver included — pin your hotel",
-  body: `This Japanese/French option includes a private car and driver (up to ${GUIDE_SHUTTLE_MAX_GUESTS} guests). Ubud-area total IDR ${(GUIDE_UBUD_WITH_DRIVER_IDR / 1000).toFixed(0)},000. Outside Ubud: guide fee + IDR ${(GUIDE_OUTSIDE_DRIVER_IDR / 1000).toFixed(0)},000 for the driver. Prefer guide only? Pick the guide-only language option instead.`,
+  body: `This Japanese/French option includes a private car and driver (up to ${GUIDE_SHUTTLE_MAX_GUESTS} guests). Ubud-area total IDR ${(GUIDE_UBUD_WITH_DRIVER_IDR / 1000).toFixed(0)},000. Outside Ubud: guide fee + IDR ${(GUIDE_OUTSIDE_DRIVER_IDR / 1000).toFixed(0)},000 for the driver. Prefer guide only? Pick the guide-only language option instead. Custom routes welcome — share your list on WhatsApp.`,
   short: "Hotel pin (private driver included)",
 }
 
-export const GUIDE_EXTRA_HOURS_INTRO = `The price covers ${GUIDE_ONLY_HOURS} hours with your guide, once per booking — not per person. Every language can book guide only. Need a car? Add private shuttle (Ubud rate brings the day to IDR ${(GUIDE_UBUD_WITH_DRIVER_IDR / 1000).toFixed(0)},000 total; outside Ubud guide + IDR ${(GUIDE_OUTSIDE_DRIVER_IDR / 1000).toFixed(0)},000), or choose the Japanese/French with-driver tour option. Need more time? Extra hours are IDR 150,000 each.`
+export const GUIDE_EXTRA_HOURS_INTRO = `The price covers ${GUIDE_ONLY_HOURS} hours with your guide, once per booking — not per person. Every language can book guide only. Need a car? Add private shuttle (Ubud rate brings the day to IDR ${(GUIDE_UBUD_WITH_DRIVER_IDR / 1000).toFixed(0)},000 total; outside Ubud guide + IDR ${(GUIDE_OUTSIDE_DRIVER_IDR / 1000).toFixed(0)},000), or choose the Japanese/French with-driver tour option. Need more time? Extra hours are IDR 150,000 each. Custom tour days (your temples, villages, and pace) are welcome.`
 
 export const GUIDE_OVERRUN_NOTE =
   "If the day runs past the tour's normal length, extra guide time is IDR 150,000 per hour."

@@ -6,6 +6,9 @@ import { useRouter, useSearchParams } from "next/navigation"
 import { useCurrency, type Currency } from "@/context/CurrencyContext"
 import { Search, Globe, Heart, Menu, X, Compass } from "lucide-react"
 import { searchTours, type Tour } from "@/data/tours"
+import LocaleToggle from "@/components/LocaleToggle"
+import { useJapaneseLocale } from "@/hooks/useJapaneseLocale"
+import { tourDisplayDuration, tourDisplayTitle } from "@/lib/tourLocale"
 
 type Props = {
   siteName: string
@@ -15,6 +18,7 @@ type Props = {
 export default function HeaderClient({ siteName, logoUrl }: Props) {
   const router = useRouter()
   const searchParams = useSearchParams()
+  const { isJa } = useJapaneseLocale()
   const { currency, setCurrency, currencySymbol } = useCurrency()
   
   const [isCurrencyOpen, setIsCurrencyOpen] = useState(false)
@@ -181,9 +185,12 @@ export default function HeaderClient({ siteName, logoUrl }: Props) {
                 >
                   <Compass className="h-4 w-4 shrink-0 text-accent-gold" />
                   <span className="min-w-0 flex-1">
-                    <span className="block truncate text-sm font-bold text-brand-green">{tour.title}</span>
+                    <span className="block truncate text-sm font-bold text-brand-green">
+                      {tourDisplayTitle(tour, isJa)}
+                    </span>
                     <span className="mt-0.5 block text-xs text-brand-green-light">
-                      {tour.duration} · from IDR {tour.basePrice.toLocaleString("id-ID")}
+                      {tourDisplayDuration(tour, isJa)} · {isJa ? "〜" : "from"} IDR{" "}
+                      {tour.basePrice.toLocaleString("id-ID")}
                     </span>
                   </span>
                 </button>
@@ -207,8 +214,9 @@ export default function HeaderClient({ siteName, logoUrl }: Props) {
         </form>
 
         {/* Right Side: Utils & Actions */}
-        <div className="flex items-center gap-4 shrink-0">
-          
+        <div className="flex items-center gap-3 shrink-0 sm:gap-4">
+          <LocaleToggle compact className="hidden sm:inline-flex" />
+
           {/* Wishlist Link */}
           <Link 
             href="/tours?wishlist=true" 
@@ -318,9 +326,12 @@ export default function HeaderClient({ siteName, logoUrl }: Props) {
                   >
                     <Compass className="h-4 w-4 shrink-0 text-accent-gold" />
                     <span className="min-w-0 flex-1">
-                      <span className="block truncate text-sm font-bold text-brand-green">{tour.title}</span>
+                      <span className="block truncate text-sm font-bold text-brand-green">
+                        {tourDisplayTitle(tour, isJa)}
+                      </span>
                       <span className="mt-0.5 block text-xs text-brand-green-light">
-                        {tour.duration} · from IDR {tour.basePrice.toLocaleString("id-ID")}
+                        {tourDisplayDuration(tour, isJa)} · {isJa ? "〜" : "from"} IDR{" "}
+                        {tour.basePrice.toLocaleString("id-ID")}
                       </span>
                     </span>
                   </button>

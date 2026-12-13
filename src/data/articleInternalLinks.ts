@@ -202,6 +202,7 @@ export const ACTIVITY_ARTICLE_CLUSTERS = {
   guide: [
     { title: 'Licensed tour guide in Bali 2026', href: '/blog/licensed-tour-guide-bali-2026' },
     { title: 'Withlocals Bali guide alternative', href: '/blog/withlocals-bali-guide-alternative-2026' },
+    { title: '日本語ガイド（専用ページ）', href: '/tours/japanese-tour-guide-bali' },
     { title: 'Japanese-speaking guide', href: '/blog/japanese-speaking-guide-bali-2026' },
     { title: 'Japanese guide Bali price', href: '/blog/japanese-guide-bali-price-2026' },
     { title: 'Japanese guide + private driver', href: '/blog/japanese-guide-with-private-driver-bali-2026' },

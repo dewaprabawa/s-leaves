@@ -6,6 +6,9 @@ import Image from "next/image"
 import { useRouter, useSearchParams } from "next/navigation"
 import { MapPin, Clock, ArrowRight, Star, Award, ShieldCheck, Heart, Filter, RotateCcw, Search } from "lucide-react"
 import { useCurrency } from "@/context/CurrencyContext"
+import { useJapaneseLocale } from "@/hooks/useJapaneseLocale"
+import { getTourJa } from "@/data/tourJa"
+import LocaleToggle from "@/components/LocaleToggle"
 
 type Props = {
   initialTours: any[]
@@ -15,6 +18,7 @@ export default function ToursListClient({ initialTours }: Props) {
   const router = useRouter()
   const searchParams = useSearchParams()
   const { formatPrice } = useCurrency()
+  const { isJa } = useJapaneseLocale()
 
   const [search, setSearch] = useState(searchParams.get("search") || "")
   const [category, setCategory] = useState(searchParams.get("category") || "All")
@@ -102,6 +106,7 @@ export default function ToursListClient({ initialTours }: Props) {
       {/* Left Column: Sidebar Filters */}
       <div className="lg:col-span-1 space-y-6">
         <div className="bg-white p-6 rounded-3xl border border-brand-green/10 shadow-sm space-y-6">
+          <LocaleToggle className="w-full justify-center" />
           <div className="flex items-center justify-between border-b border-brand-green/10 pb-4">
             <h3 className="font-black text-sm uppercase tracking-wider text-brand-green flex items-center gap-1.5">
               <Filter className="w-4 h-4 text-brand-green" /> Filters
@@ -280,9 +285,19 @@ export default function ToursListClient({ initialTours }: Props) {
                         </div>
                       )}
 
-                      <h4 className="text-base font-bold text-brand-green leading-tight group-hover:text-brand-green-light transition-colors">
-                        <Link href={`/tours/${tour.slug}`}>{tour.title}</Link>
+                      <h4
+                        className="text-base font-bold text-brand-green leading-tight group-hover:text-brand-green-light transition-colors"
+                        lang={isJa ? "ja" : undefined}
+                      >
+                        <Link href={`/tours/${tour.slug}`}>
+                          {isJa ? getTourJa(tour.slug)?.title ?? tour.title : tour.title}
+                        </Link>
                       </h4>
+                      {isJa && getTourJa(tour.slug)?.short ? (
+                        <p className="text-[11px] text-brand-green-light line-clamp-1">
+                          {getTourJa(tour.slug)?.short}
+                        </p>
+                      ) : null}
 
                       {/* Stars */}
                       <div className="flex items-center gap-1">

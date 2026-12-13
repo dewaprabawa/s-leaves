@@ -31,6 +31,7 @@ import {
   GUIDE_WITH_DRIVER_LANGUAGES,
   buildGuideShuttleAddon,
   guideWithDriverFees,
+  JAPANESE_GUIDE_SLUG,
   LICENSED_GUIDE_PRICES_IDR,
   LICENSED_GUIDE_SLUG,
 } from "@/data/licensedGuide"
@@ -242,6 +243,8 @@ function primaryBookLabel(tourSlug: string): string {
       return "Book Tanah Lot Tour"
     case LICENSED_GUIDE_SLUG:
       return "Book a Guide"
+    case JAPANESE_GUIDE_SLUG:
+      return "日本語ガイドを予約"
     default:
       return "Book This Experience"
   }
@@ -298,10 +301,21 @@ function buildTourConfigs(props: TourBookingCardProps): TourConfig[] {
     }))
   }
 
-  if (props.tourSlug === LICENSED_GUIDE_SLUG) {
-    const guideOnly = GUIDE_LANGUAGES.map((lang) => ({
+  if (props.tourSlug === LICENSED_GUIDE_SLUG || props.tourSlug === JAPANESE_GUIDE_SLUG) {
+    const languages =
+      props.tourSlug === JAPANESE_GUIDE_SLUG
+        ? GUIDE_LANGUAGES.filter((lang) => lang.key === "japanese")
+        : GUIDE_LANGUAGES
+    const withDriverKeys =
+      props.tourSlug === JAPANESE_GUIDE_SLUG
+        ? (["japanese"] as const)
+        : GUIDE_WITH_DRIVER_LANGUAGES
+    const guideOnly = languages.map((lang) => ({
       id: `${props.tourId}-${lang.key}`,
-      title: `Licensed guide — ${lang.name} (guide only, ${GUIDE_ONLY_HOURS} hours)`,
+      title:
+        props.tourSlug === JAPANESE_GUIDE_SLUG
+          ? `日本語ガイドのみ（${GUIDE_ONLY_HOURS}時間）· カスタムツアー可`
+          : `Licensed guide — ${lang.name} (guide only, ${GUIDE_ONLY_HOURS} hours)`,
       times: DEFAULT_TIMES,
       adultPrice: LICENSED_GUIDE_PRICES_IDR[lang.key],
       kidPrice: null,
@@ -312,12 +326,15 @@ function buildTourConfigs(props: TourBookingCardProps): TourConfig[] {
       optionalAddons: [buildGuideShuttleAddon(lang.key), GUIDE_EXTRA_HOUR_ADDON],
       optionalAddonsIntro: GUIDE_EXTRA_HOURS_INTRO,
     }))
-    const withDriver = GUIDE_WITH_DRIVER_LANGUAGES.map((key) => {
+    const withDriver = withDriverKeys.map((key) => {
       const lang = GUIDE_LANGUAGES.find((l) => l.key === key)!
       const driverFees = guideWithDriverFees(key)!
       return {
         id: `${props.tourId}-${key}-with-driver`,
-        title: `Licensed guide — ${lang.name} + private driver (${GUIDE_ONLY_HOURS} hours)`,
+        title:
+          props.tourSlug === JAPANESE_GUIDE_SLUG
+            ? `日本語ガイド＋専用車（${GUIDE_ONLY_HOURS}時間）· カスタムツアー可`
+            : `Licensed guide — ${lang.name} + private driver (${GUIDE_ONLY_HOURS} hours)`,
         times: DEFAULT_TIMES,
         adultPrice: LICENSED_GUIDE_PRICES_IDR[key],
         kidPrice: null,
@@ -438,7 +455,8 @@ export default function TourBookingCard(props: TourBookingCardProps) {
   const { promoPrice, standardPrice, tierLabel } = getPromoPricesForSlug(props.tourSlug, props.basePrice)
   const hasPromo = standardPrice > promoPrice
   const groupPricing = getGroupPricedTour(props.tourSlug)
-  const isGuideOnly = props.tourSlug === LICENSED_GUIDE_SLUG
+  const isGuideOnly =
+    props.tourSlug === LICENSED_GUIDE_SLUG || props.tourSlug === JAPANESE_GUIDE_SLUG
   const isAtvPremium = props.tourSlug === ATV_PREMIUM_SLUG
   const isGroupMelukat = props.tourSlug === GROUP_PURIFICATION_SLUG
   const consultationActivity =

@@ -340,6 +340,7 @@
     "/tours/griya-beji-waterfall",
     "/tours/group-tirta-empul-purification",
     "/tours/half-day-ubud-tanah-lot-tour",
+    "/tours/japanese-tour-guide-bali",
     "/tours/licensed-tour-guide-bali",
     "/tours/luwak-coffee-plantation",
     "/tours/nusa-penida-day-trip",
@@ -1346,8 +1347,8 @@
     },
     "licensed-tour-guide-bali": {
       "title": "Licensed Tour Guide in Bali — English, Japanese or French",
-      "serpTitle": "Licensed Tour Guide Bali | Real History · From 600K",
-      "description": "Worth it for culture days: genuine KTPP guides explain real Bali history — not tourist myths. English 600K · Japanese 700K · French 750K. WhatsApp.",
+      "serpTitle": "Licensed Tour Guide Bali | Real History · From 850K",
+      "description": "Worth it for culture days: genuine KTPP guides explain real Bali history — not tourist myths. English 850K · Japanese 950K · French 1M. WhatsApp.",
       "heroAlt": "Smiling Balinese guide in a white udeng headcloth giving a thumbs-up, ready to meet guests"
     },
     "half-day-ubud-tanah-lot-tour": {
@@ -1469,6 +1470,12 @@
       "serpTitle": "Nusa Penida Snorkeling & Day Trip from Sanur",
       "description": "Nusa Penida day trip from Sanur. Snorkel Manta Bay — mantas not guaranteed; the boat team hunts the best spot. GoPro on snorkel days. From IDR 1,550,000.",
       "heroAlt": "Diamond Beach on Nusa Penida, a pale cove under white cliffs on the east-coast tour"
+    },
+    "japanese-tour-guide-bali": {
+      "title": "バリ島日本語ガイド｜政府公認・カスタムツアー対応",
+      "serpTitle": "バリ島日本語ガイド｜公認KTPP・95万〜",
+      "description": "政府公認の日本語ガイド。ガイドのみ95万／ウブド車付き110万。カスタムツアーOK。入場料別。WhatsAppで相談。",
+      "heroAlt": "白いウデンを巻いた笑顔のバリ人ガイドが親指を立てている様子"
     }
   },
   "blogs": {
@@ -1645,27 +1652,27 @@
     "licensed-tour-guide-bali-2026": {
       "title": "Licensed Tour Guide in Bali (2026): Price, Languages & How to Book a Guide Only",
       "serpTitle": "Licensed Tour Guide Bali 2026 | Price per Booking",
-      "description": "Book a government-licensed Bali tour guide: guide only English 600K / Japanese 700K / French 750K. Optional JP/FR + driver: 850K in Ubud (outside guide + 550K). Extra hour IDR 150,000."
+      "description": "Book a government-licensed Bali tour guide: guide only English 850K / Japanese 950K / French 1M. Optional JP/FR + driver: 1.1M in Ubud (outside guide + 550K). Extra hour IDR 150,000."
     },
     "japanese-speaking-guide-bali-2026": {
       "title": "Japanese-Speaking Guide in Bali (2026): Licensed Guide Price & How to Book",
-      "serpTitle": "Japanese Speaking Guide Bali 2026 | From IDR 700K",
-      "description": "Book a government-licensed Japanese-speaking guide: guide only IDR 700,000 for 8 hours, or optional + private driver IDR 850,000 in Ubud (outside 700K + 550K). 日本語の要約あり。"
+      "serpTitle": "Japanese Speaking Guide Bali 2026 | From IDR 950K",
+      "description": "Book a government-licensed Japanese-speaking guide: guide only IDR 950,000 for 8 hours, or optional + private driver IDR 1,100,000 in Ubud (outside 950K + 550K). 日本語の要約あり。"
     },
     "french-speaking-guide-bali-2026": {
       "title": "French-Speaking Guide in Bali (2026): Licensed Guide Price & How to Book",
-      "serpTitle": "French Speaking Guide Bali 2026 | From IDR 750K",
-      "description": "Book a government-licensed French-speaking guide: guide only IDR 750,000 for 8 hours, or optional + private driver IDR 850,000 in Ubud (outside 750K + 550K). Résumé en français."
+      "serpTitle": "French Speaking Guide Bali 2026 | From IDR 1M",
+      "description": "Book a government-licensed French-speaking guide: guide only IDR 1,000,000 for 8 hours, or optional + private driver IDR 1,100,000 in Ubud (outside 1M + 550K). Résumé en français."
     },
     "is-a-tour-guide-worth-it-bali-2026": {
       "title": "Is a Tour Guide Worth It in Bali? Real History, Proven Guides & Clear Explanations (2026)",
       "serpTitle": "Is a Tour Guide Worth It in Bali? Real History",
-      "description": "Yes for culture days — a genuine KTPP-licensed guide explains real Bali history (not tourist myths), with proven temple experience and clear commentary. From IDR 600,000 per booking. When you can skip one."
+      "description": "Yes for culture days — a genuine KTPP-licensed guide explains real Bali history (not tourist myths), with proven temple experience and clear commentary. From IDR 850,000 per booking. When you can skip one."
     },
     "bali-temples-with-a-guide-2026": {
       "title": "Bali Temples With a Guide vs Without: What You Miss (2026)",
       "serpTitle": "Bali Temples With a Guide vs Without | What You Miss",
-      "description": "Visiting Bali temples alone is easy — understanding them is not. What a licensed guide explains at Tirta Empul, Ubud palace, and village temples: courtyards, offerings, fountain order, odalan ceremonies, and etiquette. Guide from IDR 600,000 per booking."
+      "description": "Visiting Bali temples alone is easy — understanding them is not. What a licensed guide explains at Tirta Empul, Ubud palace, and village temples: courtyards, offerings, fountain order, odalan ceremonies, and etiquette. Guide from IDR 850,000 per booking."
     },
     "first-time-in-bali-local-guide-2026": {
       "title": "First Time in Bali? How a Local Guide Makes the Trip Easier (2026)",
@@ -1675,27 +1682,27 @@
     "withlocals-bali-guide-alternative-2026": {
       "title": "Withlocals Bali Guide Alternative (2026): Licensed Guide Only vs Marketplace Locals",
       "serpTitle": "Withlocals Bali Alternative | Licensed Guide 2026",
-      "description": "Looking for a Withlocals Bali guide alternative? Sekar Bali Activity books government-licensed guides (KTPP): English 600,000 guide only; Japanese/French 850,000 with private driver in Ubud (outside: guide + 550,000 driver). Honest comparison of marketplace locals vs a licensed guide."
+      "description": "Looking for a Withlocals Bali guide alternative? Sekar Bali Activity books government-licensed guides (KTPP): English 850,000 guide only; Japanese/French 1,100,000 with private driver in Ubud (outside: guide + 550,000 driver). Honest comparison of marketplace locals vs a licensed guide."
     },
     "japanese-guide-bali-price-2026": {
       "title": "Japanese Guide Bali Price (2026): Licensed Guide Only vs + Driver",
-      "serpTitle": "Japanese Guide Bali Price 2026 | 700K or 850K",
-      "description": "Japanese licensed guide price in Bali 2026: guide only IDR 700,000 for 8 hours, or + private driver IDR 850,000 in Ubud (outside 700K + 550K). Extra hour 150K. 料金表あり。"
+      "serpTitle": "Japanese Guide Bali Price 2026 | 950K or 1.1M",
+      "description": "Japanese licensed guide price in Bali 2026: guide only IDR 950,000 for 8 hours, or + private driver IDR 1,100,000 in Ubud (outside 950K + 550K). Extra hour 150K. 料金表あり。"
     },
     "japanese-guide-with-private-driver-bali-2026": {
-      "title": "Japanese Guide with Private Driver in Bali (2026): IDR 850,000 in Ubud",
-      "serpTitle": "Japanese Guide + Driver Bali | IDR 850K Ubud",
-      "description": "Book a licensed Japanese guide with private car and driver: IDR 850,000 in Ubud for 8 hours (outside: 700K guide + 550K driver). Up to 6 guests. Guide-only still available at 700K."
+      "title": "Japanese Guide with Private Driver in Bali (2026): IDR 1,100,000 in Ubud",
+      "serpTitle": "Japanese Guide + Driver Bali | IDR 1.1M Ubud",
+      "description": "Book a licensed Japanese guide with private car and driver: IDR 1,100,000 in Ubud for 8 hours (outside: 700K guide + 550K driver). Up to 6 guests. Guide-only still available at 700K."
     },
     "japanese-licensed-guide-ubud-day-2026": {
       "title": "Japanese Licensed Guide Ubud Day (2026): Sample Temple & Culture Itinerary",
       "serpTitle": "Japanese Guide Ubud Day 2026 | Sample Itinerary",
-      "description": "Sample 8-hour Ubud day with a licensed Japanese guide: palace, temples, rice terraces, optional Tirta Empul. Guide only 700K, or + driver 850K in Ubud. 日本語の行程例あり。"
+      "description": "Sample 8-hour Ubud day with a licensed Japanese guide: palace, temples, rice terraces, optional Tirta Empul. Guide only 950K, or + driver 1.1M in Ubud. 日本語の行程例あり。"
     },
     "tirta-empul-with-japanese-guide-2026": {
       "title": "Tirta Empul with a Japanese Guide (2026): Melukat Explained in Japanese",
       "serpTitle": "Tirta Empul Japanese Guide 2026 | Melukat",
-      "description": "Visit Tirta Empul melukat with a licensed Japanese guide: fountain order, offerings, and etiquette in Japanese. Guide only from IDR 700,000, or pair with our private melukat package."
+      "description": "Visit Tirta Empul melukat with a licensed Japanese guide: fountain order, offerings, and etiquette in Japanese. Guide only from IDR 950,000, or pair with our private melukat package."
     },
     "best-atv-bali-ubud-2026": {
       "title": "Best ATV in Bali & Ubud (2026): How to Choose — What Reddit and Reviews Keep Saying",

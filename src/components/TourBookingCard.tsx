@@ -8,11 +8,7 @@ import { ATV_FLEET_TOUR, BOOKABLE_TOURS } from "@/components/BookNowButton"
 import { NUSA_PENIDA_MEET, NUSA_PENIDA_SLUG } from "@/data/nusaPenida"
 import PromoPrice from "@/components/PromoPrice"
 import { CYCLING_LIST_IDR, CYCLING_PROMO_IDR, getCyclingPromoDisplay, getListPrice, getPromoListPrice } from "@/lib/pricing"
-import {
-  formatIdr,
-  buildWhatsAppConsultationUrl,
-  buildWhatsAppPriceSendUrl,
-} from "@/lib/whatsapp"
+import { formatIdr, buildWhatsAppConsultationUrl } from "@/lib/whatsapp"
 import { SITE_URL } from "@/lib/seo"
 import AskAboutActivityButton from "@/components/AskAboutActivityButton"
 import AtvArenaMeetNote from "@/components/AtvArenaMeetNote"
@@ -464,29 +460,6 @@ export default function TourBookingCard(props: TourBookingCardProps) {
     props.tourSlug === GIRLS_TRIP_SLUG
       ? buildGirlsTripWhatsAppUrl()
       : buildWhatsAppConsultationUrl(consultationActivity, pageUrl)
-  const priceSendUrl =
-    props.tourSlug === GIRLS_TRIP_SLUG
-      ? consultationUrl
-      : buildWhatsAppPriceSendUrl({
-          activity: consultationActivity,
-          priceLabel: formatIdr(
-            groupPricing
-              ? groupPricing.tiersIdr[groupPricing.tiersIdr.length - 1]
-              : promoPrice,
-          ),
-          pickupRule:
-            props.tourSlug === "balinese-cooking-class" ||
-            props.tourSlug === "ubud-ricefield-cycling-tour"
-              ? "Free Ubud hotel pickup"
-              : props.tourSlug === "batur-sunrise-jeep-tour"
-                ? "Island-wide pickup included"
-                : props.tourSlug === "bali-atv-adventure" ||
-                    props.tourSlug === "atv-rafting-combo" ||
-                    props.tourSlug === "whitewater-rafting"
-                  ? "Pickup IDR 400,000 Ubud / 650,000 south — or self-meet"
-                  : props.pickup,
-          pageUrl,
-        })
   const isPrivateItinerary = props.tourSlug === GIRLS_TRIP_SLUG
 
   // Lift the consultation tray above this mobile sticky CTA so they don't overlap
@@ -499,8 +472,11 @@ export default function TourBookingCard(props: TourBookingCardProps) {
 
   return (
     <>
-      {/* Sticky WhatsApp CTA — visible on mobile and desktop so guests never lose the send button */}
-      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-brand-green/10 bg-white/95 backdrop-blur px-4 py-3 shadow-[0_-4px_20px_rgba(0,0,0,0.08)] [padding-bottom:max(0.75rem,env(safe-area-inset-bottom))]">
+      {/* Sticky CTA — primary opens the booking dialog; Consult stays WhatsApp-only.
+          Hide while the dialog is open so it does not sit under the form. */}
+      <div
+        className={`fixed inset-x-0 bottom-0 z-40 border-t border-brand-green/10 bg-white/95 backdrop-blur px-4 py-3 shadow-[0_-4px_20px_rgba(0,0,0,0.08)] [padding-bottom:max(0.75rem,env(safe-area-inset-bottom))] ${open ? "hidden" : ""}`}
+      >
         <div className="mx-auto flex max-w-7xl items-center gap-2">
           <div className="min-w-0 flex-1">
             <p className="text-[11px] font-medium text-brand-green-light leading-none">
@@ -553,16 +529,18 @@ export default function TourBookingCard(props: TourBookingCardProps) {
               >
                 Consult
               </a>
-              <a
-                href={priceSendUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+              <button
+                type="button"
+                onClick={() => {
+                  setPrimaryId(null)
+                  setOpen(true)
+                }}
                 className="flex shrink-0 items-center justify-center gap-1.5 h-11 rounded-full btn-gold-shimmer px-3.5 font-bold text-[11px] uppercase tracking-wider max-w-[58%]"
-                aria-label={`WhatsApp this price for ${props.title} — no payment to inquire`}
+                aria-label={`${primaryBookLabel(props.tourSlug)} — open booking form`}
               >
-                <MessageCircle className="w-4 h-4 shrink-0" />
-                <span className="truncate">WhatsApp this price</span>
-              </a>
+                <span className="truncate">{primaryBookLabel(props.tourSlug)}</span>
+                <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+              </button>
             </>
           )}
         </div>

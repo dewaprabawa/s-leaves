@@ -17,7 +17,10 @@ export default function LocaleToggle({ className = "", compact = false }: Props)
     return (
       <button
         type="button"
-        onClick={() => setLocale(code)}
+        onClick={() => {
+          if (active) return
+          setLocale(code)
+        }}
         className={
           compact
             ? `rounded-full px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider transition-colors ${
@@ -32,6 +35,7 @@ export default function LocaleToggle({ className = "", compact = false }: Props)
               }`
         }
         aria-pressed={active}
+        disabled={active}
       >
         {label}
       </button>

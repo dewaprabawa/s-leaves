@@ -53,17 +53,16 @@ export function useJapaneseLocale() {
   }, [])
 
   const setLocale = useCallback((next: UiLocale) => {
-    setLocaleState(next)
+    if (typeof window === "undefined") return
     try {
       localStorage.setItem(STORAGE_KEY, next)
     } catch {
       /* ignore */
     }
-    if (typeof window !== "undefined") {
-      const url = new URL(window.location.href)
-      url.searchParams.set("lang", next)
-      window.history.replaceState({}, "", url.toString())
-    }
+    const url = new URL(window.location.href)
+    url.searchParams.set("lang", next)
+    // Full reload so every card / section picks up the new locale.
+    window.location.assign(url.toString())
   }, [])
 
   return {

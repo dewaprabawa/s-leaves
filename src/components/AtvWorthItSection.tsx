@@ -121,7 +121,7 @@ export default function AtvWorthItSection() {
 
       <div className="relative space-y-6">
         <div className="space-y-3">
-          <p className="inline-flex items-center gap-2 rounded-full border border-accent-gold/50 bg-white px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-brand-green shadow-sm">
+          <p className="accent-pill-gradient inline-flex items-center gap-2 rounded-full border px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-brand-green shadow-sm">
             <BadgeCheck className="h-3.5 w-3.5 text-accent-gold" />
             Why our price is worth it
           </p>

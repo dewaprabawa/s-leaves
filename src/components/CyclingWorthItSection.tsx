@@ -69,12 +69,12 @@ export default function CyclingWorthItSection() {
   return (
     <section
       aria-labelledby="cycling-worth-it"
-      className="relative overflow-hidden rounded-3xl bg-brand-green p-6 md:p-8 text-sand shadow-xl"
+      className="accent-ink-gradient relative overflow-hidden rounded-3xl p-6 md:p-8 text-sand shadow-xl"
     >
       <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-accent-gold/20 blur-3xl" />
       <div className="relative space-y-6">
         <div className="space-y-2">
-          <p className="inline-flex items-center gap-2 rounded-full border border-white/40 px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-white">
+          <p className="accent-pill-gradient inline-flex items-center gap-2 rounded-full border px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-brand-green">
             <Bike className="h-3.5 w-3.5 text-accent-gold" />
             Why the cycling price is worth it
           </p>

@@ -222,6 +222,28 @@ h1, h2, h3, h4, h5, h6 {
   background: var(--accent-gold-dark);
 }
 
+/*
+ * Soft coral wash on the navy “black” accent — same family as the
+ * peach → white worth-it pill (warm left, soft fade right).
+ */
+.accent-ink-gradient {
+  background:
+    radial-gradient(ellipse 75% 65% at 0% 0%, rgba(255, 107, 74, 0.32), transparent 58%),
+    radial-gradient(ellipse 55% 50% at 100% 100%, rgba(255, 77, 46, 0.14), transparent 52%),
+    linear-gradient(135deg, #0a1628 0%, #152238 46%, #1c1418 100%);
+}
+
+/* Light pill: peach / coral → white (matches ATV “worth it” badge) */
+.accent-pill-gradient {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 107, 74, 0.24) 0%,
+    rgba(255, 180, 150, 0.14) 45%,
+    rgba(255, 255, 255, 0.95) 100%
+  );
+  border-color: rgba(255, 107, 74, 0.48);
+}
+
 /* Atmosphere wash for secondary sections */
 .section-atmosphere {
   background:

@@ -75,10 +75,10 @@ export default function ActivityWorthItSection({
 }) {
   const copy = COPY[variant]
   return (
-    <section className="relative overflow-hidden rounded-3xl bg-brand-green p-6 md:p-8 text-sand shadow-xl">
+    <section className="accent-ink-gradient relative overflow-hidden rounded-3xl p-6 md:p-8 text-sand shadow-xl">
       <div className="relative space-y-6">
         <div className="space-y-2">
-          <p className="inline-flex rounded-full border border-white/40 px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-white">
+          <p className="accent-pill-gradient inline-flex rounded-full border px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-brand-green">
             {copy.eyebrow}
           </p>
           <h2 style={{ color: "#ffffff" }} className="font-display text-3xl md:text-4xl font-bold uppercase leading-tight text-white">

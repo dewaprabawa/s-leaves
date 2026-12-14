@@ -280,7 +280,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             </div>
 
             <div className="flex flex-col items-center justify-between gap-4 border-t border-black/10 pt-6 md:flex-row">
-              <p className="text-xs opacity-50">© {new Date().getFullYear()} {siteName}. All rights reserved.</p>
+              <div className="text-center md:text-left">
+                <p className="text-xs opacity-50">© {new Date().getFullYear()} {siteName}. All rights reserved.</p>
+                <p className="mt-1 text-xs opacity-50">Managed by PT Sekar Prana Ventura</p>
+              </div>
               <p className="flex items-center gap-2.5">
                 <span className="text-xs opacity-60">We accept</span>
                 <CardBrandLogos logoClassName="h-7" />

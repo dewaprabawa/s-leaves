@@ -797,62 +797,100 @@ export default function Home() {
             </div>
             <SectionSeeAll href="/experiences" label="See tour packages" />
           </div>
-          <div className="-mx-4 flex gap-3 overflow-x-auto pb-1 snap-x snap-proximity scroll-pl-6 scroll-pr-5 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-x-3 sm:gap-y-6 sm:overflow-visible sm:px-0 sm:pb-0 sm:snap-none xl:grid-cols-4 xl:gap-x-3 xl:gap-y-7">
+          <div className="-mx-4 flex gap-3 overflow-x-auto pb-1 snap-x snap-proximity scroll-pl-6 scroll-pr-5 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-x-3 sm:gap-y-5 sm:overflow-visible sm:px-0 sm:pb-0 sm:snap-none xl:grid-cols-4 xl:gap-x-3 xl:gap-y-6">
             <div className="w-6 shrink-0 sm:hidden" aria-hidden="true" />
-            {packages.map((pkg, i) => (
-              <article
-                key={pkg.id}
-                className={`flex w-[78%] max-w-[300px] shrink-0 snap-start flex-col rounded-2xl border border-brand-green/10 bg-white/40 p-4 sm:w-auto sm:max-w-none sm:shrink sm:rounded-none sm:p-5 ${isVisible("packages") ? "animate-fade-in-up" : ""}`}
-                style={{ animationDelay: `${i * 0.06}s` }}
-              >
-                <p className="mb-1.5 text-[11px] font-bold uppercase tracking-wider text-accent-gold-dark">
-                  {pkg.tagline}
-                </p>
-                <h3 className="mb-1.5 font-display text-lg font-bold uppercase leading-snug text-brand-green sm:text-xl">
-                  {pkg.name}
-                </h3>
-                <ExpandableDescription
-                  text={pkg.description}
-                  className="mb-4 flex-1"
-                  clampClassName="line-clamp-4"
-                />
-                <div className="mt-auto flex flex-col gap-3">
-                  <div>
-                    <p className="mb-0.5 text-[11px] uppercase tracking-wider text-brand-green-light">
-                      {pkg.duration} · from
-                    </p>
-                    {pkg.priceWas && pkg.priceWas > pkg.priceFrom ? (
-                      <PromoPrice
-                        price={pkg.priceFrom}
-                        originalPrice={pkg.priceWas}
-                        variant="inline"
-                        from
-                      />
+            {packages.map((pkg, i) => {
+              const hasPromo = Boolean(pkg.priceWas && pkg.priceWas > pkg.priceFrom)
+              const discountPct = hasPromo
+                ? Math.round((1 - pkg.priceFrom / (pkg.priceWas as number)) * 100)
+                : 0
+              const media = (
+                <div className="relative aspect-[4/3] overflow-hidden bg-brand-green/5">
+                  <Image
+                    src={pkg.image}
+                    alt={pkg.imageAlt}
+                    fill
+                    sizes="(max-width: 640px) 78vw, (max-width: 1280px) 45vw, 23vw"
+                    className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                  />
+                  {hasPromo && discountPct > 0 ? (
+                    <span className="absolute left-2.5 top-2.5 rounded-md bg-brand-green/12 px-2 py-0.5 text-[11px] font-semibold text-brand-green">
+                      {discountPct}% off
+                    </span>
+                  ) : null}
+                </div>
+              )
+              const body = (
+                <div className="flex flex-1 flex-col gap-1.5 p-3">
+                  <div className="flex items-start justify-between gap-2">
+                    <h3 className="min-w-0 flex-1 text-[15px] font-semibold leading-snug text-brand-green line-clamp-2">
+                      {pkg.name}
+                    </h3>
+                    <span className="inline-flex shrink-0 items-center rounded bg-brand-green px-1.5 py-0.5 text-[11px] font-bold leading-none text-sand">
+                      {pkg.kind === "tour" ? "Tour" : "Mix"}
+                    </span>
+                  </div>
+                  <p className="truncate text-[13px] text-brand-green-light">
+                    {pkg.area}
+                    <span className="text-brand-green-light/80"> · {pkg.tagline}</span>
+                  </p>
+                  <ExpandableDescription
+                    text={pkg.description}
+                    className="mt-0.5"
+                    clampClassName="line-clamp-2"
+                    textClassName="text-[12px] leading-snug text-brand-green-light"
+                  />
+                  <div className="mt-auto pt-2">
+                    {hasPromo ? (
+                      <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
+                        <span className="text-lg font-bold tracking-tight text-brand-green">
+                          IDR {pkg.priceFrom.toLocaleString("id-ID")}
+                        </span>
+                        <span className="text-[13px] text-brand-green-light line-through">
+                          IDR {(pkg.priceWas as number).toLocaleString("id-ID")}
+                        </span>
+                      </div>
                     ) : (
-                      <p className="text-xl font-bold text-brand-green">
+                      <p className="text-lg font-bold tracking-tight text-brand-green">
+                        <span className="mr-1 text-[11px] font-semibold uppercase tracking-wide text-brand-green-light">
+                          from
+                        </span>
                         IDR {pkg.priceFrom.toLocaleString("id-ID")}
                       </p>
                     )}
+                    <p className="mt-0.5 text-[11px] text-brand-green-light">
+                      {pkg.duration} · per guest before WhatsApp
+                    </p>
                   </div>
+                </div>
+              )
+              return (
+                <article
+                  key={pkg.id}
+                  className={`group flex w-[78%] max-w-[300px] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-brand-green/10 bg-white sm:w-auto sm:max-w-none sm:shrink ${isVisible("packages") ? "animate-fade-in-up" : ""}`}
+                  style={{ animationDelay: `${i * 0.06}s` }}
+                >
                   {pkg.kind === "combo" ? (
                     <button
                       type="button"
                       onClick={() => openComboBooking(pkg.id)}
-                      className="inline-flex h-10 w-full items-center justify-center bg-brand-green px-4 text-xs font-bold uppercase tracking-wider text-sand transition-colors hover:bg-ink-soft"
+                      className="flex h-full flex-col text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-gold"
                     >
-                      Book package
+                      {media}
+                      {body}
                     </button>
                   ) : (
                     <Link
                       href={pkg.href}
-                      className="inline-flex h-10 w-full items-center justify-center bg-brand-green px-4 text-xs font-bold uppercase tracking-wider text-sand transition-colors hover:bg-ink-soft"
+                      className="flex h-full flex-col focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-gold"
                     >
-                      View details
+                      {media}
+                      {body}
                     </Link>
                   )}
-                </div>
-              </article>
-            ))}
+                </article>
+              )
+            })}
             <div className="w-5 shrink-0 sm:hidden" aria-hidden="true" />
           </div>
         </div>

@@ -6,13 +6,18 @@
 
 import { FEATURED_COMBOS, getComboListPrice } from "@/lib/combos"
 import { ATV_RAFTING_COMBO_ID, getAtvRaftingComboOffer } from "@/data/atvRaftingCombo"
-import { getCyclingCookingCombo, getSwingCookingCombo } from "@/data/cultureSales"
+import {
+  COOKING_CLASS_SALES,
+  getCyclingCookingCombo,
+  getSwingCookingCombo,
+} from "@/data/cultureSales"
 import {
   TOURS,
   TOUR_CATEGORY_LABELS,
   type Tour,
   type TourCategoryId,
   getTopPickTours,
+  getTourBySlug,
   getToursByCategory,
 } from "@/data/tours"
 
@@ -66,6 +71,21 @@ export type PackageCard = {
   priceWas?: number
   href: string
   kind: "combo" | "culture" | "tour"
+  image: string
+  imageAlt: string
+  /** Soft place line under the title (Traveloka-style secondary). */
+  area: string
+}
+
+function packageImageFromSlug(
+  slug: string,
+  fallback: { url: string; alt: string },
+): { image: string; imageAlt: string } {
+  const tour = getTourBySlug(slug)
+  if (tour?.heroImage) {
+    return { image: tour.heroImage.url, imageAlt: tour.heroImage.alt }
+  }
+  return { image: fallback.url, imageAlt: fallback.alt }
 }
 
 export function getCatalogTopPicks(): Tour[] {
@@ -94,6 +114,14 @@ export function getCatalogTopPicks(): Tour[] {
 export function getFeaturedPackages(): PackageCard[] {
   const culture = getCyclingCookingCombo()
   const swingCooking = getSwingCookingCombo()
+  const cyclingCookingImage = packageImageFromSlug('ubud-ricefield-cycling-tour', {
+    url: COOKING_CLASS_SALES.image,
+    alt: COOKING_CLASS_SALES.imageAlt,
+  })
+  const swingCookingImage = packageImageFromSlug('swing-heaven-bali', {
+    url: COOKING_CLASS_SALES.image,
+    alt: COOKING_CLASS_SALES.imageAlt,
+  })
   const cultureCard: PackageCard = {
     id: culture.id,
     name: culture.name,
@@ -104,6 +132,9 @@ export function getFeaturedPackages(): PackageCard[] {
     priceWas: culture.totalCompareAtIdr,
     href: '/book?activity=combo-cycling-cooking',
     kind: 'culture',
+    image: cyclingCookingImage.image,
+    imageAlt: cyclingCookingImage.imageAlt,
+    area: 'Pejeng · Ubud',
   }
   const swingCookingCard: PackageCard = {
     id: swingCooking.id,
@@ -114,6 +145,9 @@ export function getFeaturedPackages(): PackageCard[] {
     priceFrom: swingCooking.totalFromIdr,
     href: '/book?activity=combo-swing-cooking',
     kind: 'culture',
+    image: swingCookingImage.image,
+    imageAlt: swingCookingImage.imageAlt,
+    area: 'Bongkasa · Tumang',
   }
 
   const comboCards: PackageCard[] = FEATURED_COMBOS.filter(
@@ -129,6 +163,9 @@ export function getFeaturedPackages(): PackageCard[] {
       priceFrom: getComboListPrice(combo),
       href: `/book?combo=${combo.id}`,
       kind: 'combo' as const,
+      image: combo.image,
+      imageAlt: `${combo.name} package near Ubud`,
+      area: 'Sedang · Ubud',
     }))
 
   const dayTours = getToursByCategory('day-tour').map((tour) => ({
@@ -140,6 +177,9 @@ export function getFeaturedPackages(): PackageCard[] {
     priceFrom: tour.basePrice,
     href: `/tours/${tour.slug}`,
     kind: 'tour' as const,
+    image: tour.heroImage.url,
+    imageAlt: tour.heroImage.alt,
+    area: tour.area || TOUR_CATEGORY_LABELS[tour.category],
   }))
 
   const cultureTours = getToursByCategory('culture').map((tour) => ({
@@ -151,9 +191,17 @@ export function getFeaturedPackages(): PackageCard[] {
     priceFrom: tour.basePrice,
     href: `/tours/${tour.slug}`,
     kind: 'tour' as const,
+    image: tour.heroImage.url,
+    imageAlt: tour.heroImage.alt,
+    area: tour.area || TOUR_CATEGORY_LABELS[tour.category],
   }))
 
   const atvRafting = getAtvRaftingComboOffer()
+  const atvFeatured = FEATURED_COMBOS.find((c) => c.id === ATV_RAFTING_COMBO_ID)
+  const atvRaftingImage = packageImageFromSlug('atv-rafting-combo', {
+    url: atvFeatured?.image ?? '/images/adventures/rafting.jpg',
+    alt: 'ATV and Ayung rafting combo day near Ubud',
+  })
   const atvRaftingCard: PackageCard = {
     id: atvRafting.id,
     name: atvRafting.name,
@@ -163,6 +211,9 @@ export function getFeaturedPackages(): PackageCard[] {
     priceFrom: atvRafting.listFromIdr,
     href: atvRafting.tourHref,
     kind: 'combo',
+    image: atvRaftingImage.image,
+    imageAlt: atvRaftingImage.imageAlt,
+    area: 'Sedang · Ayung',
   }
 
   // Lead with ATV + rafting, then culture-day combos

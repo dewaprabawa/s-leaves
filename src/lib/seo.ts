@@ -34,7 +34,7 @@ export function buildOrganizationSchema() {
     '@id': `${SITE_URL}/#organization`,
     name: SITE_NAME,
     alternateName: ['Sekar Bali', 'Sekar Bali Activity Ubud', 'Sekar Bali Pejeng'],
-    legalName: SITE_NAME,
+    legalName: 'PT Sekar Prana Ventura',
     description:
       'Bali travel activities in Pejeng near Ubud — ATV rides, whitewater rafting, canyon tubing, Swing Heaven jungle swing (Bongkasa), Aloha Ubud Swing (Tegallalang), ricefield cycling, Mount Batur sunrise jeep (Kintamani), Tumang Bali Cooking Class, exclusive Tirta Empul spiritual melukat, Griya Beji Waterfall purification / palm reading / mental healing, coffee tasting, private day tours, a guided motorbike traveling trip, and UTV at Bali Buggy Adventures. Free Ubud hotel pickup on cycling and Tumang cooking class; required shuttle IDR 400,000 Ubud / 650,000 south on Swing Heaven and Aloha; optional shuttle or free self-meet on Tirta Empul purification; Griya Beji pickup IDR 400,000 or self-meet; park / UTV / workshop pickup quoted.',
     url: SITE_URL,
@@ -77,6 +77,7 @@ export function buildOrganizationSchema() {
     ],
     audience: [...ORIGIN_AUDIENCE_SCHEMA],
     sameAs: [
+      'https://baliactivitytours.com',
       'https://www.instagram.com/sekarbaliactivity',
       'https://www.facebook.com/sekarbaliactivity',
       'https://cookbalinese.com/',

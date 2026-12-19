@@ -992,6 +992,7 @@ const BLOG_TO_ACTIVITY: Record<string, ActivityKeywordSlug | ActivityKeywordSlug
   'luwak-coffee-ethical-sourcing': 'luwak-coffee-plantation',
   'how-to-spot-ethical-luwak-coffee-in-bali': 'luwak-coffee-plantation',
   'full-day-ubud-tour-guide-2026': 'full-day-ubud-tour',
+  'ubud-temples-terraces-plus-one-activity-2026': 'full-day-ubud-tour',
   'atv-premium-package-bali-2026': ['atv-premium-package-bali', 'bali-atv-adventure'],
   'premium-atv-adventure-bali-2026': ['atv-premium-package-bali', 'bali-atv-adventure'],
   'premium-atv-adventure-itinerary-ubud-2026': ['atv-premium-package-bali', 'bali-atv-adventure'],

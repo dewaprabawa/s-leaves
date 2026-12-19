@@ -283,6 +283,17 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               <div className="text-center md:text-left">
                 <p className="text-xs opacity-50">© {new Date().getFullYear()} {siteName}. All rights reserved.</p>
                 <p className="mt-1 text-xs opacity-50">Managed by PT Sekar Prana Ventura</p>
+                <p className="mt-1 text-xs opacity-50">
+                  Also operating as{" "}
+                  <a
+                    href="https://baliactivitytours.com"
+                    target="_blank"
+                    rel="noopener"
+                    className="underline underline-offset-2 hover:opacity-100"
+                  >
+                    Bali Activity Tours
+                  </a>
+                </p>
               </div>
               <p className="flex items-center gap-2.5">
                 <span className="text-xs opacity-60">We accept</span>

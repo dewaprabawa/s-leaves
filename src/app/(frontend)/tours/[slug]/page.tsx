@@ -28,6 +28,8 @@ import CookingGeoBlock from "@/components/CookingGeoBlock"
 import JeepGeoBlock from "@/components/JeepGeoBlock"
 import ActivityGeoBlock from "@/components/ActivityGeoBlock"
 import DirtBikePackageNav from "@/components/DirtBikePackageNav"
+import UbudDayMixBlock from "@/components/UbudDayMixBlock"
+import { UBUD_DAY_MIX_TOUR_SLUG } from "@/data/ubudDayMix"
 import {
   getAllTourSlugs,
   getTourBySlug,
@@ -1238,6 +1240,19 @@ function buildMotorbikeQaSchemas(tour: Tour) {
   }))
 }
 
+function buildTourFaqPageSchema(tour: Tour) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": `${SITE_URL}/tours/${tour.slug}#faq`,
+    mainEntity: tour.faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: { "@type": "Answer", text: faq.answer },
+    })),
+  }
+}
+
 function buildJeepQaSchemas() {
   return JEEP_GEO_FAQS.map((item, index) => ({
     "@context": "https://schema.org",
@@ -1318,6 +1333,12 @@ export default async function TourPage({ params }: Props) {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(buildCookingPersonSchema()) }}
+        />
+      ) : null}
+      {tour.slug === UBUD_DAY_MIX_TOUR_SLUG ? (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(buildTourFaqPageSchema(tour)) }}
         />
       ) : null}
       {cooking
@@ -1646,6 +1667,8 @@ export default async function TourPage({ params }: Props) {
             </section>
 
             <TourItinerary items={tour.itinerary} />
+
+            {tour.slug === UBUD_DAY_MIX_TOUR_SLUG ? <UbudDayMixBlock /> : null}
 
             <TourIncludedLists included={tour.included} notIncluded={tour.notIncluded} />
 

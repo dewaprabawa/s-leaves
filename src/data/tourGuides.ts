@@ -840,6 +840,11 @@ export const TOUR_RELATED_GUIDES: Record<string, TourRelatedGuide[]> = {
   ],
   'full-day-ubud-tour': [
     {
+      title: 'Temples + terraces + one activity',
+      href: '/blog/ubud-temples-terraces-plus-one-activity-2026',
+      blurb: 'Batur jeep, ATV, or rafting in the morning, then Tegalalang, Tirta Empul, or Poh Gading.',
+    },
+    {
       title: 'Licensed guide only (shuttle optional)',
       href: '/blog/licensed-tour-guide-bali-2026',
       blurb: 'Guide only from 600K · optional JP/FR + driver 850K in Ubud · +150K/hour.',

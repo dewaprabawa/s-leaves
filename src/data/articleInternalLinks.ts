@@ -190,6 +190,7 @@ export const ACTIVITY_ARTICLE_CLUSTERS = {
   ],
   dayTour: [
     { title: 'Full day Ubud tour guide', href: '/blog/full-day-ubud-tour-guide-2026' },
+    { title: 'Temples + terraces + one activity', href: '/blog/ubud-temples-terraces-plus-one-activity-2026' },
     { title: 'Tanah Lot sunset half day', href: '/blog/half-day-ubud-tanah-lot-sunset-tour-2026' },
     { title: 'Motorbike tour price 2026', href: '/blog/bali-motorbike-tour-price-2026' },
     { title: 'Motorbike vs private driver', href: '/blog/bali-motorbike-tour-vs-private-driver-2026' },
@@ -406,6 +407,7 @@ const SLUG_TO_CLUSTER: Record<string, ClusterId> = {
   'luwak-coffee-ethical-sourcing': 'coffee',
   'how-to-spot-ethical-luwak-coffee-in-bali': 'coffee',
   'full-day-ubud-tour-guide-2026': 'dayTour',
+  'ubud-temples-terraces-plus-one-activity-2026': 'dayTour',
   'licensed-tour-guide-bali-2026': 'guide',
   'withlocals-bali-guide-alternative-2026': 'guide',
   'japanese-speaking-guide-bali-2026': 'guide',

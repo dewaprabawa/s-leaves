@@ -2757,6 +2757,30 @@ If the day runs past the tour's normal length, extra guide time is IDR 150,000 p
         answer:
           "Not always. The driver speaks English and handles the car and route, but if you want a government-licensed guide for the whole tour — Royal Palace, Art Market, and rice terraces — add one when booking: English IDR 850,000, Japanese IDR 950,000, or French IDR 1,000,000. The guide price is once per booking, not per person. If the day runs past the tour's normal length, extra guide time is IDR 150,000 per hour.",
       },
+      {
+        id: "faq-fdu-6",
+        question: "Can we visit rice terraces and temples on the same day as an activity?",
+        answer:
+          "Yes. Book one morning activity such as the Batur jeep, ATV, or rafting, and the same private driver takes you to Tegalalang, Tirta Empul, or Poh Gading in the afternoon. We send one IDR total on WhatsApp.",
+      },
+      {
+        id: "faq-fdu-7",
+        question: "How much does a private day with rice terraces and temples cost?",
+        answer:
+          "The private car and English-speaking driver is IDR 600.000 for one guest, IDR 500.000 each for two, IDR 400.000 each for three, and IDR 350.000 each for four or more, for about 10 hours. Entrance tickets such as Tegalalang (Rp 50.000–75.000) are paid on site.",
+      },
+      {
+        id: "faq-fdu-8",
+        question: "Can we add a waterfall that is not in north Bali?",
+        answer:
+          "Yes. Poh Gading and Griya Beji are both near Ubud, so they fit a one-day route without the long drive to the north coast.",
+      },
+      {
+        id: "faq-fdu-9",
+        question: "Do we pay anything online?",
+        answer:
+          "No. Ask on WhatsApp, get the IDR total, and pay as described on /payment-policy.",
+      },
     ],
     reviews: []
   },

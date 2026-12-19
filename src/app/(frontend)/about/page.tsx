@@ -34,8 +34,15 @@ export default function AboutPage() {
             <p className="mb-6">
               We started <strong>Sekar Bali Activity</strong> to invite visitors into our home. When you book a tour with us, you are not joining a bus of fifty strangers. You are walking the same market aisles our mother shops in, cycling the Subak paths our neighbors farm, and pounding the very same base genep spices we use for our family ceremonies.
             </p>
-            <p>
+            <p className="mb-6">
               By keeping our groups small, we ensure that your visit directly supports our local village economy while providing you with an unhurried, deeply personal experience.
+            </p>
+            <p>
+              Sekar Bali Activity is run by PT Sekar Prana Ventura. Also operating as{' '}
+              <a href="https://baliactivitytours.com" target="_blank" rel="noopener" className="underline underline-offset-2">
+                Bali Activity Tours
+              </a>{' '}
+              — same team, same WhatsApp.
             </p>
           </div>
         </div>

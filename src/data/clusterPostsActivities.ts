@@ -1,5 +1,7 @@
 /** Booking-focused cluster articles covering every Sekar Bali Activity product. */
 
+import { BALI_ACTIVITY_TOURS_TERRACES_GUIDE_URL } from './ubudDayMix'
+
 export const ACTIVITY_CLUSTER_POSTS = [
   {
     slug: 'ubud-muddy-quad-bike-atv-2026',
@@ -876,6 +878,64 @@ Temple dress: shoulders and knees covered. Short [sarong guide](/blog/bali-templ
 3. We confirm the car rate — **no payment to inquire**
 
 **Ready?** Book the [full-day money page](/tours/full-day-ubud-tour) or compare the [Tanah Lot sunset half day](/blog/half-day-ubud-tanah-lot-sunset-tour-2026).
+`,
+  },
+  {
+    slug: 'ubud-temples-terraces-plus-one-activity-2026',
+    title: 'Temples, Rice Terraces, and One Activity in a Single Ubud Day',
+    seoTitle: 'Ubud Temples + Terraces + One Activity | 1 Day Plan',
+    excerpt:
+      'Pair Tegalalang, Tirta Empul, or Poh Gading Waterfall with a Batur jeep, ATV, or rafting in one private day. Car from IDR 600K. One WhatsApp quote, no deposit.',
+    publishedAt: '2026-12-19',
+    author: 'Sekar Bali Activity',
+    image: '/images/ubud-day/tegallalang-rice-terraces.jpg',
+    content: `
+You can fit one adventure and two or three cultural stops into one private day from Ubud. Do the activity in the morning, then let the same driver take you to Tegalalang (gate Rp 50.000–75.000), Tirta Empul, or Poh Gading Waterfall. The car is IDR 600.000 for one guest or IDR 350.000 each for four or more, and we quote one IDR total on WhatsApp.
+
+![Poh Gading Waterfall near Ubud](/images/ubud-day/poh-gading-waterfall.jpg)
+
+## Four ready-made combos
+
+Each combo uses one private car and English-speaking driver from the [Full Day Ubud Tour](/tours/full-day-ubud-tour). Activity tickets stay at the prices on their own pages.
+
+1. **[Batur sunrise jeep](/tours/batur-sunrise-jeep-tour)** (pickup around 3–4 am) → nap stop → [Tirta Empul](/tours/tirta-empu-purification) → Tegalalang in the afternoon
+2. **[ATV](/tours/bali-atv-adventure) or [Ayung rafting](/tours/whitewater-rafting)** in the morning → lunch → Tegalalang → Poh Gading
+3. **Tegalalang early** (before the crowds) → Aloha or Swing Heaven → Ubud Kecak at sunset
+4. **Cooking class in the morning** → Tirta Empul melukat → Ubud palace
+
+Morning activities leave the afternoon free for terraces and temples. Tegalalang is busiest from late morning, so combo 3 starts there before 9 am.
+
+## What each stop costs
+
+| Stop | What you pay | Where you pay |
+| --- | --- | --- |
+| Private car + English-speaking driver (~10 hours) | IDR 600.000 (1 guest) · 500.000 each (2) · 400.000 each (3) · 350.000 each (4+) | WhatsApp quote |
+| Tegalalang rice terraces | Gate ticket Rp 50.000–75.000 | On site |
+| [Tirta Empul melukat](/tours/tirta-empu-purification) | IDR 780.000 per person (ticket, sarong, offering, licensed guide, locker) | WhatsApp quote |
+| Poh Gading Waterfall | Entrance paid at the gate | On site |
+| [Batur sunrise jeep](/tours/batur-sunrise-jeep-tour) · [ATV](/tours/bali-atv-adventure) · [rafting](/tours/whitewater-rafting) | Published price on each page | WhatsApp quote |
+
+![Wooden footbridge under hanging plants at Poh Gading Waterfall](/images/ubud-day/poh-gading-bridge.jpg)
+
+## What we skip and why
+
+We leave out the north Bali waterfalls (Sekumpul, Gitgit, and the Munduk falls) on these days. Each is a long drive each way from Ubud, so pairing one with a morning jeep, ATV, or rafting trip means most of the afternoon is spent in the car. Poh Gading and Griya Beji are near Ubud and give you the jungle-waterfall stop without that drive.
+
+We also do not stack a second adventure. One activity plus two or three cultural stops is what fits in about 10 hours without rushing the temple.
+
+![Café table facing the tiered falls at Poh Gading Waterfall](/images/ubud-day/poh-gading-cafe.jpg)
+
+## How to book
+
+1. Pick a combo above, or tell us your own mix
+2. WhatsApp **date, guests, hotel or area, places, and the activity**
+3. We send **one IDR total** for the car plus the activity, with no online deposit
+
+Temple dress: shoulders and knees covered; a sarong and sash are lent at Tirta Empul and most temples. Wear shoes with grip at waterfalls.
+
+More stop-by-stop detail: [full terraces and temples guide from our Ubud desk](${BALI_ACTIVITY_TOURS_TERRACES_GUIDE_URL}).
+
+**Ready?** Open the [Full Day Ubud Tour](/tours/full-day-ubud-tour) and tap **Plan my temple & terrace day**.
 `,
   },
   {
